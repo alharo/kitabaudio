@@ -1,15 +1,15 @@
 (() => {
-  const STORE_KEY = 'gadgetku_cmp_v1';
+  const STORE_KEY = 'kitabaudio_cmp_v1';
   const MAX_CMP = 3;
   const FMT = new Intl.NumberFormat('id-ID');
-  const PROD_HOSTS = new Set(['gadgetku.web.app', 'gadgetku-id.web.app', 'gadgetku-id.firebaseapp.com']);
+  const PROD_HOSTS = new Set(['kitabaudio.web.app', 'kitabaudio.firebaseapp.com']);
 
   let articles = [];
   let picked = loadPicked();
   let activeCat = 'all';
   let applyFilterFn = null;
   let activeShopeeAffId = '';
-  let activeDefaultSubId = 'webapp_gadgetku';
+  let activeDefaultSubId = 'webapp_kitabaudio';
   let hiddenSet = new Set();
   let userFiltered = false;
   let activeChTab = 'home';
@@ -48,7 +48,7 @@
       const parts = raw.split('-').map(cleanSlot).filter(Boolean).slice(0, 5);
       if (parts.length) return parts.join('-');
     }
-    return [cleanSlot(meta.defaultSubId || activeDefaultSubId), cleanSlot(meta.category), cleanSlot(meta.slug)].filter(Boolean).slice(0, 5).join('-') || 'webapp_gadgetku';
+    return [cleanSlot(meta.defaultSubId || activeDefaultSubId), cleanSlot(meta.category), cleanSlot(meta.slug)].filter(Boolean).slice(0, 5).join('-') || 'webapp_kitabaudio';
   }
   function cleanShopeeOrigin(c) {
     try {
@@ -655,7 +655,7 @@
       const t = st.siteTitle.trim();
       const heroTitle = $('hero-title') || qs('.hero h1');
       if (heroTitle) heroTitle.textContent = t;
-      document.title = /gadgetku/i.test(t) ? t : `${t} | GadgetKu`;
+      document.title = /kitabaudio/i.test(t) ? t : `${t} | KitabAudio`;
     }
     const heroSub = qs('.hero-sub');
     if (heroSub && isHome && st.tagline) heroSub.textContent = st.tagline;

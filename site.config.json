@@ -1,67 +1,67 @@
 {
-  "siteName": "GadgetKu",
-  "brandLabel": "gadgetku.web.app",
-  "brandParts": ["Gadget", "Ku"],
-  "handle": "@gadgetku",
-  "sourceChannel": "GadgetIn",
-  "githubRepo": "alharo/gadgetku",
-  "githubWorkflow": "hourly-gadgetin.yml",
-  "siteUrl": "https://gadgetku.web.app",
-  "siteTitle": "Review Gadget Terbaru",
-  "heroSubtitle": "Ringkasan smartphone dan gadget terbaru dari referensi video publik GadgetIn: plus-minus jujur, estimasi harga, dan link toko resmi.",
-  "tagline": "Ringkasan Review Gadget Terbaru — Padat, Jujur, Informatif",
-  "noticeText": "Ringkasan review independen — bukan situs resmi channel YouTube GadgetIn.",
-  "description": "Ringkasan review gadget dan smartphone terbaru: kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.",
+  "siteName": "KitabAudio",
+  "brandLabel": "kitabaudio.web.app",
+  "brandParts": ["Kitab", "Audio"],
+  "handle": "@kitabaudio",
+  "sourceChannel": "Fernanda Gunsan",
+  "githubRepo": "alharo/kitabaudio",
+  "githubWorkflow": "hourly-fernandagunsan.yml",
+  "siteUrl": "https://kitabaudio.web.app",
+  "siteTitle": "Review Audio Terbaru",
+  "heroSubtitle": "Ringkasan perangkat audio dan gadget terbaru dari referensi video publik Fernanda Gunsan: plus-minus jujur, estimasi harga, dan link toko resmi.",
+  "tagline": "Ringkasan Review Audio Terbaru — Padat, Jujur, Informatif",
+  "noticeText": "Ringkasan review independen — bukan situs resmi channel YouTube Fernanda Gunsan.",
+  "description": "Ringkasan review perangkat audio terbaru (IEM, TWS, headphone, DAC, speaker, mic): kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.",
   "locale": "id_ID",
-  "googleSiteVerification": "9mMeVuGkN0pqF6W_oNiLkOWO7YZzKLCXK3CsOGbo1PY",
-  "bingSiteVerification": "EB02708AE9EF247265AA2E99238DFE08",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
   "yandexSiteVerification": "",
   "naverSiteVerification": "",
-  "indexNowKey": "b1e982cc020754a8e05ec07a46cc60be",
-  "defaultSubId": "webapp_gadgetku",
-  "independenceNotice": "GadgetKu adalah situs rangkuman ulasan gadget independen (bukan situs resmi channel YouTube GadgetIn). Artikel diringkas ulang secara orisinal dengan menyertakan tautan referensi video publik.",
+  "indexNowKey": "c7a94f218e5b3d06a1c8e4b92f7d530e",
+  "defaultSubId": "webapp_kitabaudio",
+  "independenceNotice": "KitabAudio adalah situs rangkuman ulasan perangkat audio independen (bukan situs resmi channel YouTube Fernanda Gunsan). Artikel diringkas ulang secara orisinal dengan menyertakan tautan referensi video publik.",
   "disclosure": "Tautan tombol Shopee di situs ini menggunakan tautan afiliasi yang membantu operasional situs tanpa biaya tambahan bagi pembeli. Harga dan stok dapat berubah sewaktu-waktu sesuai toko resmi Shopee.",
   "maxCategories": 5,
   "categories": [
     {
-      "slug": "flagship",
-      "name": "Flagship & Performa",
-      "description": "Ringkasan review smartphone flagship dan HP performa tinggi: skor pengujian, kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee."
+      "slug": "iem",
+      "name": "IEM & Earphone",
+      "description": "Ringkasan review IEM dan earphone kabel terbaik: karakter tuning, technicality, kelebihan, kekurangan jujur, dan link toko resmi Shopee."
     },
     {
-      "slug": "lipat-unik",
-      "name": "Lipat & Unik",
-      "description": "Kumpulan ringkasan review HP lipat dan gadget konsep unik terbaru lengkap dengan estimasi harga Indonesia, poin plus-minus, dan tautan resmi Shopee."
+      "slug": "tws",
+      "name": "TWS & Wireless",
+      "description": "Ringkasan review TWS, earbuds wireless, dan open-ear terbaru: kualitas suara, ANC, mikrofon, baterai, serta tautan pembelian toko resmi Shopee."
     },
     {
-      "slug": "midrange",
-      "name": "Midrange",
-      "description": "Ringkasan review HP midrange terbaik di kelas menengah: analisis nilai harga, perbandingan kamera serta baterai, dan tautan pembelian toko resmi Shopee."
+      "slug": "headphone",
+      "name": "Headphone & Headset",
+      "description": "Ringkasan review headphone over-ear, on-ear, ANC, dan headset pilihan lengkap dengan estimasi harga Indonesia, poin plus-minus, dan tautan resmi Shopee."
     },
     {
-      "slug": "budget",
-      "name": "2 Jutaan",
-      "description": "Rekomendasi dan ringkasan review HP budget kelas dua jutaan yang paling worth it untuk pemakaian harian lengkap dengan plus-minus dan link resmi Shopee."
+      "slug": "dac-amp",
+      "name": "DAC & Amp",
+      "description": "Ringkasan review dongle DAC, portable amp, soundcard, dan perangkat EQ audio lengkap dengan spesifikasi inti serta link toko resmi Shopee."
     },
     {
-      "slug": "aksesoris",
-      "name": "Aksesoris & Lainnya",
-      "description": "Ringkasan review aksesoris gadget, perangkat audio, keyboard, dan teknologi pendukung pilihan lengkap dengan estimasi harga serta tautan resmi Shopee."
+      "slug": "speaker-mic",
+      "name": "Speaker, Mic & Lainnya",
+      "description": "Ringkasan review speaker Bluetooth, mikrofon, keyboard, dan perangkat audio pendukung lainnya lengkap dengan estimasi harga serta tautan resmi Shopee."
     }
   ],
   "compareGroups": [
-    { "id": "cmp-mid-budget", "title": "Budget & Midrange", "cats": ["budget", "midrange"] },
-    { "id": "cmp-flagship", "title": "Flagship & Performa", "cats": ["flagship"] },
-    { "id": "cmp-unik", "title": "Lipat & Konsep Unik", "cats": ["lipat-unik"] },
-    { "id": "cmp-aksesoris", "title": "Aksesoris & Lainnya", "cats": ["aksesoris"] }
+    { "id": "cmp-iem-tws", "title": "IEM & TWS", "cats": ["iem", "tws"] },
+    { "id": "cmp-headphone", "title": "Headphone & Headset", "cats": ["headphone"] },
+    { "id": "cmp-dac", "title": "DAC & Amp", "cats": ["dac-amp"] },
+    { "id": "cmp-speaker-mic", "title": "Speaker, Mic & Lainnya", "cats": ["speaker-mic"] }
   ],
   "shopeeOpenApi": {
     "endpoint": "https://open-api.affiliate.shopee.co.id/graphql",
     "defaultKeywords": [
-      { "keyword": "smartphone 5g flagship resmi", "category": "flagship", "limit": 4 },
-      { "keyword": "hp lipat foldable resmi", "category": "lipat-unik", "limit": 3 },
-      { "keyword": "redmi note pro garansi resmi", "category": "midrange", "limit": 3 },
-      { "keyword": "samsung galaxy a series 2 jutaan", "category": "budget", "limit": 3 }
+      { "keyword": "iem earphone audiophile resmi", "category": "iem", "limit": 4 },
+      { "keyword": "tws anc wireless resmi", "category": "tws", "limit": 4 },
+      { "keyword": "headphone bluetooth anc resmi", "category": "headphone", "limit": 3 },
+      { "keyword": "dongle dac usb c resmi", "category": "dac-amp", "limit": 3 }
     ]
   }
 }

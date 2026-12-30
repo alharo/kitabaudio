@@ -21,7 +21,7 @@ import {
   parseRelativeDateWib,
   resolveTriggerMeta,
   selectBestShopeeCandidate,
-} from './auto-publish-gadgetin.mjs';
+} from './auto-publish-fernandagunsan.mjs';
 import { buildIcoFromPng, buildRobotsTxt, formatReviewTitle, resolveActiveCategories } from './build.mjs';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
@@ -472,7 +472,7 @@ async function checkPages() {
     assert.equal(html.includes('data:image/svg+xml'), false, `${rel}: masih memakai data-URI favicon lama`);
     assert.ok(html.includes(expectedBrand), `${rel}: header brand tidak sesuai config.brandParts (${expectedBrand})`);
     assert.ok(html.includes('<span class="brand-mark" aria-hidden="true"><svg'), `${rel}: .brand-mark wajib memakai ikon SVG`);
-    if (config.siteName === 'JagatReview') {
+    if (config.siteName === 'JagatReview' || config.siteName === 'KitabAudio') {
       assert.equal(html.includes('Gadget<span class="brand-accent">Ku</span>'), false, `${rel}: tidak boleh lagi menampilkan brand GadgetKu`);
     }
 
@@ -642,7 +642,7 @@ async function checkPages() {
   assert.ok(reviewViewHtml.includes('<span class="brand-mark" aria-hidden="true"><svg'), 'review-view.html: .brand-mark wajib memakai ikon SVG');
   assert.ok(reviewViewHtml.includes(expectedBrand), `review-view.html: header brand tidak sesuai config.brandParts (${expectedBrand})`);
   assert.equal(reviewViewHtml.includes('data:image/svg+xml'), false, 'review-view.html: masih memakai data-URI favicon lama');
-  if (config.siteName === 'JagatReview') {
+  if (config.siteName === 'JagatReview' || config.siteName === 'KitabAudio') {
     assert.equal(reviewViewHtml.includes('Gadget<span class="brand-accent">Ku</span>'), false, 'review-view.html: tidak boleh lagi menampilkan brand GadgetKu');
   }
 

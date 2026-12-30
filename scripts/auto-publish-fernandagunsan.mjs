@@ -19,8 +19,8 @@ const QUEUE_PATH = path.join(DATA_DIR, 'channel-queue.json');
 const IMG_DIR = path.join(ROOT_DIR, 'src', 'assets', 'images');
 const FB_CFG_PATH = path.join(ROOT_DIR, 'firebase-applet-config.json');
 
-const CHANNEL_ID = 'UC1dI4tO13ApuSX0QeX8pHng';
-const CHANNEL_URL = 'https://www.youtube.com/@GadgetIn/videos';
+const CHANNEL_ID = 'UCsoj8-GwgoYDAV59f9HEDnQ';
+const CHANNEL_URL = 'https://www.youtube.com/@fernandagunsanchannel/videos';
 const RSS_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`;
 const UA =
   'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
@@ -632,7 +632,7 @@ async function resolveArticleShopeeUrl({
   category = '',
   shopeeAffiliateId = '',
   subId = '',
-  defaultSubId = 'webapp_gadgetku',
+  defaultSubId = 'webapp_kitabaudio',
   slug = '',
 }) {
   const candidate = selectBestShopeeCandidate(mainDescription, descriptionLinks, {
@@ -907,7 +907,7 @@ async function fetchRemoteSiteSettings() {
       return {
         autoPublishEnabled: true,
         autoSkipNonReview: true,
-        defaultSubId: 'webapp_gadgetku',
+        defaultSubId: 'webapp_kitabaudio',
         shopeeAffiliateId: '',
         autoBatchSize: DEFAULT_BATCH_SIZE,
       };
@@ -919,7 +919,7 @@ async function fetchRemoteSiteSettings() {
     return {
       autoPublishEnabled: f.autoPublishEnabled?.booleanValue !== false,
       autoSkipNonReview: f.autoSkipNonReview?.booleanValue !== false,
-      defaultSubId: f.defaultSubId?.stringValue || 'webapp_gadgetku',
+      defaultSubId: f.defaultSubId?.stringValue || 'webapp_kitabaudio',
       shopeeAffiliateId: f.shopeeAffiliateId?.stringValue || '',
       autoBatchSize,
     };
@@ -927,7 +927,7 @@ async function fetchRemoteSiteSettings() {
     return {
       autoPublishEnabled: true,
       autoSkipNonReview: true,
-      defaultSubId: 'webapp_gadgetku',
+      defaultSubId: 'webapp_kitabaudio',
       shopeeAffiliateId: '',
       autoBatchSize: DEFAULT_BATCH_SIZE,
     };
@@ -983,7 +983,7 @@ async function loadQueue() {
   } catch {
     return {
       channelId: CHANNEL_ID,
-      channelHandle: '@GadgetIn',
+      channelHandle: '@fernandagunsanchannel',
       backfillComplete: false,
       lastCatalogSyncAt: '',
       lastRunAt: '',
@@ -1135,6 +1135,43 @@ export function classifyArticleCategory(text, priceIdr = 0, categories = []) {
   const slugSet = new Set(slugs);
   const has = (s) => slugSet.has(s);
   const pick = (preferred, fallback = slugs[0] || 'umum') => (has(preferred) ? preferred : fallback);
+
+  // Branch 0: audio categories (KitabAudio / audio-centric clones)
+  if (has('iem') || has('tws') || has('headphone') || has('dac-amp') || has('speaker-mic')) {
+    if (
+      has('dac-amp') &&
+      /\b(dac|dongle|amp(?:lifier)?|soundcard|audio\s*interface|dap\b|digital\s+audio\s+player|bitperfect|crinear\s+protocol)\b/i.test(
+        hay
+      )
+    ) {
+      return 'dac-amp';
+    }
+    if (
+      has('tws') &&
+      /\b(tws|true\s+wireless|earbuds?|airpods|freebuds|melobuds|aeroclip|open\s*ear|momentum\s+true\s+wireless|ultra\s+open|earfun|wf-1000|buds\s*\d|space\s*travel)\b/i.test(
+        hay
+      )
+    ) {
+      return 'tws';
+    }
+    if (
+      has('headphone') &&
+      /\b(headphone|headset|over[- ]?ear|on[- ]?ear|wh-1000|xm[456]|ch7[23]0n|quietcomfort|mdr-|walkman|hd\s*6\d0|sundara|ath-m\d0x)\b/i.test(
+        hay
+      )
+    ) {
+      return 'headphone';
+    }
+    if (
+      has('iem') &&
+      /\b(iem|in[- ]?ear|earphone|ier[\s-]|moondrop|truthear|tangzu|kz\b|cca\b|tanchjim|simgot|kiwiears|kiwi\s+ears|7hz|letshuoer|dunu|thieaudio|fiio\s+f[dh]|chu\s*2|aria|blessing|hex[a]?|zero\s*2|salnotes|wan'er|ew\d00)\b/i.test(
+        hay
+      )
+    ) {
+      return 'iem';
+    }
+    if (has('speaker-mic')) return 'speaker-mic';
+  }
 
   // Branch A: product-type categories (JagatReview / broad-tech clones)
   if (
@@ -1358,7 +1395,7 @@ function sanitizeUniqueProductName(rawName, videoId, publishedAt, existingProduc
 function ensureTldr(rawTldr, productName) {
   const clean = String(rawTldr ?? '').replace(/\s+/g, ' ').trim().slice(0, 380);
   if (clean.length >= 30) return clean;
-  return `Ringkasan ${productName} mencakup poin utama, keunggulan, catatan minus, dan estimasi harga berdasarkan video referensi GadgetIn.`.slice(0, 380);
+  return `Ringkasan ${productName} mencakup poin utama, keunggulan, catatan minus, dan estimasi harga berdasarkan video referensi Fernanda Gunsan.`.slice(0, 380);
 }
 
 async function buildDeterministicArticle(video, existingSlugs, existingProductNames, defaultSubId, shopeeAffiliateId = '') {
@@ -1411,13 +1448,13 @@ async function buildDeterministicArticle(video, existingSlugs, existingProductNa
     youtube_url: `https://www.youtube.com/watch?v=${video.videoId}`,
     youtube_title: ytTitle,
     image: `${slug}.webp`,
-    image_alt: `Thumbnail video YouTube GadgetIn: ${productName}`,
+    image_alt: `Thumbnail video YouTube Fernanda Gunsan: ${productName}`,
     affiliate_url: shopeeRes.affiliateUrl,
     affiliate_url_source: shopeeRes.source,
     sub_id: subId,
     tldr: ensureTldr(shortDesc, productName),
     highlights: [
-      `Pembahasan utama mengacu pada video publik GadgetIn berjudul "${ytTitle}"`,
+      `Pembahasan utama mengacu pada video publik Fernanda Gunsan berjudul "${ytTitle}"`,
       `Masuk segmen ${catLabel} dengan estimasi harga ${formatPriceLabel(priceIdr)}`,
       'Perhatikan promo voucher toko resmi untuk mendapatkan harga terbaik',
       'Bandingkan varian memori dan garansi resmi sebelum checkout',
@@ -1425,7 +1462,7 @@ async function buildDeterministicArticle(video, existingSlugs, existingProductNa
     ].join('|'),
     pros: [
       `Menarik di kelas ${catLabel}`,
-      'Banyak dibahas dalam video ulasan GadgetIn',
+      'Banyak dibahas dalam video ulasan Fernanda Gunsan',
       'Opsi produk resmi tersedia di Shopee Mall / Star+',
     ].join('|'),
     cons: [
@@ -1438,7 +1475,7 @@ async function buildDeterministicArticle(video, existingSlugs, existingProductNa
       Brand: brand,
       Kategori: catLabel,
       Estimasi: formatPriceLabel(priceIdr),
-      Sumber: 'Ringkasan Video GadgetIn',
+      Sumber: 'Ringkasan Video Fernanda Gunsan',
     }),
     featured: 'false',
     status: 'publish',
@@ -1550,7 +1587,7 @@ function buildAiPrompt(video, mainDesc, categories = []) {
     : '';
 
   return [
-    'Tulis ringkasan artikel review gadget berbahasa Indonesia yang padat, objektif, orisinal, dan ramah pembaca HP berdasarkan video publik YouTube GadgetIn berikut.',
+    'Tulis ringkasan artikel review gadget berbahasa Indonesia yang padat, objektif, orisinal, dan ramah pembaca HP berdasarkan video publik YouTube Fernanda Gunsan berikut.',
     'Aturan ketat:',
     '- WAJIB ekstrak nama merek dan seri produk spesifik dari transkrip/subtitle video, deskripsi/chapter, dan komentar penonton.',
     '- DILARANG memakai nama atau merek generik/placeholder seperti "Tidak Disebutkan", "Edisi Kolaborasi", "Kustom / Butik", "Tablet Audio Unggulan", atau "HP Budget ...".',
@@ -1642,7 +1679,7 @@ async function finalizeAiArticleData({
     youtube_url: youtubeUrl,
     youtube_title: video.title.trim(),
     image: `${slug}.webp`,
-    image_alt: `Thumbnail video YouTube GadgetIn: ${productName}`,
+    image_alt: `Thumbnail video YouTube Fernanda Gunsan: ${productName}`,
     affiliate_url: shopeeRes.affiliateUrl,
     affiliate_url_source: shopeeRes.source,
     ai_model: aiModel,
@@ -1877,8 +1914,8 @@ async function generateArticleWithExternalLlm(
       apiKey: process.env.OPENROUTER_API_KEY,
       models: ['google/gemma-4-31b-it:free', 'nvidia/nemotron-3-ultra-550b-a55b:free'],
       headers: {
-        'HTTP-Referer': 'https://gadgetku.web.app',
-        'X-Title': 'GadgetKu Auto-Publisher',
+        'HTTP-Referer': 'https://kitabaudio.web.app',
+        'X-Title': 'KitabAudio Auto-Publisher',
       },
     });
   }

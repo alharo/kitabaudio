@@ -1,11 +1,11 @@
 {
-  "apiKey": "AIzaSyC9Y9sHouGTaookQ2SCw0SG7noCCZRxJWg",
-  "appId": "1:194165461891:web:205110466c4f5d871b1cb6",
-  "authDomain": "gadgetku-id.firebaseapp.com",
-  "messagingSenderId": "194165461891",
-  "projectId": "gadgetku-id",
-  "projectNumber": "194165461891",
-  "storageBucket": "gadgetku-id.firebasestorage.app",
+  "apiKey": "AIzaSyCkVj6zK4hd0KdoWeJ_cbgQbbsWHM2BV5k",
+  "appId": "1:435113876524:web:7f90f8269c2b7d3a654589",
+  "authDomain": "kitabaudio.firebaseapp.com",
+  "messagingSenderId": "435113876524",
+  "projectId": "kitabaudio",
+  "projectNumber": "435113876524",
+  "storageBucket": "kitabaudio.firebasestorage.app",
   "version": "2",
   "firestoreDatabaseId": "(default)"
 }

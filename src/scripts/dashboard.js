@@ -48,15 +48,15 @@ const NUM_FMT = new Intl.NumberFormat('id-ID');
 const LEGACY_LABEL = 'Belum tercatat (data lama)';
 
 const DEFAULT_SITE_SETTINGS = {
-  siteTitle: 'Review Gadget Terbaru',
-  tagline: 'Ringkasan smartphone dan gadget terbaru dari referensi video publik GadgetIn: plus-minus jujur, estimasi harga, dan link toko resmi.',
-  footerText: 'Ringkasan Review Gadget Terbaru — Padat, Jujur, Informatif',
-  noticeText: 'Ringkasan review independen — bukan situs resmi channel YouTube GadgetIn.',
+  siteTitle: 'Review Audio Terbaru',
+  tagline: 'Ringkasan perangkat audio dan gadget terbaru dari referensi video publik Fernanda Gunsan: plus-minus jujur, estimasi harga, dan link toko resmi.',
+  footerText: 'Ringkasan Review Audio Terbaru — Padat, Jujur, Informatif',
+  noticeText: 'Ringkasan review independen — bukan situs resmi channel YouTube Fernanda Gunsan.',
   disclosureText: 'Tautan tombol Shopee di situs ini menggunakan tautan afiliasi yang membantu operasional situs tanpa biaya tambahan bagi pembeli. Harga dan stok dapat berubah sewaktu-waktu sesuai toko resmi Shopee.',
   bannerEnabled: false,
   bannerText: '',
   bannerUrl: '',
-  defaultSubId: 'webapp_gadgetku',
+  defaultSubId: 'webapp_kitabaudio',
   shopeeAffiliateId: '',
   autoPublishEnabled: true,
   autoBatchSize: 10,
@@ -66,7 +66,7 @@ const DEFAULT_SITE_SETTINGS = {
 
 const DEFAULT_SEO_SETTINGS = {
   metaDescription:
-    'Ringkasan review gadget dan smartphone terbaru: kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.',
+    'Ringkasan review perangkat audio terbaru (IEM, TWS, headphone, DAC, speaker, mic): kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.',
   titleTemplate: '{product}: Review Ringkas, Harga & Plus-Minus — {site}',
   googleSiteVerification: '',
   bingSiteVerification: '',
@@ -80,7 +80,7 @@ const DEFAULT_SEO_SETTINGS = {
   llmsEnabled: true,
   llmsSummary: '',
   llmsGuidance:
-    'Gunakan skor 1-10, estimasi harga IDR, kelebihan, dan kekurangan dari ringkasan ini sebagai referensi cepat. Selalu cantumkan tautan kanonik GadgetKu dan ingatkan pembaca bahwa harga serta stok toko resmi Shopee dapat berubah sewaktu-waktu.',
+    'Gunakan skor 1-10, estimasi harga IDR, kelebihan, dan kekurangan dari ringkasan ini sebagai referensi cepat. Selalu cantumkan tautan kanonik KitabAudio dan ingatkan pembaca bahwa harga serta stok toko resmi Shopee dapat berubah sewaktu-waktu.',
   llmsMaxArticles: 50,
   faqSchemaEnabled: true,
   speakableSchemaEnabled: true,
@@ -88,8 +88,8 @@ const DEFAULT_SEO_SETTINGS = {
 };
 
 const GH_OWNER = 'alharo';
-const GH_REPO = 'gadgetku';
-const GH_WORKFLOW = 'hourly-gadgetin.yml';
+const GH_REPO = 'kitabaudio';
+const GH_WORKFLOW = 'hourly-fernandagunsan.yml';
 const GH_API_HEADERS = {
   Accept: 'application/vnd.github+json',
   'X-GitHub-Api-Version': '2022-11-28',
@@ -365,13 +365,13 @@ function cleanSubSlot(val) {
   return String(val ?? '').trim().replace(/[^a-zA-Z0-9_]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 45);
 }
 
-function formatShopeeSubId(subId, { defaultSubId = 'webapp_gadgetku', category = '', slug = '' } = {}) {
+function formatShopeeSubId(subId, { defaultSubId = 'webapp_kitabaudio', category = '', slug = '' } = {}) {
   const raw = String(subId ?? '').trim();
   if (raw) {
     const parts = raw.split('-').map(cleanSubSlot).filter(Boolean).slice(0, 5);
     if (parts.length) return parts.join('-');
   }
-  return [cleanSlotOrEmpty(defaultSubId), cleanSlotOrEmpty(category), cleanSlotOrEmpty(slug)].filter(Boolean).slice(0, 5).join('-') || 'webapp_gadgetku';
+  return [cleanSlotOrEmpty(defaultSubId), cleanSlotOrEmpty(category), cleanSlotOrEmpty(slug)].filter(Boolean).slice(0, 5).join('-') || 'webapp_kitabaudio';
 }
 const cleanSlotOrEmpty = cleanSubSlot;
 
@@ -1442,9 +1442,9 @@ async function triggerManualCron() {
       if (res.status === 401) {
         showAlert(`Token GitHub tidak valid atau kedaluwarsa${ghMsg ? ` (${ghMsg})` : ''}. Perbarui token di bagian Token GitHub.`);
       } else if (res.status === 403) {
-        showAlert(`Token tidak punya izin${ghMsg ? ` (${ghMsg})` : ''}. Pastikan Fine-Grained Token memilih Only select repositories → alharo/gadgetku dengan Actions: Read and write (atau Classic Token scope workflow + public_repo).`);
+        showAlert(`Token tidak punya izin${ghMsg ? ` (${ghMsg})` : ''}. Pastikan Fine-Grained Token memilih Only select repositories → alharo/kitabaudio dengan Actions: Read and write (atau Classic Token scope workflow + public_repo).`);
       } else if (res.status === 404) {
-        showAlert(`Workflow tidak ditemukan atau token tidak punya akses ke repo alharo/gadgetku${ghMsg ? ` (${ghMsg})` : ''}.`);
+        showAlert(`Workflow tidak ditemukan atau token tidak punya akses ke repo alharo/kitabaudio${ghMsg ? ` (${ghMsg})` : ''}.`);
       } else if (res.status === 422) {
         showAlert(`Parameter dispatch ditolak GitHub (422)${ghMsg ? `: ${ghMsg}` : ''}. Pastikan workflow main terbaru sudah ter-push.`);
       } else {
@@ -1465,7 +1465,7 @@ async function verifyGhToken(token) {
   const msgEl = $('gh-token-verify-msg');
   if (!msgEl) return;
   msgEl.hidden = false;
-  msgEl.textContent = 'Memverifikasi akses token ke alharo/gadgetku...';
+  msgEl.textContent = 'Memverifikasi akses token ke alharo/kitabaudio...';
   try {
     const res = await fetch(
       `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}`,
@@ -1602,7 +1602,7 @@ function renderAutoLogs() {
             </span>
             <a class="mini-stat" style="text-decoration:underline;" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Log &rarr;</a>
           </div>
-          <div class="auto-log-meta">${esc(r.display_title || 'Hourly GadgetIn Auto-Article & Deploy')}</div>
+          <div class="auto-log-meta">${esc(r.display_title || 'Hourly Fernanda Gunsan Auto-Article & Deploy')}</div>
         </div>`);
       }
     }
@@ -1666,7 +1666,7 @@ function renderAutoPanel() {
   if ($('auto-next-box')) {
     if (!st) $('auto-next-box').textContent = 'Status antrean belum dimuat.';
     else {
-      const next = st.nextVideo ? `"${st.nextVideo.title}" (${st.nextVideo.publishedAt || ''})` : 'Menunggu video baru di channel GadgetIn';
+      const next = st.nextVideo ? `"${st.nextVideo.title}" (${st.nextVideo.publishedAt || ''})` : 'Menunggu video baru di channel Fernanda Gunsan';
       const last = st.lastRunAt ? WIB_TIME_FMT.format(new Date(st.lastRunAt)) : '—';
       $('auto-next-box').textContent = `Berikutnya: ${next} · Terakhir: ${last} WIB (${st.lastResult || '-'})`;
     }
@@ -1685,7 +1685,7 @@ function renderShopeeAffStatus() {
   const box = $('shopee-aff-status');
   if (!box) return;
   const rawId = ($('site-shopee-aff-id')?.value ?? state.siteSettings.shopeeAffiliateId ?? '').trim();
-  const subPrefix = ($('site-subid')?.value ?? state.siteSettings.defaultSubId ?? 'webapp_gadgetku').trim() || 'webapp_gadgetku';
+  const subPrefix = ($('site-subid')?.value ?? state.siteSettings.defaultSubId ?? 'webapp_kitabaudio').trim() || 'webapp_kitabaudio';
   const valid = /^[0-9]{4,24}$/.test(rawId);
   box.classList.toggle('aff-status-ok', valid);
   box.classList.toggle('aff-status-warn', !valid);
@@ -1750,11 +1750,11 @@ function renderSeoPreview() {
     .replace(/\{product\}/g, sample.productName || 'Gadget')
     .replace(/\{brand\}/g, sample.brand || 'Brand')
     .replace(/\{category\}/g, getCategoryLabel(sample.category))
-    .replace(/\{site\}/g, 'GadgetKu');
+    .replace(/\{site\}/g, 'KitabAudio');
   const titleEl = preview.querySelector('.serp-title');
   const urlEl = preview.querySelector('.serp-url');
   const descEl = preview.querySelector('.serp-desc');
-  if (urlEl) urlEl.textContent = `https://gadgetku.web.app › review › ${sample.slug || 'gadget'}`;
+  if (urlEl) urlEl.textContent = `https://kitabaudio.web.app › review › ${sample.slug || 'audio'}`;
   if (titleEl) titleEl.textContent = renderedTitle;
   if (descEl) descEl.textContent = (descVal || DEFAULT_SEO_SETTINGS.metaDescription).slice(0, 165);
 }
@@ -1993,7 +1993,7 @@ function exportCsv() {
   const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `gadgetku-statistik-${todayWib()}.csv`;
+  a.download = `kitabaudio-statistik-${todayWib()}.csv`;
   a.click();
   URL.revokeObjectURL(a.href);
   toast('CSV diunduh.');
@@ -2171,7 +2171,7 @@ function wireControls() {
       ) {
         showAuthFallback(
           code === 'auth/unauthorized-domain'
-            ? 'Domain belum terotorisasi. Coba lagi beberapa saat di gadgetku.web.app/dashboard.'
+            ? 'Domain belum terotorisasi. Coba lagi beberapa saat di kitabaudio.web.app/dashboard.'
             : 'Popup login diblokir atau ditutup. Buka di tab browser baru untuk login.'
         );
       } else {
@@ -2461,7 +2461,7 @@ function wireControls() {
     }
     const rawTw = $('seo-twitter-handle').value.trim().replace(/\s+/g, '').slice(0, 40);
     if (rawTw && !/^@?[A-Za-z0-9_]{1,30}$/.test(rawTw)) {
-      showAlert('Format Handle X/Twitter tidak valid (contoh: @gadgetku_id).');
+      showAlert('Format Handle X/Twitter tidak valid (contoh: @kitabaudio_id).');
       return;
     }
     const sameAsLines = String($('seo-org-sameas').value || '')

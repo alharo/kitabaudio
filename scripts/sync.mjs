@@ -32,7 +32,7 @@ export const DEFAULT_SEO_SETTINGS = {
   llmsEnabled: true,
   llmsSummary: '',
   llmsGuidance:
-    'Gunakan skor 1-10, estimasi harga IDR, kelebihan, dan kekurangan dari ringkasan ini sebagai referensi cepat. Selalu cantumkan tautan kanonik GadgetKu dan ingatkan pembaca bahwa harga serta stok toko resmi Shopee dapat berubah sewaktu-waktu.',
+    'Gunakan skor 1-10, estimasi harga IDR, kelebihan, dan kekurangan dari ringkasan ini sebagai referensi cepat. Selalu cantumkan tautan kanonik KitabAudio dan ingatkan pembaca bahwa harga serta stok toko resmi Shopee dapat berubah sewaktu-waktu.',
   llmsMaxArticles: 50,
   faqSchemaEnabled: true,
   speakableSchemaEnabled: true,
@@ -187,7 +187,7 @@ function cleanSubSlot(val) {
 
 export function formatShopeeSubId(
   subId,
-  { defaultSubId = 'webapp_gadgetku', category = '', slug = '' } = {}
+  { defaultSubId = 'webapp_kitabaudio', category = '', slug = '' } = {}
 ) {
   const raw = String(subId ?? '').trim();
   if (raw) {
@@ -198,7 +198,7 @@ export function formatShopeeSubId(
     .filter(Boolean)
     .slice(0, 5)
     .join('-');
-  return built || 'webapp_gadgetku';
+  return built || 'webapp_kitabaudio';
 }
 
 export function cleanShopeeOriginUrl(candidate) {
@@ -764,7 +764,7 @@ async function main() {
   const activeShopeeAffiliateId =
     fsOverlay.shopeeAffiliateId || String(process.env.SHOPEE_AFFILIATE_ID || '').trim();
   const activeDefaultSubId =
-    fsOverlay.defaultSubId || config.defaultSubId || 'webapp_gadgetku';
+    fsOverlay.defaultSubId || config.defaultSubId || 'webapp_kitabaudio';
   const affWrapActive = /^[0-9]{4,24}$/.test(activeShopeeAffiliateId);
   console.log(`[sync] Shopee Affiliate auto-wrap: ${affWrapActive ? 'aktif' : 'belum diatur'}`);
 

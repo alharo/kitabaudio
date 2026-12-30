@@ -1,8 +1,8 @@
-name: Hourly GadgetIn Auto-Article & Deploy
-run-name: ${{ github.event_name == 'workflow_dispatch' && (inputs.source == 'cron' && 'Auto Cron (Cloudflare)' || 'Manual Dispatch') || 'Hourly GadgetIn Auto-Article & Deploy' }}
+name: Hourly Fernanda Gunsan Auto-Article & Deploy
+run-name: ${{ github.event_name == 'workflow_dispatch' && (inputs.source == 'cron' && 'Auto Cron (Cloudflare)' || 'Manual Dispatch') || 'Hourly Fernanda Gunsan Auto-Article & Deploy' }}
 
 on:
-  # Penjadwalan per jam (17 * * * *) sekarang ditangani oleh Cloudflare Worker `gadgetku-cron`
+  # Penjadwalan per jam ditangani oleh Cloudflare Worker cron
   # yang memanggil workflow_dispatch agar tidak pernah di-drop oleh scheduler GitHub Actions.
   workflow_dispatch:
     inputs:
@@ -27,7 +27,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: gadgetku-deploy
+  group: kitabaudio-deploy
   cancel-in-progress: false
 
 jobs:
@@ -46,7 +46,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Buat artikel otomatis dari channel YouTube GadgetIn (sesuai setting Dashboard)
+      - name: Buat artikel otomatis dari channel YouTube Fernanda Gunsan (sesuai setting Dashboard)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -56,7 +56,7 @@ jobs:
           SHOPEE_AFFILIATE_ID: ${{ secrets.SHOPEE_AFFILIATE_ID }}
           AUTO_PUBLISH_COUNT: ${{ inputs.count }}
           AUTO_PUBLISH_SOURCE: ${{ inputs.source }}
-        run: node scripts/auto-publish-gadgetin.mjs
+        run: node scripts/auto-publish-fernandagunsan.mjs
 
       - name: Sinkronisasi artikel (CSV + Firestore + optional Sheet/OpenAPI)
         env:
@@ -79,13 +79,13 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/ src/assets/images/
-            git commit -m "chore(auto): publish hourly GadgetIn review batch [skip ci]"
+            git commit -m "chore(auto): publish hourly Fernanda Gunsan review batch [skip ci]"
             git push
           else
             echo "Tidak ada perubahan data/gambar baru untuk di-commit."
           fi
 
-      - name: Deploy ke Firebase Hosting (gadgetku.web.app)
+      - name: Deploy ke Firebase Hosting (kitabaudio.web.app)
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
         run: |
@@ -93,7 +93,7 @@ jobs:
             echo "::warning::Secret FIREBASE_TOKEN belum diisi di repository Settings -> Secrets and variables -> Actions. Melewati langkah deploy."
             exit 0
           fi
-          npx -y firebase-tools@latest deploy --only hosting --project gadgetku-id --non-interactive
+          npx -y firebase-tools@latest deploy --only hosting --project kitabaudio --non-interactive
 
       - name: Submit URL terbaru ke IndexNow & WebSub
         env:

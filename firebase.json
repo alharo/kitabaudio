@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "gadgetku",
+    "site": "kitabaudio",
     "public": "dist",
     "cleanUrls": true,
     "trailingSlash": false,

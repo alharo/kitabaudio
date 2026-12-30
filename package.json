@@ -1,9 +1,9 @@
 {
-  "name": "gadgetku",
+  "name": "kitabaudio",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Ringkasan review gadget terbaru Indonesia — padat, jujur, ringan di HP (Pola 1 Static SEO Affiliate Pipeline)",
+  "description": "Ringkasan review perangkat audio terbaru Indonesia — padat, jujur, ringan di HP (Pola 1 Static SEO Affiliate Pipeline)",
   "engines": {
     "node": ">=20"
   },
@@ -12,10 +12,10 @@
     "build": "node scripts/build.mjs",
     "verify": "node scripts/verify-build.mjs",
     "preview": "npx -y firebase-tools@latest emulators:start --only hosting",
-    "auto-article": "node scripts/auto-publish-gadgetin.mjs",
-    "sync-dates": "node scripts/auto-publish-gadgetin.mjs --sync-dates",
+    "auto-article": "node scripts/auto-publish-fernandagunsan.mjs",
+    "sync-dates": "node scripts/auto-publish-fernandagunsan.mjs --sync-dates",
     "submit-seo": "node scripts/submit-search-engines.mjs",
-    "deploy": "npm run build && npm run verify && npx -y firebase-tools@latest deploy --only hosting --project gadgetku-id --non-interactive"
+    "deploy": "npm run build && npm run verify && npx -y firebase-tools@latest deploy --only hosting --project kitabaudio --non-interactive"
   },
   "devDependencies": {
     "@google/genai": "^3.12.0",
