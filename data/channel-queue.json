@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T22:29:47.086Z",
-  "lastResult": "published:oppo-find-x10",
+  "lastRunAt": "2026-12-30T23:29:55.248Z",
+  "lastResult": "published:vivo-v80",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -18,11 +18,40 @@
     "aW9Ad_nHo1w",
     "odmUZmF6mBI",
     "6c6uL_ubNJw",
-    "2r2FGurv5RY"
+    "2r2FGurv5RY",
+    "kjqOUpPw6_4"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T23:29:55.248Z",
+      "trigger": "cron",
+      "runId": "52862259052",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "vivo-v80",
+          "productName": "Vivo V80",
+          "videoId": "kjqOUpPw6_4",
+          "videoDate": "2026-11-21",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "gtyq2WhBPVA",
+          "title": "Kenapa AIO gak ada Kipas Tengah di CPU? kaya Noctua NL-LC1",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-30T22:29:47.086Z",
       "trigger": "cron",
@@ -1921,5 +1950,12 @@
       "description": ""
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "videoId": "gtyq2WhBPVA",
+      "title": "Kenapa AIO gak ada Kipas Tengah di CPU? kaya Noctua NL-LC1",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-30T23:29:42.164Z"
+    }
+  ]
 }
