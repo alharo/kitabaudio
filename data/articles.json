@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T21:59:36.946Z",
+  "lastSyncedAt": "2026-12-30T22:11:02.853Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 11,
+  "totalArticles": 12,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -545,6 +545,54 @@
         "ANC": "Available",
         "Connectivity": "Wireless Bluetooth",
         "Price Category": "Entry-Level"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "aune-ar3000",
+      "title": "Review Aune AR3000: Headphone Open-Back Terbaik",
+      "productName": "Aune AR3000",
+      "brand": "Aune",
+      "category": "headphone",
+      "priceIdr": 3800000,
+      "priceLabel": "~Rp 3,8 jt",
+      "score": 9.2,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-28",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6c6uL_ubNJw",
+      "youtubeTitle": "Headphone Terbaik 2026 - Aune AR3000",
+      "image": "aune-ar3000.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Aune AR3000",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fopaanlp%2F450998050%2F3690139560%3F__mobile__%3D1&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000",
+      "subId": "webapp_kitabaudio_headphone_aunear3000",
+      "tldr": "Aune AR3000 adalah headphone open-back dinamis dengan harga sekitar Rp3,8 juta yang menawarkan tonal natural dan nilai terbaik di bawah Rp10 juta.",
+      "highlights": [
+        "Menggunakan dynamic driver dengan tuning tonal yang sangat rapi dan natural.",
+        "Soundstage terasa luas dengan imaging kiri-kanan yang sangat baik.",
+        "Sangat mudah didorong (drivability) menggunakan dongle DAC atau laptop.",
+        "Desain earpad mesh yang nyaman dengan posisi driver miring ergonomis.",
+        "Alternatif hemat yang kompetitif dibanding Sennheiser HD600/650 dan Hifiman Edition XV."
+      ],
+      "pros": [
+        "Timbre natural khas dynamic driver tanpa kesan peang atau cempreng.",
+        "Kelengkapan kabel sudah langsung mendapat opsi 3.5mm dan 4.4mm balanced.",
+        "Kemudahan driving yang tinggi dengan impedansi rendah 27 Ohm."
+      ],
+      "cons": [
+        "Fitting cenderung longgar (loose fit) dan penjepitan headband tidak terlalu kuat.",
+        "Ketersediaan suku cadang seperti earpad pengganti pihak ketiga masih terbatas."
+      ],
+      "buyIf": "Anda mencari headphone open-back di bawah Rp10 juta dengan timbre natural, vokal jernih, dan soundstage luas yang mudah didorong tanpa amplifier mahal.",
+      "skipIf": "Anda lebih menyukai headphone dengan cengkraman clamping force yang kuat atau sangat fanatik dengan kecepatan detail driver planar.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Impedance": "27 Ohm",
+        "Sensitivity": "115 dB SPL",
+        "Cable": "Detachable 3.5mm and 4.4mm included",
+        "Type": "Open-back Over-Ear"
       },
       "featured": false,
       "status": "publish"

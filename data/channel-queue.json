@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T21:59:35.173Z",
-  "lastResult": "published:qcy-melobuds-n20-pro-2026-12",
+  "lastRunAt": "2026-12-30T22:11:00.190Z",
+  "lastResult": "published:aune-ar3000",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -16,11 +16,34 @@
     "MF5jPqwn1P0",
     "WaUq6YiinlQ",
     "aW9Ad_nHo1w",
-    "odmUZmF6mBI"
+    "odmUZmF6mBI",
+    "6c6uL_ubNJw"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T22:11:00.190Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52850127774",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "aune-ar3000",
+          "productName": "Aune AR3000",
+          "videoId": "6c6uL_ubNJw",
+          "videoDate": "2026-11-28",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T21:59:35.173Z",
       "trigger": "workflow_dispatch",
