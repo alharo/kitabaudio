@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T21:36:17.708Z",
-  "lastResult": "published:3 (sony-mdr-3r...)",
+  "lastRunAt": "2026-12-30T21:39:47.438Z",
+  "lastResult": "published:2 (earfun-wave-pro-x...)",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -13,11 +13,44 @@
     "dwxv-FAC0XE",
     "y5vT2V8O1e0",
     "h29M_szY7uI",
-    "MF5jPqwn1P0"
+    "MF5jPqwn1P0",
+    "WaUq6YiinlQ",
+    "aW9Ad_nHo1w"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T21:39:47.438Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52845335636",
+      "batchTarget": 2,
+      "status": "published",
+      "publishedCount": 2,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "earfun-wave-pro-x",
+          "productName": "EarFun Wave Pro X",
+          "videoId": "WaUq6YiinlQ",
+          "videoDate": "2026-12-05",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "qcy-melobuds-n20-pro",
+          "productName": "QCY Melobuds N20 Pro",
+          "videoId": "aW9Ad_nHo1w",
+          "videoDate": "2026-12-04",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "2 artikel diposting"
+    },
     {
       "at": "2026-12-30T21:36:17.708Z",
       "trigger": "workflow_dispatch",
@@ -223,7 +256,7 @@
       "publishedText": "",
       "publishedExact": true,
       "durationSec": 1661,
-      "description": "Semua Headphone Wireless Terbaik 2026 yang gua punya dan gua bisa review gua taro sini yak. sisanya baca kitab aja sbenernya itu setiap hari lebih akurat lebih update.\n\nShopee | Tiktokshop:\nTozo H100: https://s.shopee.co.id/9Kk9WUO0uH |  https://vt.tokopedia.com/t/ZS95XjxGWTkXL-r6ewB/\nSony WH-CH530: https://s.shopee.co.id/1151bDwAaQ |  https://vt.tokopedia.com/t/ZS95XjGV9NbVq-Rq03d/\nFiiO EH11: https://s.shopee.co.id/5VXQxWsONe | https://vt.tokopedia.com/t/ZS95X6d5p6jD6-LMZpt/\nTOZO H20: https://s.shopee.co.id/9Kk9Wch7lw |  https://vt.tokopedia.com/t/ZS95X66UMWa5W-6JmxP/\nEarFun Tune Pro: https://s.shopee.co.id/20xYnAmEfq |  https://vt.tokopedia.com/t/ZS95X6rGruDRt-FlNpB/\nROSESELSA Cambrian HR2: https://s.shopee.co.id/6q2oY5RvYn |  https://vt.tokopedia.com/t/ZS95X6amMejCC-0ZfWa/\nFiiO EH13: https://s.shopee.co.id/6q2oY7o9Kd |  https://vt.tokopedia.com/t/ZS95X6VMFnMxQ-nZ8Zt/\nMoondrop EDGE 2: -\nTanchjim Rita: https://s.shopee.co.id/8pnxqpneXm\nSony WH-CH730N: https://s.shopee.co.id/AKcgig2rdu |  https://vt.tokopedia.com/t/ZS95X67swvdwc-tvvuU/\nLenovo Idea Tab: https://s.shopee.co.id/9pgQ7oL18z\nEarFun Wave Pro X: https://s.shopee.co.id/9zzqK9x2DX\nSoundcore Space 2: https://s.shopee.co.id/6fjOM3ugby |  https://vt.tokopedia.com/t/ZS95XB896vfJk-s5ZCz/\nSony WH-1000XM4C: https://s.shopee.co.id/3VmMaIEOjG\nBose QuietComfort: https://s.shopee.co.id/W8l1V7dnn\nSony WH 1000XM5: https://s.shopee.co.id/gSBD78Uot\nSONY WH-1000XM6: https://s.shopee.co.id/4B23NbAjZr\nBose QuietComfort Ultra: https://s.shopee.co.id/6An7lKoRW3\nJBL Tour One M3: https://s.shopee.co.id/7Afey7RLC2\nSENNHEISER Momentum 5: https://s.shopee.co.id/1gKiP6dHBX\nSENNHEISER HDB 630: https://s.shopee.co.id/8KrcLOvyng\nSony WH-1000XX: https://s.shopee.co.id/2VtpOi350I\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lyn"
+      "description": "Semua Headphone Wireless Terbaik 2026 yang gua punya dan gua bisa review gua taro sini yak. sisanya baca kitab aja sbenernya itu setiap hari lebih akurat lebih update.\n\nShopee | Tiktokshop:\nTozo H100: https://s.shopee.co.id/9Kk9WUO0uH |  https://vt.tokopedia.com/t/ZS95XjxGWT...\nSony WH-CH530: https://s.shopee.co.id/1151bDwAaQ |  https://vt.tokopedia.com/t/ZS95XjGV9N...\nFiiO EH11: https://s.shopee.co.id/5VXQxWsONe | https://vt.tokopedia.com/t/ZS95X6d5p6...\nTOZO H20: https://s.shopee.co.id/9Kk9Wch7lw |  https://vt.tokopedia.com/t/ZS95X66UMW...\nEarFun Tune Pro: https://s.shopee.co.id/20xYnAmEfq |  https://vt.tokopedia.com/t/ZS95X6rGru...\nROSESELSA Cambrian HR2: https://s.shopee.co.id/6q2oY5RvYn |  https://vt.tokopedia.com/t/ZS95X6amMe...\nFiiO EH13: https://s.shopee.co.id/6q2oY7o9Kd |  https://vt.tokopedia.com/t/ZS95X6VMFn...\nMoondrop EDGE 2: -\nTanchjim Rita: https://s.shopee.co.id/8pnxqpneXm\nSony WH-CH730N: https://s.shopee.co.id/AKcgig2rdu |  https://vt.tokopedia.com/t/ZS95X67swv...\nLenovo Idea Tab: https://s.shopee.co.id/9pgQ7oL18z\nEarFun Wave Pro X: https://s.shopee.co.id/9zzqK9x2DX\nSoundcore Space 2: https://s.shopee.co.id/6fjOM3ugby |  https://vt.tokopedia.com/t/ZS95XB896v...\nSony WH-1000XM4C: https://s.shopee.co.id/3VmMaIEOjG\nBose QuietComfort: https://s.shopee.co.id/W8l1V7dnn\nSony WH 1000XM5: https://s.shopee.co.id/gSBD78Uot\nSONY WH-1000XM6: https://s.shopee.co.id/4B23NbAjZr\nBose QuietComfort Ultra: https://s.shopee.co.id/6An7lKoRW3\nJBL Tour One M3: https://s.shopee.co.id/7Afey7RLC2\nSENNHEISER Momentum 5: https://s.shopee.co.id/1gKiP6dHBX\nSENNHEISER HDB 630: https://s.shopee.co.id/8KrcLOvyng\nSony WH-1000XX: https://s.shopee.co.id/2VtpOi350I\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 -Intro\n0:19 - Disclaimer & Support Channel\n0:50 - 300k sampe 1jutaan\n12:59 - Tap In Brand Tablet\n14:43 - 2juta - 3 juta\n18:46 - 4 juta hingga tak terbatas\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #bluetoothspeaker #bluetoothheadphones #wirelessheadphones"
     },
     {
       "videoId": "aW9Ad_nHo1w",

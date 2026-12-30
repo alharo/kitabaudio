@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T21:36:20.308Z",
+  "lastSyncedAt": "2026-12-30T21:39:49.229Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 8,
+  "totalArticles": 10,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -403,6 +403,100 @@
         "Video Recording": "4K 30fps / LOG Mode",
         "Audio Support": "Hi-Res Bit-Perfect Streaming",
         "OS": "Funtouch OS"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-wave-pro-x",
+      "title": "Review EarFun Wave Pro X: Headphone Wireless Nyaman Bersuara Mewah",
+      "productName": "EarFun Wave Pro X",
+      "brand": "EarFun",
+      "category": "headphone",
+      "priceIdr": 1900000,
+      "priceLabel": "~Rp 1,9 jt",
+      "score": 8.8,
+      "verdictBadge": "Best Value Over-Ear",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-05",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WaUq6YiinlQ",
+      "youtubeTitle": "Headphone Bluetooth Terbaik 2026 Uncut Extended Version",
+      "image": "earfun-wave-pro-x.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: EarFun Wave Pro X",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fopaanlp%2F377464282%2F48769235674%3F__mobile__%3D1&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr",
+      "subId": "webapp_kitabaudio_headphone_earfunwavepr",
+      "tldr": "EarFun Wave Pro X menawarkan kenyamanan earpads lebar, baterai awet hingga 90 jam, dan kualitas suara mewah dengan harga terjangkau.",
+      "highlights": [
+        "Dukungan custom parametric equalizer untuk tuning suara yang lebih fleksibel.",
+        "Baterai sangat awet dengan daya tahan diklaim hingga 90 jam penggunaan.",
+        "Desain earpads sangat lebar dan lega untuk kenyamanan fitting jangka panjang.",
+        "Sudah mendukung mode kabel Type-C yang praktis sambil mengisi daya.",
+        "Performa ANC (Active Noise Cancellation) cukup solid untuk meredam bising."
+      ],
+      "pros": [
+        "Fitting sangat nyaman dan tidak cepat membuat pegal di telinga.",
+        "Kualitas suara default meningkat drastis setelah disesuaikan lewat parametrik EQ.",
+        "Fitur koneksi kabel Type-C mempertahankan konfigurasi EQ terakhir."
+      ],
+      "cons": [
+        "Kualitas mikrofon belum sebaik jajaran flagship dari Sony atau Bose.",
+        "Karakter suara default tanpa EQ terasa kurang optimal."
+      ],
+      "buyIf": "Anda mencari headphone over-ear budget menengah yang sangat nyaman untuk pemakaian lama dengan daya tahan baterai ekstra panjang.",
+      "skipIf": "Anda membutuhkan mikrofon internal berkualitas tinggi untuk panggilan kerja profesional di tempat umum yang bising.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Battery Life": "Up to 90 hours",
+        "Connectivity": "Bluetooth, Type-C Audio",
+        "EQ Support": "Parametric Equalizer via App",
+        "ANC": "Available"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "qcy-melobuds-n20-pro",
+      "title": "Review QCY Melobuds N20 Pro: TWS 200 Ribuan Berfitur Lengkap",
+      "productName": "QCY Melobuds N20 Pro",
+      "brand": "QCY",
+      "category": "tws",
+      "priceIdr": 250000,
+      "priceLabel": "~Rp 250 rb",
+      "score": 8.8,
+      "verdictBadge": "Best Value TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aW9Ad_nHo1w",
+      "youtubeTitle": "TWS 200ribu Rasa 1jt, QCY Melobuds N20 Pro",
+      "image": "qcy-melobuds-n20-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: QCY Melobuds N20 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DQCY%2520Melobuds%2520N20%2520Pro%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn",
+      "subId": "webapp_kitabaudio_tws_qcymelobudsn",
+      "tldr": "QCY Melobuds N20 Pro adalah TWS seharga 250 ribuan yang sangat worth it berkat fitur parametrik EQ, codec LDAC, ANC lumayan, dan daya tahan baterai hingga 40 jam.",
+      "highlights": [
+        "Dilengkapi fitur parametrik EQ profesional di aplikasinya",
+        "Mendukung codec audio LDAC untuk kualitas suara lebih baik",
+        "Fitur Active Noise Cancellation (ANC) yang cukup kedap",
+        "Dual device connection yang praktis ke HP dan laptop",
+        "Daya tahan baterai diklaim mampu bertahan hingga 40 jam"
+      ],
+      "pros": [
+        "Suara bisa disesuaikan sangat rapi menggunakan parametrik EQ",
+        "Fitur lengkap di kelas harga 200 ribuan",
+        "Koneksi stabil dan mendukung dual device"
+      ],
+      "cons": [
+        "Imaging stereo standar khas kelas entry-level",
+        "Ada sedikit tekanan di telinga saat ANC diaktifkan"
+      ],
+      "buyIf": "Anda mencari TWS murah di kisaran 200 ribuan yang memiliki fitur parametrik EQ dan codec LDAC.",
+      "skipIf": "Anda terganggu dengan tekanan ANC di telinga atau mencari TWS dengan staging yang sangat luas.",
+      "specs": {
+        "codec": "LDAC",
+        "baterai": "Up to 40 jam",
+        "fitur_utama": "Parametrik EQ, ANC, Dual Device Connection"
       },
       "featured": false,
       "status": "publish"
