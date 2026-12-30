@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T22:11:00.190Z",
-  "lastResult": "published:aune-ar3000",
+  "lastRunAt": "2026-12-30T22:29:47.086Z",
+  "lastResult": "published:oppo-find-x10",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -17,11 +17,34 @@
     "WaUq6YiinlQ",
     "aW9Ad_nHo1w",
     "odmUZmF6mBI",
-    "6c6uL_ubNJw"
+    "6c6uL_ubNJw",
+    "2r2FGurv5RY"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T22:29:47.086Z",
+      "trigger": "cron",
+      "runId": "52853271309",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "oppo-find-x10",
+          "productName": "Oppo Find X10",
+          "videoId": "2r2FGurv5RY",
+          "videoDate": "2026-11-26",
+          "category": "speaker-mic",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T22:11:00.190Z",
       "trigger": "workflow_dispatch",

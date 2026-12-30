@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T22:21:31.130Z",
+  "lastSyncedAt": "2026-12-30T22:29:50.148Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 12,
+  "totalArticles": 13,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -593,6 +593,52 @@
         "Sensitivity": "115 dB SPL",
         "Cable": "Detachable 3.5mm and 4.4mm included",
         "Type": "Open-back Over-Ear"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "oppo-find-x10",
+      "title": "Review Oppo Find X10: Kamera Flagship Lawan iPhone",
+      "productName": "Oppo Find X10",
+      "brand": "Oppo",
+      "category": "speaker-mic",
+      "priceIdr": 14000000,
+      "priceLabel": "~Rp 14 jt",
+      "score": 9,
+      "verdictBadge": "Flagship Killer",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-11-26",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2r2FGurv5RY",
+      "youtubeTitle": "OPPO Find X10 lawan iPhone 18 Pro",
+      "image": "oppo-find-x10.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Oppo Find X10",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOppo%2520Find%2520X10&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_oppofindx10",
+      "subId": "webapp_kitabaudio_speakermic_oppofindx10",
+      "tldr": "Oppo Find X10 menawarkan kamera kelas flagship yang matang dan kontras menarik, cocok untuk pengguna yang ingin beralih dari iPhone dengan estimasi harga 14 juta Rupiah.",
+      "highlights": [
+        "Warna dan saturasi foto lebih matang serta kontras dibanding iPhone.",
+        "Tersedia filter film simulation seperti positif, negatif, dan portra.",
+        "Kamera telephoto 65mm menghasilkan video dan foto yang jernih.",
+        "Dukungan Apple Music High Loss dan custom graphic equalizer.",
+        "Antarmuka ColorOS yang mulus dan transisi animasi seamless."
+      ],
+      "pros": [
+        "Skin tone natural dan pas untuk sawo matang.",
+        "Filter foto dapat diganti kembali di galeri editor.",
+        "Perekaman video log profesional tersedia tanpa aplikasi tambahan."
+      ],
+      "cons": [
+        "Tidak bisa mengatur white balance langsung pada mode foto biasa.",
+        "Pengaturan brilliance dan shadow terasa mirip fungsinya."
+      ],
+      "buyIf": "Anda mencari kamera HP flagship dengan warna matang dan fitur video profesional.",
+      "skipIf": "Anda sangat bergantung pada ekosistem iOS dan tidak ingin pindah ke Android.",
+      "specs": {
+        "telephoto_lens": "65 mm",
+        "os": "ColorOS",
+        "audio_support": "Apple Music High Loss up to 192 kHz"
       },
       "featured": false,
       "status": "publish"
