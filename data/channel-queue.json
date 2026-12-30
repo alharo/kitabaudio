@@ -3,18 +3,61 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T21:29:24.925Z",
-  "lastResult": "published:vivo-x500-pro-max",
+  "lastRunAt": "2026-12-30T21:36:17.708Z",
+  "lastResult": "published:3 (sony-mdr-3r...)",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
     "iKXeKbrH1AA",
     "ZK7jRX3IsZU",
-    "dwxv-FAC0XE"
+    "dwxv-FAC0XE",
+    "y5vT2V8O1e0",
+    "h29M_szY7uI",
+    "MF5jPqwn1P0"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T21:36:17.708Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52844508030",
+      "batchTarget": 3,
+      "status": "published",
+      "publishedCount": 3,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-mdr-3r",
+          "productName": "Sony MDR-3R",
+          "videoId": "y5vT2V8O1e0",
+          "videoDate": "2026-12-15",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "sony-mdr-3r-h29m",
+          "productName": "Sony MDR 3R",
+          "videoId": "h29M_szY7uI",
+          "videoDate": "2026-12-10",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        },
+        {
+          "slug": "vivo-x500-pro-max-2026-12",
+          "productName": "vivo X500 Pro Max (2026-12)",
+          "videoId": "MF5jPqwn1P0",
+          "videoDate": "2026-12-08",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "3 artikel diposting"
+    },
     {
       "at": "2026-12-30T21:29:24.925Z",
       "trigger": "workflow_dispatch",

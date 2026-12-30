@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T21:29:28.144Z",
+  "lastSyncedAt": "2026-12-30T21:36:20.308Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 5,
+  "totalArticles": 8,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -257,6 +257,152 @@
         "Telephoto": "High megapixel telephoto with LOFIC technology",
         "Video Log": "Supports up to 17 EV stops",
         "Comparison": "Tested against iPhone 18 Pro and Fujifilm X100T"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-mdr-3r",
+      "title": "Review Sony MDR-3R: Headphone Viral Gaya Retro Skena",
+      "productName": "Sony MDR-3R",
+      "brand": "Sony",
+      "category": "headphone",
+      "priceIdr": 900000,
+      "priceLabel": "~Rp 900 rb",
+      "score": 7.2,
+      "verdictBadge": "Gaya Maksimal",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y5vT2V8O1e0",
+      "youtubeTitle": "Sony MDR-3R vs Koss vs Moondrop vs Snowsky vs Fiio",
+      "image": "sony-mdr-3r.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony MDR-3R",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520MDR-3R%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r",
+      "subId": "webapp_kitabaudio_headphone_sonymdr3r",
+      "tldr": "Sony MDR-3R adalah headphone on-ear retro yang sangat viral dan cocok untuk anak skena, meski kualitas suaranya minim bass dan di bawah ekspektasi audiophile.",
+      "highlights": [
+        "Desain retro klasik ala Walkman tahun 1979 yang sangat digemari anak skena dan gaya Y2K.",
+        "Kenyamanan penggunaan tergolong baik, ringan, dan tidak terlalu menjepit di kepala.",
+        "Karakter suara minim bass dengan mid-range dominan dan tanpa dukungan DSP EQ bawaan.",
+        "Driver berukuran kecil rentan mengalami distorsi jika dipaksa melakukan EQ boost secara berlebihan.",
+        "Ditargetkan khusus untuk pengguna awam dan fashion lifestyle ketimbang pencinta audio garis keras."
+      ],
+      "pros": [
+        "Desain estetis dan sangat ikonik untuk pelengkap gaya harian.",
+        "Bobot sangat ringan dan nyaman dipakai dalam durasi lama.",
+        "Mudah digerakkan (drivability ringan) di berbagai perangkat."
+      ],
+      "cons": [
+        "Respon bass sangat kurang dan tipis.",
+        "Suara upper-mids cenderung tajam atau shouty.",
+        "Performa driver hancur jika dipaksa boost EQ ekstrem."
+      ],
+      "buyIf": "Kamu mencari headphone on-ear bergaya retro untuk pelengkap fesyen dan penggunaan santai sehari-hari.",
+      "skipIf": "Kamu adalah audiophile yang memprioritaskan kualitas suara optimal, sub-bass mendalam, dan performa teknikalitas tinggi.",
+      "specs": {
+        "Driver": "On-ear dynamic driver",
+        "Impedance": "32 Ohm",
+        "Cable": "Non-detachable (bisa dimodifikasi ke MMCX)",
+        "Kategori": "Headphone On-Ear",
+        "Kompatibilitas": "Universal 3.5mm jack"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-mdr-3r-h29m",
+      "title": "Review Sony MDR 3R: Headphone Retro Walkman Legendaris",
+      "productName": "Sony MDR 3R",
+      "brand": "Sony",
+      "category": "headphone",
+      "priceIdr": 900000,
+      "priceLabel": "~Rp 900 rb",
+      "score": 8,
+      "verdictBadge": "Collector Item Menarik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-10",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h29M_szY7uI",
+      "youtubeTitle": "Sony MDR-3R, Headphone Sony Walkman sudah kembali!",
+      "image": "sony-mdr-3r-h29m.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony MDR 3R",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520MDR%25203R%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3rh29",
+      "subId": "webapp_kitabaudio_headphone_sonymdr3rh29",
+      "tldr": "Sony MDR 3R adalah headphone retro bergaya Walkman 70-an berkoneksi USB-C dengan suara neutral warm. Dibanderol di bawah 1 juta Rupiah, sangat layak dibeli para kolektor dan penggemar gaya vintage.",
+      "highlights": [
+        "Desain retro ala headphone Walkman Sony era 70-an yang sangat ikonik",
+        "Dilengkapi koneksi kabel USB-C bawaan yang praktis langsung tancap ke berbagai gadget modern",
+        "Karakter suara cenderung neutral warm dengan upper treble yang aman dan nyaman",
+        "Paket penjualan menyertakan dua pasang ear pad berwarna biru dan oranye",
+        "Harga terjangkau di bawah 1 juta Rupiah dan cocok sebagai barang koleksi"
+      ],
+      "pros": [
+        "Desain vintage yang timeless dan stylish untuk gaya sehari-hari",
+        "Plug-and-play langsung ke perangkat USB-C tanpa ribet",
+        "Harga relatif murah dan masuk akal untuk sebuah produk reissue legenda"
+      ],
+      "cons": [
+        "Bukan pilihan utama bagi para bass head karena bass tidak di-boost",
+        "Tidak memiliki fitur ANC dan belum mendukung aplikasi Sony Sound Connect",
+        "Kabel bawaan tidak detachable secara default dan suara mic standar saja"
+      ],
+      "buyIf": "Kamu adalah kolektor, penggemar gaya retro Walkman, atau Sony fanboy yang mencari headphone on-ear kasual dengan koneksi USB-C.",
+      "skipIf": "Kamu mencari headphone dengan bass menggelegar, butuh fitur peredam bising aktif (ANC), atau menginginkan isolasi suara yang kedap.",
+      "specs": {
+        "Form Factor": "On-ear retro headphone",
+        "Konektivitas": "USB-C",
+        "Karakter Suara": "Neutral warm",
+        "Fitur Tambahan": "Mikrofon di kabel, ekstra 2 pasang ear pad"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vivo-x500-pro-max-2026-12",
+      "title": "Review vivo X500 Pro Max: Kamera Setara Kamera Film",
+      "productName": "vivo X500 Pro Max (2026-12)",
+      "brand": "vivo",
+      "category": "dac-amp",
+      "priceIdr": 18000000,
+      "priceLabel": "~Rp 18 jt",
+      "score": 8.8,
+      "verdictBadge": "Raja Fotografi",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-08",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MF5jPqwn1P0",
+      "youtubeTitle": "Setting Kamera vivo X500 Pro Max Buat Fancam & Film Simulation",
+      "image": "vivo-x500-pro-max-2026-12.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X500 Pro Max (2026-12)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X500%2520Pro%2520Max%2520(2026-12)%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_vivox500prom",
+      "subId": "webapp_kitabaudio_dacamp_vivox500prom",
+      "tldr": "vivo X500 Pro Max menawarkan kualitas kamera kelas atas dengan simulasi film unik dan sensor Lovic, sangat cocok untuk penggemar mobile photography dan videografi.",
+      "highlights": [
+        "Menggunakan sensor Lovic berteknologi tinggi pada kamera utama.",
+        "Fitur color style baru seperti warna Amber yang mirip Fujifilm Classic Chrome.",
+        "Mendukung perekaman video LOG berkualitas tinggi dengan dynamic range luas.",
+        "Kemampuan zoom telefoto macro dan jarak jauh yang sangat tajam.",
+        "Kompatibel dengan streaming hi-res audio bit-perfect pada platform musik."
+      ],
+      "pros": [
+        "Hasil foto sangat sinematik berkat filter film simulation bawaan.",
+        "Dynamic range penangkapan cahaya malam dan siang sangat baik.",
+        "Editor galeri mendukung penggantian filter dan penyesuaian warna instan."
+      ],
+      "cons": [
+        "Sensor kamera ultra-wide terasa lebih kecil dibanding seri pendahulunya.",
+        "Gain audio otomatis saat menggunakan mikrofon eksternal terlalu besar.",
+        "Perekaman log pada kamera depan tidak mendukung pengaturan manual lengkap."
+      ],
+      "buyIf": "Anda adalah seorang content creator atau pecinta mobile photography yang mengutamakan hasil warna foto sinematik ala kamera film tanpa ribet.",
+      "skipIf": "Anda membutuhkan kontrol audio eksternal yang bersih tanpa auto-gain berlebih atau menginginkan kualitas kamera ultra-wide terbaik.",
+      "specs": {
+        "Main Camera Sensor": "Lovic Technology",
+        "Telephoto": "85mm",
+        "Video Recording": "4K 30fps / LOG Mode",
+        "Audio Support": "Hi-Res Bit-Perfect Streaming",
+        "OS": "Funtouch OS"
       },
       "featured": false,
       "status": "publish"
