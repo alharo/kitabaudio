@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T21:50:41.439Z",
+  "lastSyncedAt": "2026-12-30T21:59:36.946Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 10,
+  "totalArticles": 11,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -497,6 +497,54 @@
         "codec": "LDAC",
         "baterai": "Up to 40 jam",
         "fitur_utama": "Parametrik EQ, ANC, Dual Device Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "qcy-melobuds-n20-pro-2026-12",
+      "title": "Review QCY MeloBuds N20 Pro TWS Terbaik Budget 300 Ribuan",
+      "productName": "QCY MeloBuds N20 Pro (2026-12)",
+      "brand": "QCY",
+      "category": "tws",
+      "priceIdr": 299000,
+      "priceLabel": "~Rp 299 rb",
+      "score": 8.8,
+      "verdictBadge": "Best Value TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-01",
+      "youtubeUrl": "https://www.youtube.com/watch?v=odmUZmF6mBI",
+      "youtubeTitle": "Rekomendasi TWS Terbaik 2026 Final Fix No Revisi",
+      "image": "qcy-melobuds-n20-pro-2026-12.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: QCY MeloBuds N20 Pro (2026-12)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fopaanlp%2F1869196263%2F51614970811%3F__mobile__%3D1&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn",
+      "subId": "webapp_kitabaudio_tws_qcymelobudsn",
+      "tldr": "QCY MeloBuds N20 Pro adalah pilihan TWS terbaik di kelas harga Rp300 ribuan dengan dukungan parametrik EQ dan kualitas driver yang sangat memuaskan.",
+      "highlights": [
+        "Mendukung 10 band parametrik equalizer via aplikasi untuk kustomisasi suara maksimal",
+        "Dilengkapi fitur Active Noise Cancellation (ANC) yang cukup kedap",
+        "Kualitas suara default dapat disesuaikan mendekati target Kurva Gunson",
+        "Desain ergonomis yang nyaman digunakan untuk penggunaan harian",
+        "Konektivitas stabil dan fitur modern di kelas entry-level"
+      ],
+      "pros": [
+        "Pengaturan parametrik EQ sangat fleksibel dan detail",
+        "Harga sangat terjangkau di bawah Rp300.000",
+        "Performansi driver bersih setelah dilakukan tuning EQ"
+      ],
+      "cons": [
+        "Karakter suara default agak muddy dan bass terlalu tebal",
+        "Performa ANC masih sedikit menarik dan belum sesempurna kelas flagship"
+      ],
+      "buyIf": "Anda mencari TWS terjangkau di bawah Rp300 ribu yang fleksibel di-EQ agar suaranya rapi dan enak didengar.",
+      "skipIf": "Anda mengharapkan suara netral langsung dari kotak tanpa perlu repot melakukan kustomisasi equalizer.",
+      "specs": {
+        "Driver": "Single Dynamic Driver",
+        "EQ": "10-Band Parametric EQ",
+        "ANC": "Available",
+        "Connectivity": "Wireless Bluetooth",
+        "Price Category": "Entry-Level"
       },
       "featured": false,
       "status": "publish"

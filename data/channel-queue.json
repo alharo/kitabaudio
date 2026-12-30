@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T21:39:47.438Z",
-  "lastResult": "published:2 (earfun-wave-pro-x...)",
+  "lastRunAt": "2026-12-30T21:59:35.173Z",
+  "lastResult": "published:qcy-melobuds-n20-pro-2026-12",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -15,11 +15,34 @@
     "h29M_szY7uI",
     "MF5jPqwn1P0",
     "WaUq6YiinlQ",
-    "aW9Ad_nHo1w"
+    "aW9Ad_nHo1w",
+    "odmUZmF6mBI"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T21:59:35.173Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52847928622",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "qcy-melobuds-n20-pro-2026-12",
+          "productName": "QCY MeloBuds N20 Pro (2026-12)",
+          "videoId": "odmUZmF6mBI",
+          "videoDate": "2026-12-01",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T21:39:47.438Z",
       "trigger": "workflow_dispatch",
@@ -274,7 +297,7 @@
       "publishedText": "",
       "publishedExact": true,
       "durationSec": 1641,
-      "description": "Rekomendasi TWS Terbaik 2026 Final Fix No Revisi \n\nShopee | Tiktokshop:\nOPPO Enco Buds3s: https://s.shopee.co.id/7VIPrJJNdZ |  https://vt.tokopedia.com/t/ZS95Cq2nTAx73-XM3hY/\nsoundcore R60i NC: https://s.shopee.co.id/8VAxF097cQ |  https://vt.tokopedia.com/t/ZS95CqSMH8CQs-ppaKB/\nQCY MeloBuds N20 Pro: https://s.shopee.co.id/3VmHHf06Hl |  https://vt.tokopedia.com/t/ZS95CqPPNFbGK-ghDMd/\nHUAWEI FreeBuds SE 5 MAX: https://s.shopee.co.id/2qWaIqhfRv |  https://vt.tokopedia.com/t/ZS95Cqxp4Wq9f-wSAGn/\nBaseus Bass BP1 Ultra: https://s.shopee.co.id/4LLO5dDV7Y |  https://vt.tokopedia.com/t/ZS95Cqs2BgUCG-KIEkn/\nMoondrop Space Travel 2: https://s.shopee.co.id/5fqlg8d2gG |  https://vt.tokopedia.com/t/ZS95CqvBRtfVU-R9Oxs/\nROSESELSA Ceramics MK2: https://s.shopee.co.id/9AQdqb1k7H |  https://vt.tokopedia.com/t/ZS95Cqw1ydB2S-RQqxu/\nROSESELSA Ceramics Ultra: https://s.shopee.co.id/qlVvIuELp |  https://vt.tokopedia.com/t/ZS95CbJTKF295-qgg5o/\nSamsung Galaxy Buds Core: https://s.shopee.co.id/W8fWjfv7C | https://s.shopee.co.id/9fMudHvL5P\nEarFun Air Pro 4i: https://s.shopee.co.id/AKcbEpmUV5 |  https://vt.tokopedia.com/t/ZS95CbBLN4qhg-BmvSF/\nROSESELSA EarFeel i7: https://s.shopee.co.id/3B9QhgmDw9 |  https://vt.tokopedia.com/t/ZS95CbuC5PDgg-Yivfl/\nTOZO Aerosound Pro: https://s.shopee.co.id/4VeoIBGm8R |  https://vt.tokopedia.com/t/ZS95CbuC5PDgg-Yivfl/\nMoondrop PUDDING: https://s.shopee.co.id/5LDvHl44Z8 |  https://vt.tokopedia.com/t/ZS95CbtEWWyqJ-EcOBc/\nSONY WF-C710N: https://s.shopee.co.id/2LaJiHIbVm\nTOZO Aerosound6 Pro: https://s.shopee.co.id/70M9GyG5h6 |  https://vt.tokopedia.com/t/ZS95C79K1Sm8r-nTvnC/\nSoundPEATS H3: https://s.shopee.co.id/6VPsg5GQjm |  https://vt.tokopedia.com/t/ZS95C77tPwW9B-EKfuM/\nEarFun Air Pro 4+: https://s.shopee.co.id/1gKcvEY1SX |  https://vt.tokopedia.com/t/ZS95Cv1XjFQq5-R4RIm/\nMCDODO Charger: https://s.shopee.co.id/6q2j4uvLPk\nONPRIME UNILINK Kabel: https://s.shopee.co.id/AAJB36DPS4\nBose QuietComfort: https://s.shopee.co.id/4VeoIjc6Kn\nSony WF-1000XM5: https://s.shopee"
+      "description": "Rekomendasi TWS Terbaik 2026 Final Fix No Revisi \n\nShopee | Tiktokshop:\nOPPO Enco Buds3s: https://s.shopee.co.id/7VIPrJJNdZ |  https://vt.tokopedia.com/t/ZS95Cq2nTA...\nsoundcore R60i NC: https://s.shopee.co.id/8VAxF097cQ |  https://vt.tokopedia.com/t/ZS95CqSMH8...\nQCY MeloBuds N20 Pro: https://s.shopee.co.id/3VmHHf06Hl |  https://vt.tokopedia.com/t/ZS95CqPPNF...\nHUAWEI FreeBuds SE 5 MAX: https://s.shopee.co.id/2qWaIqhfRv |  https://vt.tokopedia.com/t/ZS95Cqxp4W...\nBaseus Bass BP1 Ultra: https://s.shopee.co.id/4LLO5dDV7Y |  https://vt.tokopedia.com/t/ZS95Cqs2Bg...\nMoondrop Space Travel 2: https://s.shopee.co.id/5fqlg8d2gG |  https://vt.tokopedia.com/t/ZS95CqvBRt...\nROSESELSA Ceramics MK2: https://s.shopee.co.id/9AQdqb1k7H |  https://vt.tokopedia.com/t/ZS95Cqw1yd...\nROSESELSA Ceramics Ultra: https://s.shopee.co.id/qlVvIuELp |  https://vt.tokopedia.com/t/ZS95CbJTKF...\nSamsung Galaxy Buds Core: https://s.shopee.co.id/W8fWjfv7C | https://s.shopee.co.id/9fMudHvL5P\nEarFun Air Pro 4i: https://s.shopee.co.id/AKcbEpmUV5 |  https://vt.tokopedia.com/t/ZS95CbBLN4...\nROSESELSA EarFeel i7: https://s.shopee.co.id/3B9QhgmDw9 |  https://vt.tokopedia.com/t/ZS95CbuC5P...\nTOZO Aerosound Pro: https://s.shopee.co.id/4VeoIBGm8R |  https://vt.tokopedia.com/t/ZS95CbuC5P...\nMoondrop PUDDING: https://s.shopee.co.id/5LDvHl44Z8 |  https://vt.tokopedia.com/t/ZS95CbtEWW...\nSONY WF-C710N: https://s.shopee.co.id/2LaJiHIbVm\nTOZO Aerosound6 Pro: https://s.shopee.co.id/70M9GyG5h6 |  https://vt.tokopedia.com/t/ZS95C79K1S...\nSoundPEATS H3: https://s.shopee.co.id/6VPsg5GQjm |  https://vt.tokopedia.com/t/ZS95C77tPw...\nEarFun Air Pro 4+: https://s.shopee.co.id/1gKcvEY1SX |  https://vt.tokopedia.com/t/ZS95Cv1XjF...\nMCDODO Charger: https://s.shopee.co.id/6q2j4uvLPk\nONPRIME UNILINK Kabel: https://s.shopee.co.id/AAJB36DPS4\nBose QuietComfort: https://s.shopee.co.id/4VeoIjc6Kn\nSony WF-1000XM5: https://s.shopee.co.id/114w8KnW9f\nSONY LinkBuds Fit: https://s.shopee.co.id/1LhmWyVYoV\nAnker soundcore Liberty 5 Pro: https://s.shopee.co.id/qlVw6weO5 |  https://vt.tokopedia.com/t/ZS95CcehQd...\nHUAWEI FreeBuds Pro 5: https://s.shopee.co.id/qlVw9dI1o\nSamsung Galaxy Buds4 Pro: https://s.shopee.co.id/2VtjvFEXRD | https://s.shopee.co.id/70M9HbCi9U\nBose QuietComfort Ultra: https://s.shopee.co.id/8KrWs5WTBC\nSENNHEISER MTW5: https://s.shopee.co.id/8VAx4RYsza\nSONY WF-1000XM6: https://s.shopee.co.id/5LDvIeTdM9\nOPPO Enco Air5s: https://s.shopee.co.id/2LaJjAzUQy |  https://vt.tokopedia.com/t/ZS95CcHXN8...\nApple Airpods 5: https://s.shopee.co.id/3B9QikVKFN\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:20 - Disclaimer & Support Channel\n0:37 - 200ribu - 600ribu\n9:43 - 600ribu - Under 2 juta\n15:37 - Tap In Brand Charger\n17:11 - 2 jutaan ke atas\n24:01 - Best Half In Ear\n25:18 - Best Mic\n26:07 - Best ANC & Transparency\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #bluetoothspeaker"
     },
     {
       "videoId": "6c6uL_ubNJw",
