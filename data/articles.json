@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-30T16:40:26.918Z",
+  "lastSyncedAt": "2026-12-30T17:10:30.204Z",
   "source": "csv",
-  "autoBatchSize": 10,
-  "siteTitle": "",
-  "footerText": "",
+  "autoBatchSize": 1,
+  "siteTitle": "Review Audio Terbaru",
+  "footerText": "Ringkasan Review Audio Terbaru — Padat, Jujur, Informatif",
   "seoSettings": {
     "metaDescription": "Ringkasan review perangkat audio terbaru (IEM, TWS, headphone, DAC, speaker, mic): kelebihan, kekurangan jujur, spesifikasi inti, dan link toko resmi Shopee. Ringan dibuka dari HP.",
     "titleTemplate": "{product}: Review Ringkas, Harga & Plus-Minus — {site}",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 3,
+  "totalArticles": 4,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -45,7 +45,7 @@
       "youtubeTitle": "Rekomendasi IEM 2026 Favoritku",
       "image": "rekomendasi-iem-2026-favoritku.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Rekomendasi IEM 2026 Favoritku",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=Rekomendasi%20IEM%202026%20Favoritku%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRekomendasi%2520IEM%25202026%2520Favoritku%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_rekomendasii",
       "subId": "webapp_kitabaudio_iem_rekomendasii",
       "tldr": "Rekomendasi IEM 2026 Favorit Fernanda Gunsan. Pilihan sangat subjektif based on Gunsan Fun JM1 target. Mencari yang tuningnya paling close dan mudah di EQ ke target tersebut di berbagai rentang harga mulai dari 100ribu hingga 6 juta. Konten dibuat untuk follow",
       "highlights": [
@@ -92,7 +92,7 @@
       "youtubeTitle": "Rekomendasi Dongle DAC Dengan EQ 2026",
       "image": "rekomendasi-dongle-dac-dengan-eq-2026.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Rekomendasi Dongle DAC Dengan EQ 2026",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=Rekomendasi%20Dongle%20DAC%20Dengan%20EQ%202026%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRekomendasi%2520Dongle%2520DAC%2520Dengan%2520EQ%25202026%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_rekomendasid",
       "subId": "webapp_kitabaudio_dacamp_rekomendasid",
       "tldr": "Rekomendasi Dongle DAC Dengan EQ 2026 Instagram: / fernandagunsan",
       "highlights": [
@@ -139,7 +139,7 @@
       "youtubeTitle": "Polytron PHS 6M2 Speaker Akhir Tahun 2026 dan Subwoofer PSW 10A1",
       "image": "polytron-phs-6m2-speaker-akhir-tahun-2026-dan-subwoofer-psw-10a1.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Polytron PHS 6M2 Speaker Akhir Tahun 2026 dan Subwoofer PSW 10A1",
-      "affiliateUrl": "https://shopee.co.id/search?keyword=Polytron%20PHS%206M2%20Speaker%20Akhir%20Tahun%202026%20dan%20Subwoofer%20PSW%2010A1%20official",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPolytron%2520PHS%25206M2%2520Speaker%2520Akhir%2520Tahun%25202026%2520dan%2520Subwoofer%2520PSW%252010A1%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_polytronphs6",
       "subId": "webapp_kitabaudio_speakermic_polytronphs6",
       "tldr": "Speaker Bookshelf Polytron PHS Audivo Mozart 6M2 dengan Subwoofer PSW 10A1 Murah Bagus 2026 - kita compare dengan Polytron Audivo PHS 5B vs edifier r1280dbs dan Edifier T5 Instagram: / fernandagunsan",
       "highlights": [
@@ -165,6 +165,51 @@
         "Kategori": "Speaker, Mic & Lainnya",
         "Estimasi": "~Rp 4 jt",
         "Sumber": "Ringkasan Video Fernanda Gunsan"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundcore-v20i",
+      "title": "Review Soundcore V20i: TWS Open Ear Nyaman & Murah",
+      "productName": "Soundcore V20i",
+      "brand": "Soundcore",
+      "category": "tws",
+      "priceIdr": 700000,
+      "priceLabel": "~Rp 700 rb",
+      "score": 8,
+      "verdictBadge": "Best Budget OWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZK7jRX3IsZU",
+      "youtubeTitle": "OWS Terbaik 2026 - Anting atau Over Ear?",
+      "image": "soundcore-v20i.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore V20i",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundcore%2520V20i%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorev20",
+      "subId": "webapp_kitabaudio_tws_soundcorev20",
+      "tldr": "Soundcore V20i adalah TWS Open Ear dengan harga terjangkau di kisaran 700 ribuan, pas untuk olahraga ringan dan penggunaan harian.",
+      "highlights": [
+        "Desain earhook open-ear yang nyaman digunakan",
+        "Aman dipakai sambil mendengarkan suara sekitar",
+        "Kualitas mikrofon cukup baik untuk panggilan",
+        "Kompatibel untuk penggunaan saat berolahraga",
+        "Harga terjangkau di kelas open ear TWS"
+      ],
+      "pros": [
+        "Desain pas di telinga dan tidak mudah lepas",
+        "Mikrofon bersih dan jelas",
+        "Harga ramah di kantong"
+      ],
+      "cons": [
+        "Driver terasa kurang bertenaga dibanding kelas atas",
+        "Dapat mengganggu pengguna kacamata berbingkai tebal"
+      ],
+      "buyIf": "Kamu mencari TWS open ear murah untuk olahraga dan aktivitas harian.",
+      "skipIf": "Kamu mengutamakan kualitas suara bass mendalam dan isolasi suara maksimal.",
+      "specs": {
+        "Type": "Open Ear TWS",
+        "Connectivity": "Bluetooth"
       },
       "featured": false,
       "status": "publish"

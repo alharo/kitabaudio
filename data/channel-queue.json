@@ -3,16 +3,39 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T16:40:14.361Z",
-  "lastResult": "published:3 (rekomendasi-iem-2026-favoritku...)",
+  "lastRunAt": "2026-12-30T17:10:27.543Z",
+  "lastResult": "published:soundcore-v20i",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
-    "iKXeKbrH1AA"
+    "iKXeKbrH1AA",
+    "ZK7jRX3IsZU"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T17:10:27.543Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52798111342",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-v20i",
+          "productName": "Soundcore V20i",
+          "videoId": "ZK7jRX3IsZU",
+          "videoDate": "2026-12-17",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T16:40:14.361Z",
       "trigger": "local",
