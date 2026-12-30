@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T17:10:30.204Z",
+  "lastSyncedAt": "2026-12-30T21:29:28.144Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 4,
+  "totalArticles": 5,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -210,6 +210,53 @@
       "specs": {
         "Type": "Open Ear TWS",
         "Connectivity": "Bluetooth"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vivo-x500-pro-max",
+      "title": "vivo X500 Pro Max vs iPhone 18 Pro: Raja Kamera Konser",
+      "productName": "vivo X500 Pro Max",
+      "brand": "vivo",
+      "category": "tws",
+      "priceIdr": 18500000,
+      "priceLabel": "~Rp 18,5 jt",
+      "score": 9.2,
+      "verdictBadge": "Best Fancam Phone",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-12-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dwxv-FAC0XE",
+      "youtubeTitle": "HP Kamera Konseran Terbaik tetep Android yah bukan iPhone",
+      "image": "vivo-x500-pro-max.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X500 Pro Max",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X500%2520Pro%2520Max%2520official&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_vivox500prom",
+      "subId": "webapp_kitabaudio_tws_vivox500prom",
+      "tldr": "vivo X500 Pro Max menawarkan kemampuan telefoto dan lensa Zeiss yang mengalahkan iPhone 18 Pro untuk kebutuhan fancam konser.",
+      "highlights": [
+        "Menggunakan sensor utama dengan teknologi LOFIC mirip DJI Osmo Pocket 4P",
+        "Dilengkapi lensa Zeiss 200MP dengan mikrokontras dan penekanan ghosting yang sangat baik",
+        "Mendukung 17 EV stops pada mode Log untuk kemudahan color grading",
+        "Memiliki fitur style preset ala Fujifilm Classic Chrome langsung di galeri",
+        "Mendukung aksesori ZEISS Telephoto Extender Gen 2 (200mm) untuk detail lebih tajam"
+      ],
+      "pros": [
+        "Hasil zoom telefoto lebih detail dan tajam meski di-crop dibanding iPhone",
+        "Dynamic range dan shadow pada video sangat mudah di-grading",
+        "Fitur simulasi film bawaan memberikan vibe warna yang estetik"
+      ],
+      "cons": [
+        "Kamera ultra-wide secara sudut pandang sedikit di bawah iPhone",
+        "Respons zoom tidak sehalus iPhone pada beberapa skenario tertentu"
+      ],
+      "buyIf": "Kamu mencari HP Android terbaik untuk fancam konser, videografi panggung, dan suka gaya warna sinematik ala kamera film.",
+      "skipIf": "Kamu lebih menyukai ekosistem iOS dan tidak membutuhkan kemampuan zoom telefoto ekstrem.",
+      "specs": {
+        "Main Camera Sensor": "1/1.4 inch 200MP with Zeiss Lens",
+        "Telephoto": "High megapixel telephoto with LOFIC technology",
+        "Video Log": "Supports up to 17 EV stops",
+        "Comparison": "Tested against iPhone 18 Pro and Fujifilm X100T"
       },
       "featured": false,
       "status": "publish"

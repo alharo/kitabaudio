@@ -3,17 +3,40 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T17:10:27.543Z",
-  "lastResult": "published:soundcore-v20i",
+  "lastRunAt": "2026-12-30T21:29:24.925Z",
+  "lastResult": "published:vivo-x500-pro-max",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
     "iKXeKbrH1AA",
-    "ZK7jRX3IsZU"
+    "ZK7jRX3IsZU",
+    "dwxv-FAC0XE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-30T21:29:24.925Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52843500052",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "vivo-x500-pro-max",
+          "productName": "vivo X500 Pro Max",
+          "videoId": "dwxv-FAC0XE",
+          "videoDate": "2026-12-16",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T17:10:27.543Z",
       "trigger": "workflow_dispatch",
