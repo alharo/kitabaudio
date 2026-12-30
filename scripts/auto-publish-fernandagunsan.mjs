@@ -553,8 +553,9 @@ export function selectBestShopeeCandidate(
     .split(/\s+/)
     .filter((t) => t.length >= 2 && !/^(hp|dan|the|for|series|edition|resmi|official|review|baru|kelas|jutaan)$/.test(t));
 
-  let bestUrl = '';
-  let bestScore = -1;
+  const GENERIC_LABEL_WORD_RX =
+    /^(beli|pembelian|link|shopee|toko|official|store|resmi|pinjaman|unit|di|sini|cek|harga|order|checkout|product|produk|promo|diskon|gratis|ongkir|via|dan|atau)$/;
+  const candidates = [];
 
   for (const entry of descriptionLinks || []) {
     const rawUrl = typeof entry === 'string' ? entry : entry?.url;
@@ -586,22 +587,23 @@ export function selectBestShopeeCandidate(
     const isDirectProduct =
       SHOPEE_SHORT_HOSTS.has(host) ||
       /^\/universal-link\/product\//i.test(pathname) ||
+      /^\/opaanlp\/\d+\/\d+/i.test(pathname) ||
       /^\/product\/\d+\/\d+/i.test(pathname) ||
       /-i\.\d+\.\d+/i.test(pathname);
     const isStore =
       SHOPEE_MAIN_HOSTS.has(host) &&
       /^\/[a-z0-9._-]+\/?$/i.test(pathname) &&
-      !/^\/(cart|checkout|user|buyer|mall|flash_sale|m|universal-link)/i.test(pathname);
+      !/^\/(cart|checkout|user|buyer|mall|flash_sale|m|universal-link|opaanlp)/i.test(pathname);
 
     if (isDirectProduct) score += 50;
     else if (isStore) score += 20;
     else continue;
 
-    if (prodTokens.length && line) {
-      const labelBeforeUrl = line.replace(/https?:\/\/\S+/gi, ' ').toLowerCase();
-      const labelWords = labelBeforeUrl.replace(/[^a-z0-9+]+/g, ' ').split(/\s+/).filter(Boolean);
-      let matched = 0;
-      let suffixPenalty = 0;
+    const labelBeforeUrl = line.replace(/https?:\/\/\S+/gi, ' ').toLowerCase();
+    const labelWords = labelBeforeUrl.replace(/[^a-z0-9+]+/g, ' ').split(/\s+/).filter(Boolean);
+    let matched = 0;
+    let suffixPenalty = 0;
+    if (prodTokens.length && labelWords.length) {
       for (const tok of prodTokens) {
         if (labelWords.includes(tok)) {
           matched += 1;
@@ -615,13 +617,41 @@ export function selectBestShopeeCandidate(
       score -= suffixPenalty;
     }
 
-    if (score > bestScore) {
-      bestScore = score;
-      bestUrl = rawUrl;
+    candidates.push({ rawUrl, score, matched, isDirectProduct, labelWords });
+  }
+
+  const isMultiLink = candidates.length >= 2;
+  let bestUrl = '';
+  let bestScore = -1;
+  for (const c of candidates) {
+    // Avoid picking an unrelated product link from multi-product or labeled lines
+    if (prodTokens.length > 0 && c.matched === 0) {
+      if (isMultiLink) continue;
+      if (c.isDirectProduct && c.labelWords.some((w) => !GENERIC_LABEL_WORD_RX.test(w))) continue;
+    }
+    if (c.score > bestScore) {
+      bestScore = c.score;
+      bestUrl = c.rawUrl;
     }
   }
 
   return bestUrl;
+}
+
+export function buildShopeeSearchKeyword(productName = '') {
+  let s = String(productName || '')
+    .replace(/\(\s*20\d{2}(?:-\d{2})?\s*\)/g, ' ')
+    .replace(/\b20[2-3]\d\b/g, ' ')
+    .replace(
+      /\b(rekomendasi|terbaik|favoritku|favorit|akhir\s+tahun|review|unboxing|lengkap|jujur|terbaru|pilihan|budget|murah|dengan|untuk|buat)\b/gi,
+      ' '
+    )
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (s.split(/\s+/).length > 5 && /\s+(?:dan|vs\.?)\s+/i.test(s)) {
+    s = s.split(/\s+(?:dan|vs\.?)\s+/i)[0].trim();
+  }
+  return s || String(productName || '').trim();
 }
 
 async function resolveArticleShopeeUrl({
@@ -650,7 +680,8 @@ async function resolveArticleShopeeUrl({
     }
   }
   if (!targetUrl) {
-    targetUrl = `https://shopee.co.id/search?keyword=${encodeURIComponent(`${productName} official`)}`;
+    const kw = buildShopeeSearchKeyword(productName);
+    targetUrl = `https://shopee.co.id/search?keyword=${encodeURIComponent(kw)}`;
   }
   return {
     affiliateUrl: wrapShopeeAffiliateUrl(targetUrl, shopeeAffiliateId, subId, {

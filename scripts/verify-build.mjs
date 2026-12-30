@@ -108,9 +108,11 @@ function testVideoDateParsing() {
 }
 
 function testShopeeCleaningAndExtraction() {
-  // cleanShopeeOriginUrl: strip creator tracking params + normalize universal-link & stray ?/
+  // cleanShopeeOriginUrl: strip creator tracking params + normalize universal-link, opaanlp & stray ?/
   const dirtyUniv = 'https://shopee.co.id/universal-link/product/1568183210/49272345069?mmp_pid=an_999&d_id=abc&smtt=0.1&deep_and_web=1&extraParams=%7B%7D&utm_source=yt&gads_t_sig=xyz';
   assert.equal(cleanShopeeOriginUrl(dirtyUniv), 'https://shopee.co.id/product/1568183210/49272345069', 'Harus bersihkan param pelacak & universal-link');
+  const dirtyOpa = 'https://shopee.co.id/opaanlp/377464282/48769235674?__mobile__=1&exp_group=rollout&gads_t_sig=xyz';
+  assert.equal(cleanShopeeOriginUrl(dirtyOpa), 'https://shopee.co.id/product/377464282/48769235674', 'Harus normalisasi /opaanlp/ ke /product/ dan hapus __mobile__');
   assert.equal(cleanShopeeOriginUrl('https://shopee.co.id/studioponsel?/'), 'https://shopee.co.id/studioponsel', 'Harus bersihkan akhiran ?/');
 
   // selectBestShopeeCandidate: prefer iQOO 16 over iQOO 16s
@@ -124,6 +126,18 @@ function testShopeeCleaningAndExtraction() {
     selectBestShopeeCandidate(iqooDesc, iqooLinks, { productName: 'iQOO 16', videoTitle: 'Android paling KENCENG', category: 'flagship' }),
     'https://id.shp.ee/6PSQNCx1',
     'Harus pilih link iQOO 16 daripada iQOO 16s atau barang bekas review'
+  );
+
+  // selectBestShopeeCandidate: reject unrelated products when main product has no link (Aune AR3000 case)
+  const auneDesc = 'Shopee:\nAune AR3000: -\nSENNHEISER HD 650: https://s.shopee.co.id/5VXKBTsfft\nTopping DX1 MK2: https://s.shopee.co.id/907CM3Shop';
+  const auneLinks = [
+    { url: 'https://s.shopee.co.id/5VXKBTsfft', line: 'SENNHEISER HD 650: https://s.shopee.co.id/5VXKBTsfft', start: 23 },
+    { url: 'https://s.shopee.co.id/907CM3Shop', line: 'Topping DX1 MK2: https://s.shopee.co.id/907CM3Shop', start: 76 },
+  ];
+  assert.equal(
+    selectBestShopeeCandidate(auneDesc, auneLinks, { productName: 'Aune AR3000', videoTitle: 'Headphone Terbaik 2026 - Aune AR3000', category: 'headphone' }),
+    '',
+    'Harus tolak link produk lain saat produk utama tidak punya link Shopee'
   );
 
   // selectBestShopeeCandidate: skip sponsored Spigen/Sharge/UniTAG links, pick studioponsel

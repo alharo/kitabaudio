@@ -175,6 +175,7 @@ const SHOPEE_STRIP_KEYS = new Set([
   'deep_and_web',
   'exp_group',
   'extraparams',
+  '__mobile__',
 ]);
 
 function cleanSubSlot(val) {
@@ -215,6 +216,8 @@ export function cleanShopeeOriginUrl(candidate) {
   }
   if (/^\/universal-link\/product\//i.test(u.pathname)) {
     u.pathname = u.pathname.replace(/^\/universal-link/i, '');
+  } else if (/^\/opaanlp\/(\d+)\/(\d+)/i.test(u.pathname)) {
+    u.pathname = u.pathname.replace(/^\/opaanlp\/(\d+)\/(\d+).*/i, '/product/$1/$2');
   }
   for (const key of Array.from(u.searchParams.keys())) {
     const lk = key.toLowerCase();
