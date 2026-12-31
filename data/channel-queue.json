@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T19:29:44.298Z",
-  "lastResult": "published:samsung-galaxy-buds-4-pro",
+  "lastRunAt": "2026-12-31T20:29:53.693Z",
+  "lastResult": "published:topping-dx5-mark-ii",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -44,11 +44,45 @@
     "GcPgqPV5zm4",
     "F9TTmsUoETo",
     "WXS-jAvrsQo",
-    "_I3KYxmixLs"
+    "_I3KYxmixLs",
+    "0AWaI5IZb7I"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T20:29:53.693Z",
+      "trigger": "cron",
+      "runId": "53033525453",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "topping-dx5-mark-ii",
+          "productName": "Topping DX5 Mark II",
+          "videoId": "0AWaI5IZb7I",
+          "videoDate": "2026-02-22",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "TdW1LB9Gqkk",
+          "title": "IEM 100ribu - 1 Juta Q1 2026 Diskon Lebaran (Cozoy, Arisyn, Dunu, Moondrop, Kefine, Tangzu, etc)",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "WpBR6j-ma9g",
+          "title": "DAC 100ribu - 1Juta Terbaik Q1 2026 Diskon Lebaran",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2026-12-31T19:29:44.298Z",
       "trigger": "cron",
@@ -1455,11 +1489,11 @@
     {
       "videoId": "0AWaI5IZb7I",
       "title": "Setup Headphone Openback & DAC Desktop Terbaik 2026 Favoritku",
-      "publishedAt": "2026-03-05",
-      "publishedText": "10 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-02-22",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1128,
-      "description": ""
+      "description": "Setup Headphone Openback & DAC Desktop Terbaik 2026 Favoritku\nHifiman Edition XV dan Topping DX5 mark ii dicompare dengan Sennheiser HD650, Focal Clear MG.\n\nShopee | Tokped\nHifiman Edition XV: https://s.shopee.co.id/80BdAsm6bI | https://tk.tokopedia.com/ZS4utsvVK/\nTopping DX5 mark ii: https://s.shopee.co.id/gP2RV0wZI | https://tk.tokopedia.com/ZS4utT7Lb/\nSennheiser HD 650: https://s.shopee.co.id/9ANaZENlnZ | https://tk.tokopedia.com/ZS4un1GnB/\nEVERSOLO DMP-A6: https://s.shopee.co.id/2LXGQzJm7f | -\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Disclaimer & Support Channel\n0:36 - Rules DAC AMP Ngangkat gak?\n4:58 - Urutan Destktop DAC/Amp\n6:49 - Input/Output Topping Dx5 mark ii\n7:56 - Sound Quality Topping DX5 ii\n9:55 - Upgrade DAC or Amp?\n10:56 - Fitur dan Parametric EQ\n12:05 - Build, Fit Hifiman Edition XV\n12:37 - Sound Quality\n13:59 - vs Focal Clear MG\n14:33 - Song Test\n16:37 - vs Sennheiser HD650\n17:28 - Ekspektasi, Konklusi, Value\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #bose #sennheiser #wirelessearbuds #redmi #xiaomi"
     },
     {
       "videoId": "2d__e2RL0dg",
@@ -2698,6 +2732,18 @@
       "title": "Music Player Murah - Snowsky Disc, Snowsky Echo, Snowsky Echo Mini Sebagai DAP dan DAC",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T18:29:38.811Z"
+    },
+    {
+      "videoId": "TdW1LB9Gqkk",
+      "title": "IEM 100ribu - 1 Juta Q1 2026 Diskon Lebaran (Cozoy, Arisyn, Dunu, Moondrop, Kefine, Tangzu, etc)",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T20:29:46.155Z"
+    },
+    {
+      "videoId": "WpBR6j-ma9g",
+      "title": "DAC 100ribu - 1Juta Terbaik Q1 2026 Diskon Lebaran",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T20:29:46.156Z"
     }
   ]
 }

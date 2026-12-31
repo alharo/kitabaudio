@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T19:29:47.600Z",
+  "lastSyncedAt": "2026-12-31T20:29:55.563Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 39,
+  "totalArticles": 40,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1886,6 +1886,54 @@
         "bluetooth": "Bluetooth 6.1",
         "ip_rating": "IP Rating tersedia",
         "konektivitas": "Samsung Ecosystem Multipoint, Auracast"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "topping-dx5-mark-ii",
+      "title": "Topping DX5 Mark II & Hifiman Edition XV Desktop Setup",
+      "productName": "Topping DX5 Mark II",
+      "brand": "Topping",
+      "category": "dac-amp",
+      "priceIdr": 5000000,
+      "priceLabel": "~Rp 5 jt",
+      "score": 9.2,
+      "verdictBadge": "Endgame Desktop Setup",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-02-22",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0AWaI5IZb7I",
+      "youtubeTitle": "Setup Headphone Openback & DAC Desktop Terbaik 2026 Favoritku",
+      "image": "topping-dx5-mark-ii.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Topping DX5 Mark II",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F41955810165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma",
+      "subId": "webapp_kitabaudio_dacamp_toppingdx5ma",
+      "tldr": "Kombinasi Topping DX5 Mark II dan Hifiman Edition XV menawarkan performa audio kelas atas di bawah 10 juta Rupiah. Cocok untuk audiophile yang mencari setup open-back dan DAC desktop terbaik.",
+      "highlights": [
+        "Menggunakan driver planar magnetic pada Hifiman Edition XV",
+        "Dilengkapi fitur parametric EQ custom pada Topping DX5 Mark II",
+        "Keluaran tenaga besar dengan koneksi lengkap termasuk XLR dan 4.4mm balanced",
+        "Sub-bass yang lebih well-extended dibanding kompetitor sekelasnya",
+        "Build quality solid dengan earpad yang nyaman dan luas"
+      ],
+      "pros": [
+        "Suara jernih, detail, open, dan soundstage yang luas",
+        "Fitur parametric equalizer sangat berguna untuk koreksi tonal",
+        "Value for money sangat tinggi untuk kelas desktop DAC-Amp"
+      ],
+      "cons": [
+        "Ukurannya memakan tempat di atas meja kerja",
+        "Karakter suara planar mungkin terasa terlalu cepat bagi sebagian penikmat dynamic driver"
+      ],
+      "buyIf": "Kamu mencari setup desktop DAC-Amp dan headphone open-back yang bertenaga, detail, dan siap pakai jangka panjang tanpa perlu repot ganti komponen.",
+      "skipIf": "Kamu lebih menyukai setup portabel atau headphone dengan karakter warm yang sangat tebal tanpa ketajaman detail planar.",
+      "specs": {
+        "driver": "Planar Magnetic",
+        "dac_chip": "High Performance DAC",
+        "connectivity": "Bluetooth, Optical, Coaxial, XLR, RCA",
+        "outputs": "6.3mm, 4.4mm Balanced, XLR 4-pin",
+        "eq": "Parametric Equalizer Support"
       },
       "featured": false,
       "status": "publish"
