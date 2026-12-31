@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T21:29:51.797Z",
+  "lastSyncedAt": "2026-12-31T22:30:23.415Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 41,
+  "totalArticles": 42,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1886,6 +1886,56 @@
         "bluetooth": "Bluetooth 6.1",
         "ip_rating": "IP Rating tersedia",
         "konektivitas": "Samsung Ecosystem Multipoint, Auracast"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-wf-1000xm6",
+      "title": "Review Sony WF-1000XM6: TWS Flagship Nyaman & ANC Terbaik",
+      "productName": "Sony WF-1000XM6",
+      "brand": "Sony",
+      "category": "tws",
+      "priceIdr": 4999000,
+      "priceLabel": "~Rp 5 jt",
+      "score": 9.1,
+      "verdictBadge": "Top Tier TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-03-05",
+      "youtubeUrl": "https://www.youtube.com/watch?v=q-sOKor3aNk",
+      "youtubeTitle": "Sony WF-1000XM6 - TWS Bentuk Kacang Terbaik 2026",
+      "image": "sony-wf-1000xm6.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WF-1000XM6",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WF-1000XM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm",
+      "subId": "webapp_kitabaudio_tws_sonywf1000xm",
+      "tldr": "Sony WF-1000XM6 adalah TWS kacang flagship terbaik dengan ANC top-tier dan kualitas suara jernih. Worth it untuk eksekutif yang mengutamakan kenyamanan.",
+      "highlights": [
+        "Dilengkapi 8 mikrofon untuk ANC kelas atas dan chip QN3E terbaru",
+        "Peningkatan signifikan pada kualitas suara, soundstage, dan imaging",
+        "Fitur Battery Care untuk membatasi pengisian daya demi keawetan baterai",
+        "Transparency mode sangat natural dan mencakup frekuensi mid-range",
+        "10-band EQ melalui aplikasi pendukung untuk kustomisasi tonal yang fleksibel"
+      ],
+      "pros": [
+        "Active Noise Cancellation (ANC) paling nyaman dan kedap di kelasnya",
+        "Timbre midrange sangat natural dengan soundstage yang luas",
+        "Mikrofon jauh lebih baik dibandingkan generasi sebelumnya"
+      ],
+      "cons": [
+        "Fitting sangat bergantung pada ear tips foam karena bodi shell kurang meluk daun telinga",
+        "Harga tergolong tinggi untuk sebuah TWS compact",
+        "Versi Bluetooth masih 5.3"
+      ],
+      "buyIf": "Kamu mencari TWS bentuk kacang tanpa tangkai dengan kualitas audio flagship dan ANC terbaik.",
+      "skipIf": "Kamu memiliki anggaran terbatas atau tidak cocok dengan fitting ear tips berbahan foam.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "ANC Chip": "QN3E",
+        "Bluetooth": "Version 5.3",
+        "Battery Life": "24 jam dengan ANC / 36 jam tanpa ANC",
+        "Water Resistance": "IPX4",
+        "Codec": "LDAC, LC3, AAC, SBC"
       },
       "featured": false,
       "status": "publish"

@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T21:29:48.660Z",
-  "lastResult": "published:redmi-buds-8-lite",
+  "lastRunAt": "2026-12-31T22:30:20.720Z",
+  "lastResult": "published:sony-wf-1000xm6",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -46,11 +46,34 @@
     "WXS-jAvrsQo",
     "_I3KYxmixLs",
     "0AWaI5IZb7I",
-    "2d__e2RL0dg"
+    "2d__e2RL0dg",
+    "q-sOKor3aNk"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T22:30:20.720Z",
+      "trigger": "cron",
+      "runId": "53048640118",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-wf-1000xm6",
+          "productName": "Sony WF-1000XM6",
+          "videoId": "q-sOKor3aNk",
+          "videoDate": "2026-03-05",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T21:29:48.660Z",
       "trigger": "cron",
