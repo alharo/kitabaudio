@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-30T23:29:55.248Z",
-  "lastResult": "published:vivo-v80",
+  "lastRunAt": "2026-12-31T00:29:55.231Z",
+  "lastResult": "published:huawei-freebuds-se-5-max",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -19,11 +19,34 @@
     "odmUZmF6mBI",
     "6c6uL_ubNJw",
     "2r2FGurv5RY",
-    "kjqOUpPw6_4"
+    "kjqOUpPw6_4",
+    "t2_kQKPILXs"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T00:29:55.231Z",
+      "trigger": "cron",
+      "runId": "52870758577",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "huawei-freebuds-se-5-max",
+          "productName": "Huawei FreeBuds SE 5 Max",
+          "videoId": "t2_kQKPILXs",
+          "videoDate": "2026-11-18",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-30T23:29:55.248Z",
       "trigger": "cron",
@@ -413,11 +436,11 @@
     {
       "videoId": "t2_kQKPILXs",
       "title": "Huawei FreeBuds SE 5 Max VS Semua TWS Low Bajet",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-18",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 887,
-      "description": ""
+      "description": "Huawei FreeBuds SE 5 Max VS Semua TWS 300ribuan. Oppo Enco Buds 3s, Baseus BP1 Ultra, Soundcore R60i NC, Moondrop Space Travel 2, Earfun Air Pro 4i, Huawei Freebuds SE 4 ANC.\n\nShopee | Tokped | Tiktokshop:\nHuawei FreeBuds SE 5 Max: https://s.shopee.co.id/9V38CGgbie | https://tk.tokopedia.com/ZSpWTmfGs/ |  https://vt.tokopedia.com/t/ZS95Cqxp4W...\nOppo Enco Buds 3s: https://s.shopee.co.id/1gKGs0nTXG | - |  https://vt.tokopedia.com/t/ZS95Cq2nTA...\nBaseus BP1 Ultra: https://s.shopee.co.id/6fiwpXimVH | https://tk.tokopedia.com/ZSpWTb8vG/ |  https://vt.tokopedia.com/t/ZS95Cqs2Bg...\nSoundcore R60i NC: https://s.shopee.co.id/2gCo4ICQaX | https://tk.tokopedia.com/ZSpWTop6w/ |  https://vt.tokopedia.com/t/ZS95CqSMH8...\nMoondrop Space Travel 2: https://s.shopee.co.id/8fU1DiYL2U | - |  https://vt.tokopedia.com/t/ZS95CqvBRt...\nEarfun Air Pro 4i: https://s.shopee.co.id/9AQHoquKcv | https://tk.tokopedia.com/ZSpWKJkHK/ |  https://vt.tokopedia.com/t/ZS95CbBLN4...\nHuawei Freebuds SE 4 ANC: -\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro vs SE 4 ANC\n0:59 - Disclaimer & Support Channel\n1:26 - Build, Fit,\n2:09 - ANC & Transparency\n3:10 - Sound Quality\n6:25 - Song Test\n7:30 - App & EQ\n9:10 - Upgrade gak dr se4 ANC?\n9:34 - vs Baseus BP1 Ultra\n9:52 - vs Soundcore R60i NC\n10:33 - vs Oppo Encobuds 3s\n10:46 - vs Earfun Air Pro 4i\n12:16 - vs Moondrop Space Travel 2\n12:52 - Mic Test\n13:41 - Ekspektasi, Konklusi, Rekomendasi, validasi\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #speaker #bluetoothspeaker"
     },
     {
       "videoId": "DH13jMYbUnA",
