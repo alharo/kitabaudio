@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T08:30:05.196Z",
+  "lastSyncedAt": "2026-12-31T09:31:06.584Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 28,
+  "totalArticles": 29,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1215,6 +1215,57 @@
         "Battery Life": "Up to 40 hours total playtime",
         "Controls": "Physical buttons",
         "Connectivity": "Bluetooth with Dual Device Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "fiio-eh13",
+      "title": "Review Fiio EH13: Headphone Bluetooth Terbaik Di Bawah 1 Juta",
+      "productName": "Fiio EH13",
+      "brand": "Fiio",
+      "category": "headphone",
+      "priceIdr": 900000,
+      "priceLabel": "~Rp 900 rb",
+      "score": 8.5,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ObVmPvw64wU",
+      "youtubeTitle": "Fiio EH13 - Headphone Bluetooth Sound Terbaik Under 1 Juta",
+      "image": "fiio-eh13.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fiio EH13",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFiio%2520EH13&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13",
+      "subId": "webapp_kitabaudio_headphone_fiioeh13",
+      "tldr": "Fiio EH13 adalah headphone Bluetooth di bawah 1 juta dengan kualitas suara terbaik di kelasnya, volume sangat kencang, dan dukungan 10-band parametrik EQ.",
+      "highlights": [
+        "Dilengkapi fitur 10-band parametrik EQ melalui aplikasi untuk kustomisasi suara yang fleksibel",
+        "Volume maksimal sangat kencang dengan kontrol presisi hingga 32 steps",
+        "Sub-bass berlimpah, extended, dan sangat fun dinikmati pada volume sedang",
+        "Desain dapat dilipat dengan build quality yang kokoh dan tangguh",
+        "Kualitas mikrofon tergolong sangat baik untuk kelas harganya"
+      ],
+      "pros": [
+        "Kualitas suara dan teknikalitas terbaik di kelas harga under 1 juta",
+        "Fleksibilitas tinggi berkat parametrik EQ 10-band",
+        "Volume output sangat besar dan presisi"
+      ],
+      "cons": [
+        "Performa ANC masih tergolong tipis dan kurang kedap",
+        "Tonal suara berubah agak muddy saat EQ pertama kali diaktifkan",
+        "Tidak mendukung koneksi mode USB Type-C DAC wired"
+      ],
+      "buyIf": "Anda mencari headphone wireless di bawah 1 juta dengan kualitas suara superior, bass fun, dan dukungan parametrik EQ yang mendalam.",
+      "skipIf": "Anda sangat mengutamakan peredaman ANC yang sangat kedap atau kenyamanan fitting kelas atas untuk kacamata tebal.",
+      "specs": {
+        "Brand": "Fiio",
+        "Model": "EH13",
+        "Category": "Wireless Headphone",
+        "Price": "Sekitar Rp 900.000",
+        "EQ Type": "10-Band Parametric EQ",
+        "Volume Control": "Up to 32 steps",
+        "Connectivity": "Bluetooth & 3.5mm Jack"
       },
       "featured": false,
       "status": "publish"

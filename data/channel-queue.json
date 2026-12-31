@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T08:30:02.172Z",
-  "lastResult": "published:soundcore-liberty-5-pro-max",
+  "lastRunAt": "2026-12-31T09:31:04.825Z",
+  "lastResult": "published:fiio-eh13",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -33,11 +33,34 @@
     "3M1IAjiRsUo",
     "Q3mCGHfk_2s",
     "83OVYoxo_RU",
-    "f_ef2eD1pfk"
+    "f_ef2eD1pfk",
+    "ObVmPvw64wU"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T09:31:04.825Z",
+      "trigger": "cron",
+      "runId": "52939882163",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "fiio-eh13",
+          "productName": "Fiio EH13",
+          "videoId": "ObVmPvw64wU",
+          "videoDate": "2026-07-03",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T08:30:02.172Z",
       "trigger": "cron",
