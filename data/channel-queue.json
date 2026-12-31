@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T03:30:05.341Z",
-  "lastResult": "published:oppo-enco-buds3s",
+  "lastRunAt": "2026-12-31T04:29:46.238Z",
+  "lastResult": "published:baseus-bp1-ultra",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -28,11 +28,55 @@
     "Mpu_ZpsWqHA",
     "CPBx8uB9AUI",
     "YhxWqYpcuLY",
-    "u28zMXI6pwY"
+    "u28zMXI6pwY",
+    "LnutL6XhX3o"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T04:29:46.238Z",
+      "trigger": "cron",
+      "runId": "52901603086",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 4,
+      "articles": [
+        {
+          "slug": "baseus-bp1-ultra",
+          "productName": "Baseus BP1 Ultra",
+          "videoId": "LnutL6XhX3o",
+          "videoDate": "2026-08-04",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "VbOkMUO3RiM",
+          "title": "Topping DX1 ii - DAC Desktop Low Bajet",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "kRuWLkdVycI",
+          "title": "Cara EQ Buat Hobi Audio - Awam Dijamin Paham",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "Q0DwZx-xR5c",
+          "title": "Ampli Speaker Mewah - Bluesound Node, Node Icon dan Powernode",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "9dpAIPjZMZU",
+          "title": "IEM 300ribuan Mid 2026 - Cai Wenji, Red Lion, Wyvern, Belle dan lain2",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 4 dilewati"
+    },
     {
       "at": "2026-12-31T03:30:05.341Z",
       "trigger": "cron",
@@ -757,11 +801,11 @@
     {
       "videoId": "LnutL6XhX3o",
       "title": "Baseus BP1 Ultra vs TWS Under 500ribu lainnya",
-      "publishedAt": "2026-09-01",
-      "publishedText": "4 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-08-04",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 702,
-      "description": ""
+      "description": "Baseus BP1 Ultra vs TWS Under 500ribu lainnya. VS Huawei Freebuds SE 4 ANC vs Soundcore R60i NC vs Baseus BP1 Pro\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro & Specs vs BP1 Pro\n0:38 - Disclaimer & Support Channel\n0:56 - Built, Fit, Pairing\n1:35 - ANC\n02:16 - Sound Quality\n03:23 - EQ ON vs OFF\n05:07 - App Run Thru & EQ\n06:34 - vs Huawei Freebuds SE 4 ANC\n08:34 - vs Soundcore R60i NC\n10:12 - Mic Comparison\n10:29 - Konklusi, Rekomendasi, Validasi\n\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #speaker #bluetoothspeaker #tws"
     },
     {
       "videoId": "Rh6i9w1V3Go",
@@ -2168,6 +2212,30 @@
       "title": "Sony IER-M500 - IEM Panggung Ala Sony",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T03:29:52.152Z"
+    },
+    {
+      "videoId": "VbOkMUO3RiM",
+      "title": "Topping DX1 ii - DAC Desktop Low Bajet",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T04:29:42.042Z"
+    },
+    {
+      "videoId": "kRuWLkdVycI",
+      "title": "Cara EQ Buat Hobi Audio - Awam Dijamin Paham",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T04:29:42.043Z"
+    },
+    {
+      "videoId": "Q0DwZx-xR5c",
+      "title": "Ampli Speaker Mewah - Bluesound Node, Node Icon dan Powernode",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T04:29:42.043Z"
+    },
+    {
+      "videoId": "9dpAIPjZMZU",
+      "title": "IEM 300ribuan Mid 2026 - Cai Wenji, Red Lion, Wyvern, Belle dan lain2",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T04:29:42.043Z"
     }
   ]
 }
