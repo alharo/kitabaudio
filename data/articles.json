@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T15:29:53.870Z",
+  "lastSyncedAt": "2026-12-31T16:29:50.100Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 35,
+  "totalArticles": 36,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1694,6 +1694,53 @@
         "cable": "Modular cable dengan opsi plug 3.5mm dan 4.4mm",
         "connector": "QDC 2-pin",
         "nozzle": "Interchangeable nozzle filters"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "edifier-evobuds-pro",
+      "title": "Review Edifier Evobuds Pro: TWS Sejuta Kurang Nendang",
+      "productName": "Edifier Evobuds Pro",
+      "brand": "Edifier",
+      "category": "tws",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 7.4,
+      "verdictBadge": "Kurang Berkembang",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-04-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GcPgqPV5zm4",
+      "youtubeTitle": "Semua TWS Edifier 1juta - Edifier Evobuds Pro, Neobuds Pro 3, Neodots",
+      "image": "edifier-evobuds-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Edifier Evobuds Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F49754964056&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu",
+      "subId": "webapp_kitabaudio_tws_edifierevobu",
+      "tldr": "Edifier Evobuds Pro hadir di kelas satu jutaan dengan desain keren dan ANC rapi, namun tonality treble kurang natural serta EQ aplikasi yang sangat terbatas.",
+      "highlights": [
+        "Desain bodi keren dengan pilihan warna krem silver yang elegan",
+        "Dilengkapi fitur ANC yang rapi dan minim white noise dibanding seri lain",
+        "Bluetooth versi terbaru 6.0 untuk koneksi nirkabel yang stabil",
+        "Kualitas mikrofon cukup baik dan jernih untuk penggunaan outdoor",
+        "Kompetitif di kelas satu jutaan namun minim inovasi dari pendahulunya"
+      ],
+      "pros": [
+        "Peredam bising aktif (ANC) bekerja sangat rapi dan minim pusing",
+        "Build quality mewah dengan eartips bulat yang mudah diganti",
+        "Konektivitas stabil berkat dukungan Bluetooth terbaru"
+      ],
+      "cons": [
+        "Tuning tonal treble kurang rapi, tajam, dan tidak natural",
+        "Fitur Equalizer bawaan aplikasi sangat terbatas hanya empat titik frekuensi"
+      ],
+      "buyIf": "Anda mengincar TWS kelas satu jutaan dengan desain tangkai bergaya modern, ANC rapi, dan menyukai karakter suara khas Edifier.",
+      "skipIf": "Anda mencari TWS dengan tonalitas suara natural serta pengaturan EQ parametrik yang mendetail dan fleksibel.",
+      "specs": {
+        "kategori": "TWS Wireless Earbuds",
+        "bluetooth": "Versi 6.0",
+        "anc": "Active Noise Cancellation rapi",
+        "eq": "4-band Equalizer terbatas"
       },
       "featured": false,
       "status": "publish"

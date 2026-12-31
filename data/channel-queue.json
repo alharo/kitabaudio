@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T15:29:52.053Z",
-  "lastResult": "published:tin-hifi-t6",
+  "lastRunAt": "2026-12-31T16:29:46.852Z",
+  "lastResult": "published:edifier-evobuds-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -40,11 +40,34 @@
     "fR1usV5i_LE",
     "dSPjP6jZIk4",
     "0XFZmrsLKs4",
-    "XTCZoN0G14c"
+    "XTCZoN0G14c",
+    "GcPgqPV5zm4"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T16:29:46.852Z",
+      "trigger": "cron",
+      "runId": "52999793510",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "edifier-evobuds-pro",
+          "productName": "Edifier Evobuds Pro",
+          "videoId": "GcPgqPV5zm4",
+          "videoDate": "2026-04-03",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T15:29:52.053Z",
       "trigger": "cron",
@@ -1294,11 +1317,11 @@
     {
       "videoId": "GcPgqPV5zm4",
       "title": "Semua TWS Edifier 1juta - Edifier Evobuds Pro, Neobuds Pro 3, Neodots",
-      "publishedAt": "2026-05-04",
-      "publishedText": "8 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-04-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 935,
-      "description": ""
+      "description": "Semua TWS Edifier 1juta - Edifier Evobuds Pro, Neobuds Pro 3, Neodots\nsudah dicompare Tozo Aerosound 6 Pro dan Earfun Air Pro 4 plus di video ini\n\nShopee | TiktokShop | Tokped\nEdifier Evobuds Pro: https://s.shopee.co.id/3VgJSO3lyK | - | https://tk.tokopedia.com/ZSHpqp9md/\nEdifier Neobuds Pro 3: https://s.shopee.co.id/6fdLEGJRoR | - | https://tk.tokopedia.com/ZSHpqP6TQ/\nEdifier Neodots: https://s.shopee.co.id/qfYHbStzK | - | https://tk.tokopedia.com/ZSHpq9SPk/\nTozo Aerosound 6 Pro: https://s.shopee.co.id/1VvF4tIYr5 | - | https://tk.tokopedia.com/ZSHpqtFDr/\nEarfun Air Pro 4 plus: https://s.shopee.co.id/5VRNqJKtik | - | https://tk.tokopedia.com/ZSHpqHJFM/\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer & Support Channel\n1:05 - Specs\n1:35 - Build Quality, Eartips, Fit\n2:55 - ANC & Transparency\n3:41 - App Run Thru\n4:49 - Sound Tonality\n5:34 - Tentang Tuningan\n6:50 - Tentang Treble Roll Off\n7:25 - Equalizer\n11:18 - Speakernya Edifier Mantep2 Padahal\n11:58 - vs Tozo Aerosound6 Pro\n12:27 - vs Earfun Air Pro 4+\n13:06 - vs Soundpeats H3\n13:33 - Mic Test\n14:27 - Konklusi, Rekomendasi, Validasi\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #samsung"
     },
     {
       "videoId": "F9TTmsUoETo",
