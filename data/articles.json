@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T17:30:35.570Z",
+  "lastSyncedAt": "2026-12-31T18:29:50.039Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 37,
+  "totalArticles": 38,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1788,6 +1788,55 @@
         "bluetooth": "Versi 6.0",
         "anc": "Active Noise Cancellation rapi",
         "eq": "4-band Equalizer terbatas"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "xiaomi-mijia-smart-audio-glasses",
+      "title": "Xiaomi Mijia Smart Audio Glasses: Kacamata TWS Unik",
+      "productName": "Xiaomi Mijia Smart Audio Glasses",
+      "brand": "Xiaomi",
+      "category": "tws",
+      "priceIdr": 3000000,
+      "priceLabel": "~Rp 3 jt",
+      "score": 7.8,
+      "verdictBadge": "Kacamata Audio Unik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-03-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WXS-jAvrsQo",
+      "youtubeTitle": "Kacamata Tapi TWS - Xiaomi Mijia Smart Audio Glasses",
+      "image": "xiaomi-mijia-smart-audio-glasses.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Xiaomi Mijia Smart Audio Glasses",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F50255886588&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomimijias",
+      "subId": "webapp_kitabaudio_tws_xiaomimijias",
+      "tldr": "Xiaomi Mijia Smart Audio Glasses adalah kacamata pintar berfitur TWS audio seharga sekitar 3 juta rupiah yang cocok untuk pengguna yang mencari perangkat harian multifungsi.",
+      "highlights": [
+        "Berfungsi sebagai kacamata hitam dengan proteksi UV dan lensa yang dapat diganti lensa minus",
+        "Dilengkapi sistem speaker ganda di bagian atas dan bawah untuk keluaran suara stereo unik",
+        "Daya tahan baterai diklaim mencapai hingga 13 jam playback dan 9 jam waktu menelepon",
+        "Mendukung kontrol sentuh lengkap, gestur geser volume, serta koneksi multi-perangkat",
+        "Mikrofon jernih yang sangat andal untuk panggilan telepon di berbagai kondisi"
+      ],
+      "pros": [
+        "Desain frame nyaman di hidung dengan bobot ringan sekitar 27,6 gram",
+        "Kualitas mikrofon sangat baik untuk ukuran kacamata audio",
+        "Fitur aplikasi pendukung lengkap termasuk privacy mode dan pembaca notifikasi"
+      ],
+      "cons": [
+        "Kualitas suara dan bass sangat tipis dibandingkan TWS atau OWS konvensional",
+        "Sistem pengisian daya menggunakan kabel splitter khusus yang kurang praktis",
+        "Potensi kebocoran suara (sound leakage) di tempat yang sangat sunyi"
+      ],
+      "buyIf": "Anda mencari perangkat gaya sekaligus audio praktis untuk bekerja atau menelepon tanpa menyumpal telinga.",
+      "skipIf": "Anda mengutamakan kualitas suara musik yang bertenaga dengan bass tebal dan kedap suara aktif.",
+      "specs": {
+        "Weight": "27.6 gram",
+        "Battery Life": "Up to 13 hours playback / 9 hours calling",
+        "Connectivity": "Multipoint connection",
+        "App Support": "Xiaomi Glasses App",
+        "Charging": "Splitter Type-C cable"
       },
       "featured": false,
       "status": "publish"

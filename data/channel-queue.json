@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T17:30:32.995Z",
-  "lastResult": "published:fiio-jt3-dan-jt7",
+  "lastRunAt": "2026-12-31T18:29:47.855Z",
+  "lastResult": "published:xiaomi-mijia-smart-audio-glasses",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -42,11 +42,40 @@
     "0XFZmrsLKs4",
     "XTCZoN0G14c",
     "GcPgqPV5zm4",
-    "F9TTmsUoETo"
+    "F9TTmsUoETo",
+    "WXS-jAvrsQo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T18:29:47.855Z",
+      "trigger": "cron",
+      "runId": "53017215417",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "xiaomi-mijia-smart-audio-glasses",
+          "productName": "Xiaomi Mijia Smart Audio Glasses",
+          "videoId": "WXS-jAvrsQo",
+          "videoDate": "2026-03-15",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "gPpXYWrjUd8",
+          "title": "Music Player Murah - Snowsky Disc, Snowsky Echo, Snowsky Echo Mini Sebagai DAP dan DAC",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T17:30:32.995Z",
       "trigger": "cron",
@@ -1367,11 +1396,11 @@
     {
       "videoId": "WXS-jAvrsQo",
       "title": "Kacamata Tapi TWS - Xiaomi Mijia Smart Audio Glasses",
-      "publishedAt": "2026-04-04",
-      "publishedText": "9 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-03-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 752,
-      "description": ""
+      "description": "Kacamata Tapi TWS - Xiaomi Mijia Smart Audio Glasses\n\nShopee\nXiaomi Mijia Smart Audio Glasses: https://s.shopee.co.id/1Vy9SN3lwZ\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:20 - Disclaimer & Support Channel\n0:40 - Build, Varian, Ganti Lensa Minus\n1:15 - Charging, Battery\n2:01 - Fitting, berat\n2:37 - Speaker TWS nya\n3:01 - Control\n3:21 - App Run Thru\n5:00 - Bocoran suara & mode privacy\n6:18 - Microphone analysis and Test\n7:13 - Sound Quality\n9:24 - Target Audience\n10:08 - Harganya\n11:16 - Buat Olahraga\n12:14 - Konklusi\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #samsung #xiaomi"
     },
     {
       "videoId": "_I3KYxmixLs",
@@ -2640,6 +2669,12 @@
       "title": "Fifine AM8 Pro - Berkompromi Mic USB Murah",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T14:30:00.361Z"
+    },
+    {
+      "videoId": "gPpXYWrjUd8",
+      "title": "Music Player Murah - Snowsky Disc, Snowsky Echo, Snowsky Echo Mini Sebagai DAP dan DAC",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T18:29:38.811Z"
     }
   ]
 }
