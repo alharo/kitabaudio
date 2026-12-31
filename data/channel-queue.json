@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T18:29:47.855Z",
-  "lastResult": "published:xiaomi-mijia-smart-audio-glasses",
+  "lastRunAt": "2026-12-31T19:29:44.298Z",
+  "lastResult": "published:samsung-galaxy-buds-4-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -43,11 +43,34 @@
     "XTCZoN0G14c",
     "GcPgqPV5zm4",
     "F9TTmsUoETo",
-    "WXS-jAvrsQo"
+    "WXS-jAvrsQo",
+    "_I3KYxmixLs"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T19:29:44.298Z",
+      "trigger": "cron",
+      "runId": "53025546346",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "samsung-galaxy-buds-4-pro",
+          "productName": "Samsung Galaxy Buds 4 Pro",
+          "videoId": "_I3KYxmixLs",
+          "videoDate": "2026-03-10",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T18:29:47.855Z",
       "trigger": "cron",
@@ -1405,11 +1428,11 @@
     {
       "videoId": "_I3KYxmixLs",
       "title": "TWS Bentuk Tangkai Terbaik - Samsung Galaxy Buds 4 Pro",
-      "publishedAt": "2026-04-04",
-      "publishedText": "9 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-03-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1357,
-      "description": ""
+      "description": "TWS Bentuk Tangkai Terbaik - Samsung Galaxy Buds 4 Pro \nvs Samsung Buds3 Pro vs Airpods Pro 3 vs Sony WF-1000XM6\n\nNilai2 rating yg gw presentasikan itu menurut subjektifitas gw yah ratingnya.\n\nShopee | TiktokShop | Tokped:\nSamsung Galaxy Buds 4 Pro: https://s.shopee.co.id/7AYjO2Yw3G |  https://vt.tokopedia.com/t/ZS9RJD8mBF... | https://tk.tokopedia.com/ZSuk3J398/\nSamsung Buds3 Pro: https://s.shopee.co.id/6KzcPG12fz | https://vt.tokopedia.com/t/ZSHoQErauL... | https://tk.tokopedia.com/ZSukTeSy4/l\nAirpods Pro 3: https://s.shopee.co.id/20qdFfHSZp | https://vt.tokopedia.com/t/ZSHoQEKk58... | https://tk.tokopedia.com/ZSukwS5jW/\nSony WF-1000XM6: https://s.shopee.co.id/qefsWrdlm | https://vt.tokopedia.com/t/ZS9efYase9... | https://tk.tokopedia.com/ZSukKv7xF/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:07 - Spec Singkat vs Buds3 Pro\n01:07 - Disclaimer dan Support channel\n01:46- Build, Fit, & Eartips\n03:25 - ANC & Transparency\n05:55 - Sound Tonality & How I EQ\n07:56 - EQ Nanda\n08:40 - Soundstage, Imaging, Separation\n11:16 - Song Test\n13:12 - App Run Thru\n14:38 - Auracast Finally!\n16:34 - vs Sony WF-1000XM6\n16:48 - vs Airpods Pro 3\n17:35 - Mic\n18:03 - Mic Comparison\n19:06 - Kekurangan & Multipoint\n20:02 - Price Comparison\n20:41 - Konklusi, ekspektasi, value\n\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #samsungrn"
     },
     {
       "videoId": "TdW1LB9Gqkk",

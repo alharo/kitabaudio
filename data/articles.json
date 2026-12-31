@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T18:29:50.039Z",
+  "lastSyncedAt": "2026-12-31T19:29:47.600Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 38,
+  "totalArticles": 39,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1837,6 +1837,55 @@
         "Connectivity": "Multipoint connection",
         "App Support": "Xiaomi Glasses App",
         "Charging": "Splitter Type-C cable"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "samsung-galaxy-buds-4-pro",
+      "title": "Review Samsung Galaxy Buds 4 Pro: TWS Tangkai Terbaik",
+      "productName": "Samsung Galaxy Buds 4 Pro",
+      "brand": "Samsung",
+      "category": "tws",
+      "priceIdr": 3200000,
+      "priceLabel": "~Rp 3,2 jt",
+      "score": 8.9,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-03-10",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_I3KYxmixLs",
+      "youtubeTitle": "TWS Bentuk Tangkai Terbaik - Samsung Galaxy Buds 4 Pro",
+      "image": "samsung-galaxy-buds-4-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Samsung Galaxy Buds 4 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F46606360964&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax",
+      "subId": "webapp_kitabaudio_tws_samsunggalax",
+      "tldr": "Samsung Galaxy Buds 4 Pro menawarkan kualitas suara natural, ANC sangat kedap, dan fitur Auracast yang fungsional di kisaran harga 3,2 juta Rupiah.",
+      "highlights": [
+        "Peningkatan signifikan pada sektor timbre suara yang lebih natural dan vokal rapi",
+        "Peredam bising aktif (ANC) yang semakin kedap dan efektif meredam percakapan",
+        "Fitur Auracast berfungsi dengan baik untuk berbagi audio antar perangkat kompatibel",
+        "Desain bodi tangkai dengan finishing brush premium dan pilihan warna menarik",
+        "Imaging dan tata panggung (soundstage) depan-belakang yang luas dan berdimensi"
+      ],
+      "pros": [
+        "Timbre suara sangat natural dengan separasi instrumen khas kelas S-tier",
+        "ANC makin kuat dan kedap untuk meredam kebisingan kafe maupun jalanan",
+        "Dukungan fitur lengkap termasuk voice command dan integrasi aplikasi luas"
+      ],
+      "cons": [
+        "Mekanisme pengunci ear-tips khusus membuat penggantian eartips pihak ketiga cukup sulit",
+        "Koneksi multipoint masih terbatas di dalam ekosistem perangkat Samsung saja",
+        "Tuning suara sedikit berubah saat mode ANC diaktifkan sehingga butuh penyesuaian EQ"
+      ],
+      "buyIf": "Anda mencari TWS tangkai premium dengan kualitas suara natural, soundstage luas, dan integrasi ekosistem yang matang.",
+      "skipIf": "Anda sudah menggunakan Galaxy Buds 3 Pro dan mencari peningkatan masif yang revolusioner tanpa harus menunggu harga turun.",
+      "specs": {
+        "driver": "1 Dynamic Driver + 1 Micro Planar Tweeter",
+        "codec": "SSC (Samsung Seamless Codec)",
+        "bluetooth": "Bluetooth 6.1",
+        "ip_rating": "IP Rating tersedia",
+        "konektivitas": "Samsung Ecosystem Multipoint, Auracast"
       },
       "featured": false,
       "status": "publish"
