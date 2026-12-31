@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T12:29:49.250Z",
-  "lastResult": "published:vivo-x300-ultra",
+  "lastRunAt": "2026-12-31T13:29:48.314Z",
+  "lastResult": "published:noir-resonance",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -37,11 +37,40 @@
     "ObVmPvw64wU",
     "rtjIvMdc5mw",
     "i0QNVdEXJ68",
-    "fR1usV5i_LE"
+    "fR1usV5i_LE",
+    "dSPjP6jZIk4"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T13:29:48.314Z",
+      "trigger": "cron",
+      "runId": "52973277771",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "noir-resonance",
+          "productName": "Noir Resonance",
+          "videoId": "dSPjP6jZIk4",
+          "videoDate": "2026-05-01",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "yoSDBVzwBuE",
+          "title": "Shokz Openfit Pro - OWS Terbaik 2026",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T12:29:49.250Z",
       "trigger": "cron",
@@ -1163,11 +1192,11 @@
     {
       "videoId": "dSPjP6jZIk4",
       "title": "Masukan Untuk Headphone Local - Noir Resonance",
-      "publishedAt": "2026-06-03",
-      "publishedText": "7 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-05-01",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1039,
-      "description": ""
+      "description": "Headphone gaming atau headphone bluetooth murah Noir Resonance review.\n\nShopee | TiktokShop | Tokped:\nNoir Resonance: https://s.shopee.co.id/5q4tooIqD3 | - | https://tk.tokopedia.com/ZS9vnAHDF/\nSennheiser GSP 301: \nSONY INZONE H3: https://s.shopee.co.id/6L1APuB7SU | - | https://tk.tokopedia.com/ZS9vnstPW/\nEarFun Tune Pro: https://s.shopee.co.id/8KmEnh5yHJ | - | https://tk.tokopedia.com/ZS9vnvUSG/\nTOZO H20: https://s.shopee.co.id/1BJ4GctzWh | - | https://tk.tokopedia.com/ZS9vncmF3/\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n00:36 - Tentang ODM OEM Lokal\n1:38 - Collab Produk Audio\n3:04 - Unbox, Case, 2.4Ghz Dongle\n3:52 - Earpads\n4:16 - Mic, mode kabel type c\n5:20 - Looks\n5:57 - Tombol Control\n6:21 - Fitting & ANC\n7:52 - Sound Quality\n9:47 - Aplikasi EQ\n10:38 - Dilema Gaming/Consumer Wireless?\n11:18 - Mic Test\n12:23 - Review Mic\n13:00 - VS Mic Headphone Kabel\n14:08 - vs Mic Headphone Lokal Lain\n14:51 - Masukan Buat Noir\n16:14 - Konklus, Ekspektasi, Rekomendasi\n\n\n#iem #tws #chifi  #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz"
     },
     {
       "videoId": "-8vAhOJp-20",
@@ -2490,6 +2519,12 @@
       "title": "CrinEar Reference - IEM Netral Terbaik 2026",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T12:29:42.866Z"
+    },
+    {
+      "videoId": "yoSDBVzwBuE",
+      "title": "Shokz Openfit Pro - OWS Terbaik 2026",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T13:29:42.695Z"
     }
   ]
 }
