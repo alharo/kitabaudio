@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T00:29:55.231Z",
-  "lastResult": "published:huawei-freebuds-se-5-max",
+  "lastRunAt": "2026-12-31T01:32:52.718Z",
+  "lastResult": "published:sony-wh-1000xm4c",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -20,11 +20,34 @@
     "6c6uL_ubNJw",
     "2r2FGurv5RY",
     "kjqOUpPw6_4",
-    "t2_kQKPILXs"
+    "t2_kQKPILXs",
+    "DH13jMYbUnA"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T01:32:52.718Z",
+      "trigger": "cron",
+      "runId": "52878947397",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-wh-1000xm4c",
+          "productName": "Sony WH-1000XM4C",
+          "videoId": "DH13jMYbUnA",
+          "videoDate": "2026-11-10",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T00:29:55.231Z",
       "trigger": "cron",
@@ -445,11 +468,11 @@
     {
       "videoId": "DH13jMYbUnA",
       "title": "Sony XM4C vs XM5 vs XM6 - Headphone Flagship Sony",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 979,
-      "description": ""
+      "description": "Headphone Flagship Murmer - Sony WH-1000XM4C udah dicompare sama Sony WH-1000XM5 vs WH-1000XM6 vs Earfun Wave Pro x dan Bose QuietComfort Headphones 2nd Gen\n\nShopee | Tokped | Tiktokshop:\nSony WH-1000XM4C: https://s.shopee.co.id/8pnGWzCHT7 | https://tk.tokopedia.com/ZSpaqjL3E/\nSony WH-1000XM5: https://s.shopee.co.id/5fqElHe8dw\nSony WH-1000XM6: https://s.shopee.co.id/7fbJ90qHQU\nSony WH-CH730N: https://s.shopee.co.id/4VeHNXuPWr | - |  https://vt.tokopedia.com/t/ZS95X67swv...\nEarfun Wave Pro x: https://s.shopee.co.id/BVIDIux1V\nBose QuietComfort 2nd Gen: https://s.shopee.co.id/2gCdC3HtDR | https://tk.tokopedia.com/ZSpabDPVL/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro vs XM4 biasa\n0:42 - Disclaimer & Support Channel\n0:57 - Build, Fit, Case, Cable\n2:57 - ANC & Transparency\n3:37 - Sound Quality\n5:15 - Song Test\n6:09 - EQ\n6:48 - App Run Thru\n8:07 - vs Sony WH-CH730N\n9:20 - vs Sony WH-1000XM5\n10:12 - vs Sony WH-1000XM6\n11:26 - vs Earfun Wave Pro X\n12:15 - vs Bose QC Headphone 2\n12:56 - Mic Test\n13:56 - Kekurangan & Price\n14:25 - Konklusi, Rekomendasi, Validasi\n\nRekomendasi headphone bluetooth terbaik Bose, Sony, Sennheiser Momentum 5\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #speaker #bluetoothespeaker #sony #bose"
     },
     {
       "videoId": "MidxPuE6c10",
