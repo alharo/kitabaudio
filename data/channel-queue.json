@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T05:29:53.408Z",
-  "lastResult": "published:earfun-clip-2",
+  "lastRunAt": "2026-12-31T06:30:00.282Z",
+  "lastResult": "published:oppo-enco-clip-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -30,11 +30,50 @@
     "YhxWqYpcuLY",
     "u28zMXI6pwY",
     "LnutL6XhX3o",
-    "3M1IAjiRsUo"
+    "3M1IAjiRsUo",
+    "Q3mCGHfk_2s"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T06:30:00.282Z",
+      "trigger": "cron",
+      "runId": "52916127805",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 3,
+      "articles": [
+        {
+          "slug": "oppo-enco-clip-2",
+          "productName": "Oppo Enco Clip 2",
+          "videoId": "Q3mCGHfk_2s",
+          "videoDate": "2026-06-29",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "XxRKy1njGyo",
+          "title": "Setup Karaoke Live Streaming dengan Hollyland Melo P1",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "Gno95McX4Nc",
+          "title": "Cara Baca Frequency Response IEM dan Target Curve Favorit!",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "tggDTTm6vwE",
+          "title": "Cara Pasang Subwoofer Aktif Di Rumah - KEF KC62 & Kube 8 Mie",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 3 dilewati"
+    },
     {
       "at": "2026-12-31T05:29:53.408Z",
       "trigger": "cron",
@@ -884,11 +923,11 @@
     {
       "videoId": "Q3mCGHfk_2s",
       "title": "OWS Kok Bisa Ngebass - Oppo Enco Clip 2",
-      "publishedAt": "2026-07-03",
-      "publishedText": "6 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-06-29",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 672,
-      "description": ""
+      "description": "OWS Kok Bisa Ngebass - Oppo Enco Clip 2 langsung compare Huawei FreeClip 2, Sony Linkbuds Clip, dan Shokz Openfit Pro\n\nShopee | TiktokShop | Tokped\nOppo Enco Clip 2: https://s.shopee.co.id/AKYwxiTqY4 | https://vt.tokopedia.com/t/ZS9Mqp5AFB... | -\nHuawei FreeClip 2: https://s.shopee.co.id/1gGydrOnVQ | https://vt.tokopedia.com/t/ZS9MqpmkBy... | https://tk.tokopedia.com/ZSX2CNoNn/\nSony Linkbuds Clip: https://s.shopee.co.id/4qE0QCMmER | https://vt.tokopedia.com/t/ZS9MqsFrAG... | https://tk.tokopedia.com/ZSX2CEtdm/\nShokz Openfit Pro: https://s.shopee.co.id/3qLTEf9lX5 \n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:23 - Disclaimer & Support Channel\n0:38 - Specs\n1:11 - Build quality, fitting, control\n1:54 - App Run Thru\n3:04 - Sound Quality\n5:00 - vs Sony Linkbuds Clip\n5:50 - vs Huawei FreeClip 2\n7:46 - vs Shokz Openfit Pro\n9:17 -  Mic Comparison\n9:56 - Konklusi, Ekspektasi, Rekomendasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #soundcore #tozo #tws #soundpeats #shokz #oppo"
     },
     {
       "videoId": "83OVYoxo_RU",
@@ -2271,6 +2310,24 @@
       "title": "Rakit PC 2026 Buat Pemula Awam",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T05:29:45.121Z"
+    },
+    {
+      "videoId": "XxRKy1njGyo",
+      "title": "Setup Karaoke Live Streaming dengan Hollyland Melo P1",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T06:29:52.163Z"
+    },
+    {
+      "videoId": "Gno95McX4Nc",
+      "title": "Cara Baca Frequency Response IEM dan Target Curve Favorit!",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T06:29:52.164Z"
+    },
+    {
+      "videoId": "tggDTTm6vwE",
+      "title": "Cara Pasang Subwoofer Aktif Di Rumah - KEF KC62 & Kube 8 Mie",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T06:29:52.164Z"
     }
   ]
 }

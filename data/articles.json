@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T05:29:55.249Z",
+  "lastSyncedAt": "2026-12-31T06:30:03.451Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 25,
+  "totalArticles": 26,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1215,6 +1215,55 @@
         "Battery Life": "Up to 40 hours total playtime",
         "Controls": "Physical buttons",
         "Connectivity": "Bluetooth with Dual Device Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "oppo-enco-clip-2",
+      "title": "Review Oppo Enco Clip 2: OWS Nyaman dengan Bass Terbaik",
+      "productName": "Oppo Enco Clip 2",
+      "brand": "Oppo",
+      "category": "tws",
+      "priceIdr": 1800000,
+      "priceLabel": "~Rp 1,8 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-06-29",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Q3mCGHfk_2s",
+      "youtubeTitle": "OWS Kok Bisa Ngebass - Oppo Enco Clip 2",
+      "image": "oppo-enco-clip-2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Oppo Enco Clip 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F53159550282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip",
+      "subId": "webapp_kitabaudio_tws_oppoencoclip",
+      "tldr": "Oppo Enco Clip 2 menawarkan kualitas suara dan driver terbaik di kelasnya dengan bass nendang, cocok untuk penggunaan kasual dan bekerja.",
+      "highlights": [
+        "Menggunakan dual dynamic driver 11 mm dan 9 mm tuned by Dyn Audio",
+        "Mendukung codec audio AAC, SBC, hingga LHDC untuk resolusi tinggi",
+        "Daya tahan baterai diklaim hingga 9,5 jam playback dan total 40 jam dengan case",
+        "Kontrol sentuh lengkap termasuk gestur slide untuk mengatur volume",
+        "Dilengkapi fitur aplikasi Hey Melody dengan preset EQ Dyn Audio"
+      ],
+      "pros": [
+        "Driver dan kualitas suara paling mewah di kelas OWS dengan bass nendang",
+        "Soundstage megah dan pencitraan stereo yang sangat luas",
+        "Build quality premium dengan pilihan warna menarik dan fitting yang nyaman"
+      ],
+      "cons": [
+        "Belum menyediakan fitur custom graphic EQ atau parametrik EQ di aplikasinya",
+        "Adanya efek loudness dependent EQ membuat bass terasa berkurang saat volume terlalu tinggi"
+      ],
+      "buyIf": "Kamu mencari earphone OWS dengan kualitas suara mewah, bass bertenaga di volume sedang, dan kenyamanan pemakaian harian.",
+      "skipIf": "Kamu sangat membutuhkan kustomisasi grafis EQ 10-band atau sering mendengar musik dengan volume sangat tinggi tanpa perubahan karakter bass.",
+      "specs": {
+        "Driver": "Dual Dynamic Driver (11 mm + 9 mm)",
+        "Tuning": "Co-created with Dyn Audio",
+        "Codecs": "AAC, SBC, LHDC",
+        "Battery Life": "Up to 9.5 hours (earbuds), 40 hours (with case)",
+        "App Support": "Hey Melody",
+        "Controls": "Tap and Slide volume control"
       },
       "featured": false,
       "status": "publish"
