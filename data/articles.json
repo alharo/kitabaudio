@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T06:30:03.451Z",
+  "lastSyncedAt": "2026-12-31T07:30:32.552Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 26,
+  "totalArticles": 27,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1215,6 +1215,52 @@
         "Battery Life": "Up to 40 hours total playtime",
         "Controls": "Physical buttons",
         "Connectivity": "Bluetooth with Dual Device Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundcore-liberty-5-pro",
+      "title": "Soundcore Liberty 5 Pro Review: TWS Mewah Terbaik",
+      "productName": "Soundcore Liberty 5 Pro",
+      "brand": "Soundcore",
+      "category": "tws",
+      "priceIdr": 2600000,
+      "priceLabel": "~Rp 2,6 jt",
+      "score": 9,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=83OVYoxo_RU",
+      "youtubeTitle": "Rekomendasi Produk Audio Worth It Pertengahan 2026",
+      "image": "soundcore-liberty-5-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore Liberty 5 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundcore%2520Liberty%25205%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "subId": "webapp_kitabaudio_tws_soundcorelib",
+      "tldr": "Soundcore Liberty 5 Pro adalah TWS terbaik di kelas harga Rp 2,6 jutaan dengan kualitas mikrofon juara, ANC sangat baik, dan suara memuaskan.",
+      "highlights": [
+        "Kualitas mikrofon terbaik di kelas harga 2 jutaan",
+        "Active Noise Cancellation (ANC) sangat efektif meredam bising",
+        "Mendukung koneksi multipoint yang stabil ke berbagai perangkat",
+        "Daya tahan baterai awet untuk penggunaan seharian",
+        "Aplikasi pendukung menyediakan kustomisasi EQ yang lengkap"
+      ],
+      "pros": [
+        "Mikrofon sangat jernih bahkan saat dipakai di tempat umum",
+        "Performa ANC bersaing ketat dengan brand flagship",
+        "Fitur multipoint berfungsi mulus lintas platform"
+      ],
+      "cons": [
+        "Harga relatif tinggi untuk sebagian pengguna",
+        "Ukuran case agak besar di kantong"
+      ],
+      "buyIf": "Anda mencari TWS dengan kualitas mikrofon terbaik untuk bekerja dan mobilitas tinggi.",
+      "skipIf": "Anda memiliki budget terbatas di bawah satu juta rupiah.",
+      "specs": {
+        "kategori": "TWS",
+        "rentang_harga": "Rp 2.600.000",
+        "fitur_unggulan": "ANC, Multipoint, HD Mic"
       },
       "featured": false,
       "status": "publish"

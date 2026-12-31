@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T06:30:00.282Z",
-  "lastResult": "published:oppo-enco-clip-2",
+  "lastRunAt": "2026-12-31T07:30:29.103Z",
+  "lastResult": "published:soundcore-liberty-5-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -31,11 +31,34 @@
     "u28zMXI6pwY",
     "LnutL6XhX3o",
     "3M1IAjiRsUo",
-    "Q3mCGHfk_2s"
+    "Q3mCGHfk_2s",
+    "83OVYoxo_RU"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T07:30:29.103Z",
+      "trigger": "cron",
+      "runId": "52923766454",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-liberty-5-pro",
+          "productName": "Soundcore Liberty 5 Pro",
+          "videoId": "83OVYoxo_RU",
+          "videoDate": "2026-07-03",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T06:30:00.282Z",
       "trigger": "cron",
