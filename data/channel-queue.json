@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T04:29:46.238Z",
-  "lastResult": "published:baseus-bp1-ultra",
+  "lastRunAt": "2026-12-31T05:29:53.408Z",
+  "lastResult": "published:earfun-clip-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -29,11 +29,40 @@
     "CPBx8uB9AUI",
     "YhxWqYpcuLY",
     "u28zMXI6pwY",
-    "LnutL6XhX3o"
+    "LnutL6XhX3o",
+    "3M1IAjiRsUo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T05:29:53.408Z",
+      "trigger": "cron",
+      "runId": "52908854179",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "earfun-clip-2",
+          "productName": "Earfun Clip 2",
+          "videoId": "3M1IAjiRsUo",
+          "videoDate": "2026-07-13",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Rh6i9w1V3Go",
+          "title": "Rakit PC 2026 Buat Pemula Awam",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T04:29:46.238Z",
       "trigger": "cron",
@@ -819,11 +848,11 @@
     {
       "videoId": "3M1IAjiRsUo",
       "title": "Earfun Clip 2 -  Rekomendasi OWS Anting Under 1 Juta",
-      "publishedAt": "2026-08-02",
-      "publishedText": "5 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-07-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 754,
-      "description": ""
+      "description": "Earfun Clip 2 -  Rekomendasi TWS Anting Under 1 Juta. Vs Soundpeats Pearl Clip Pro, Oppo Enco Clip 2, Huawei FreeClip 2.\n\nShopee | TiktokShop | Tokped\nEarfun Clip 2: https://s.shopee.co.id/4AyLNmvwhM | https://vt.tokopedia.com/t/ZS9MGQvbW8... | https://tk.tokopedia.com/ZSXr6tYLe/\nSoundpeats Pearl Clip Pro: https://s.shopee.co.id/1qaQbcOpBF | - | https://tk.tokopedia.com/ZSXr6TqNg/\nOppo Enco Clip 2: https://s.shopee.co.id/7fYDYRmahG | https://vt.tokopedia.com/t/ZS9Mqp5AFB... | -\nHuawei FreeClip 2: https://s.shopee.co.id/8AUU9V3aka | https://vt.tokopedia.com/t/ZS9MGQEKwA... | https://tk.tokopedia.com/ZSXrMYhuu/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer dan Support Channel\n0:35 - Specs\n1:08 - Build, Fit\n2:27 - EQ and App\n4:49 - Sound Quality\n6:32 - vs Soundpeats Pearlclip Pro\n7:51 - vs Soundcore V20i\n8:37 - vs Oppo dan Huawei\n9:44 - Mic Comparison\n10:23 - Info Diskon di web Earfun\n11:11 - Konklusi, rekomendasi, validasi.\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #speaker #bluetoothspeaker #OWS"
     },
     {
       "videoId": "XxRKy1njGyo",
@@ -2236,6 +2265,12 @@
       "title": "IEM 300ribuan Mid 2026 - Cai Wenji, Red Lion, Wyvern, Belle dan lain2",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T04:29:42.043Z"
+    },
+    {
+      "videoId": "Rh6i9w1V3Go",
+      "title": "Rakit PC 2026 Buat Pemula Awam",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T05:29:45.121Z"
     }
   ]
 }

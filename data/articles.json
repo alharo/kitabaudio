@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T04:29:49.556Z",
+  "lastSyncedAt": "2026-12-31T05:29:55.249Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 24,
+  "totalArticles": 25,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1167,6 +1167,54 @@
         "Connectivity": "Bluetooth dengan Dual Device Connection",
         "ANC": "Active Noise Cancellation",
         "Price": "Sekitar Rp300.000"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-clip-2",
+      "title": "Earfun Clip 2: TWS OWS Anting Nyaman Berkualitas",
+      "productName": "Earfun Clip 2",
+      "brand": "Earfun",
+      "category": "tws",
+      "priceIdr": 850000,
+      "priceLabel": "~Rp 850 rb",
+      "score": 8.2,
+      "verdictBadge": "Value OWS Pilihan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3M1IAjiRsUo",
+      "youtubeTitle": "Earfun Clip 2 -  Rekomendasi OWS Anting Under 1 Juta",
+      "image": "earfun-clip-2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Clip 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2",
+      "subId": "webapp_kitabaudio_tws_earfunclip2",
+      "tldr": "Earfun Clip 2 adalah TWS OWS berbentuk anting di bawah 1 juta rupiah yang menawarkan kenyamanan fitting, mikrofon jernih, dan aplikasi kustomisasi lengkap.",
+      "highlights": [
+        "Desain klip telinga OWS yang ringan dan sangat nyaman dipakai beraktivitas.",
+        "Kualitas mikrofon sangat bagus dan bersaing dengan kelas harga di atasnya.",
+        "Dukungan aplikasi pendukung dengan 10-band EQ yang sangat membantu kustomisasi suara.",
+        "Daya tahan baterai diklaim mencapai hingga 40 jam total penggunaan.",
+        "Fitur konektivitas modern termasuk dukungan codec AAC dan koneksi perangkat ganda."
+      ],
+      "pros": [
+        "Fitting aman, tidak menekan terlalu keras, dan nyaman untuk penggunaan jangka panjang.",
+        "Mikrofon luar biasa jernih untuk kelas harganya.",
+        "Kustomisasi aplikasi melimpah termasuk 10-band EQ."
+      ],
+      "cons": [
+        "Kualitas suara bawaan cenderung mid-centric dan kurang dalam jika tidak di-EQ.",
+        "Suara bisa sedikit sember atau pecah jika mendengarkan di volume maksimum dengan bass diangkat."
+      ],
+      "buyIf": "Anda mencari TWS OWS untuk penggunaan di kantor atau olahraga sambil tetap bisa mendengar suara sekitar dengan nyaman.",
+      "skipIf": "Anda mencari kualitas suara bass mendalam kelas audiophile atau mendengarkan musik pada volume sangat tinggi.",
+      "specs": {
+        "Type": "Open-Ear Wireless Earbuds (OWS)",
+        "Codec": "AAC, SBC",
+        "Battery Life": "Up to 40 hours total playtime",
+        "Controls": "Physical buttons",
+        "Connectivity": "Bluetooth with Dual Device Connection"
       },
       "featured": false,
       "status": "publish"
