@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T16:29:46.852Z",
-  "lastResult": "published:edifier-evobuds-pro",
+  "lastRunAt": "2026-12-31T17:30:32.995Z",
+  "lastResult": "published:fiio-jt3-dan-jt7",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -41,11 +41,34 @@
     "dSPjP6jZIk4",
     "0XFZmrsLKs4",
     "XTCZoN0G14c",
-    "GcPgqPV5zm4"
+    "GcPgqPV5zm4",
+    "F9TTmsUoETo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T17:30:32.995Z",
+      "trigger": "cron",
+      "runId": "53008623776",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "fiio-jt3-dan-jt7",
+          "productName": "Fiio JT3 dan JT7",
+          "videoId": "F9TTmsUoETo",
+          "videoDate": "2026-04-04",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T16:29:46.852Z",
       "trigger": "cron",

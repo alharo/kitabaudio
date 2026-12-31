@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T16:29:50.100Z",
+  "lastSyncedAt": "2026-12-31T17:30:35.570Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 36,
+  "totalArticles": 37,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1694,6 +1694,53 @@
         "cable": "Modular cable dengan opsi plug 3.5mm dan 4.4mm",
         "connector": "QDC 2-pin",
         "nozzle": "Interchangeable nozzle filters"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "fiio-jt3-dan-jt7",
+      "title": "Fiio JT3 vs JT7 Review: Headphone Open-Back Terjangkau",
+      "productName": "Fiio JT3 dan JT7",
+      "brand": "Fiio",
+      "category": "headphone",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 8,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-04-04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F9TTmsUoETo",
+      "youtubeTitle": "Fiio JT3 vs Fiio JT7 -  Headphone Openback Murah 1Jutaan",
+      "image": "fiio-jt3-dan-jt7.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fiio JT3 dan JT7",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFiio%2520JT3%2520dan%2520JT7&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt",
+      "subId": "webapp_kitabaudio_headphone_fiiojt3danjt",
+      "tldr": "Fiio JT3 dan JT7 adalah headphone open-back terjangkau yang menawarkan suara luas dan nyaman, cocok untuk casual listening dengan sedikit catatan pada kebutuhan daya.",
+      "highlights": [
+        "Fiio JT3 menggunakan dynamic driver sedangkan JT7 menggunakan planar magnetic driver.",
+        "Desain open-back memberikan soundstage yang luas dan natural.",
+        "Kenyamanan earpad berbahan velur yang empuk dan lega di telinga.",
+        "JT7 dibekali kabel balance 4.4mm dalam paket penjualan.",
+        "Performa optimal sangat disarankan menggunakan desktop DAC/Amp tambahan."
+      ],
+      "pros": [
+        "Soundstage luas khas headphone open-back",
+        "Kenyamanan tinggi berkat earpad velur yang empuk",
+        "Kelengkapan kabel baik terutama pada varian JT7"
+      ],
+      "cons": [
+        "Membutuhkan daya tambahan (desktop DAC/Amp) karena sensitivitas rendah",
+        "JT3 agak tajam di region sibilance 4-6k"
+      ],
+      "buyIf": "Kamu mencari headphone open-back terjangkau dengan soundstage luas untuk penggunaan santai di rumah.",
+      "skipIf": "Kamu tidak ingin repot menggunakan DAC/Amp eksternal atau mencari bass tebal ala headphone closed-back.",
+      "specs": {
+        "Driver JT3": "Dynamic Driver",
+        "Driver JT7": "Planar Magnetic Driver",
+        "Design": "Open-back",
+        "Earpad Material": "Velur"
       },
       "featured": false,
       "status": "publish"
