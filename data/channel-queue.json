@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T07:30:29.103Z",
-  "lastResult": "published:soundcore-liberty-5-pro",
+  "lastRunAt": "2026-12-31T08:30:02.172Z",
+  "lastResult": "published:soundcore-liberty-5-pro-max",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -32,11 +32,34 @@
     "LnutL6XhX3o",
     "3M1IAjiRsUo",
     "Q3mCGHfk_2s",
-    "83OVYoxo_RU"
+    "83OVYoxo_RU",
+    "f_ef2eD1pfk"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T08:30:02.172Z",
+      "trigger": "cron",
+      "runId": "52931611453",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-liberty-5-pro-max",
+          "productName": "Soundcore Liberty 5 Pro Max",
+          "videoId": "f_ef2eD1pfk",
+          "videoDate": "2026-06-16",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T07:30:29.103Z",
       "trigger": "cron",
@@ -964,11 +987,11 @@
     {
       "videoId": "f_ef2eD1pfk",
       "title": "RAJA MIC TWS - Soundcore Liberty 5 Pro dan Pro Max",
-      "publishedAt": "2026-07-03",
-      "publishedText": "6 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-06-16",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 975,
-      "description": ""
+      "description": "RAJA MIC TWS - Soundcore Liberty 5 Pro dan Pro Max\nvs Airpods pro 3 vs Samsung Buds 4 Pro vs Huawei Freebuds Pro 5 vs Sony WF-1000XM6 vs Bose QuietComfort Ultra Earbuds 2\n\nShopee | TiktokShop | Tokped\nSoundcore Liberty 5 Pro & Pro Max: https://s.shopee.co.id/2g8teaEoiB\nAirpods pro 3: https://s.shopee.co.id/W4P4f55WQ\nSamsung Buds 4 Pro: https://s.shopee.co.id/3LOaT17pby | https://vt.tokopedia.com/t/ZS96pXxQw7... | https://tk.tokopedia.com/ZSQ7mueHj/\nHuawei Freebuds Pro 5: https://s.shopee.co.id/60PLe3VQuN | https://vt.tokopedia.com/t/ZS96pXwQKJ... | https://tk.tokopedia.com/ZSQ7mGB6d/\nSony WF-1000XM6: https://s.shopee.co.id/3Vi0fWkpNo | https://vt.tokopedia.com/t/ZS96p4ykF4... | https://tk.tokopedia.com/ZSQ7ue979/\nBose QuietComfort Ultra Earbuds 2: https://s.shopee.co.id/60PLeHtGmB | - | https://tk.tokopedia.com/ZSQ7mwAv4/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer & Support Channel\n0:36 - Pro vs Pro Max\n1:06 - Earbuds Built Quality\n1:54 - Case Feature\n2:50 - Fitting\n3:07 - ANC & Transparency\n4:06 - Sound Quality\n5:50 - Equalizer Settings\n6:25 - Ai Sound Enhancement\n6:53 - Song Test\n7:47 - Microphone Technology\n\nIndoor Cafe Mic Test:\n8:25 - Indoor Ambient Test\n8:38 - Soundcore Liberty 5 Pro Max\n8:50 - Airpods Pro 3 & iPhone 17 Pro\n9:04 - Samsung Galaxy Buds 4 Pro\n9:16 - Sony WF-1000XM6\n9:27 - Bose QuietComfort Earbuds Ultra 2\n9:38 - Huawei Freebuds Pro 5\n\nOutdoor Mic Test:\n9:51 - Outdoor Ambient Test\n9:59 - Soundcore Liberty 5 Pro Max\n10:11 - Airpods Pro 3 & iPhone 17 Pro\n10:19 - Samsung Galaxy Buds 4 Pro\n10:28 - Sony WF-1000XM6\n10:38 - Bose QuietComfort Earbuds Ultra 2\n10:49 - Huawei Freebuds Pro 5\n\n10:59 - Indoor Mall with music from PA Speaker\n11:52 - vs Sony Linkbuds Fit dan Bose QC Earbuds\n12:49 - vs Sony WF-1000XM6\n13:11 - vs Airpods Pro 3\n14:09 - vs Samsung Buds 4 Pro\n14:28 - vs Huawei Freebuds Pro 5\n14:59 - Konklusi, Rekomendasi, Ekspektasi\n\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz"
     },
     {
       "videoId": "ObVmPvw64wU",

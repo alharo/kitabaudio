@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T07:30:32.552Z",
+  "lastSyncedAt": "2026-12-31T08:30:05.196Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 27,
+  "totalArticles": 28,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1310,6 +1310,54 @@
         "Battery Life": "Up to 9.5 hours (earbuds), 40 hours (with case)",
         "App Support": "Hey Melody",
         "Controls": "Tap and Slide volume control"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundcore-liberty-5-pro-max",
+      "title": "Review Soundcore Liberty 5 Pro Max: Raja Mic TWS Baru",
+      "productName": "Soundcore Liberty 5 Pro Max",
+      "brand": "Soundcore",
+      "category": "tws",
+      "priceIdr": 2600000,
+      "priceLabel": "~Rp 2,6 jt",
+      "score": 8.8,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-06-16",
+      "youtubeUrl": "https://www.youtube.com/watch?v=f_ef2eD1pfk",
+      "youtubeTitle": "RAJA MIC TWS - Soundcore Liberty 5 Pro dan Pro Max",
+      "image": "soundcore-liberty-5-pro-max.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore Liberty 5 Pro Max",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F41931011154&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "subId": "webapp_kitabaudio_tws_soundcorelib",
+      "tldr": "Soundcore Liberty 5 Pro Max hadir dengan kualitas mikrofon terbaik di kelasnya, ANC sangat efektif, dan fitur canggih untuk produktivitas.",
+      "highlights": [
+        "Dilengkapi 10 sensor mikrofon dan bone conduction untuk peredam bising suara luar biasa jernih.",
+        "Versi Pro Max memiliki tambahan layar di casing dan fitur AI cloud note taker.",
+        "Dukungan koneksi multipoint hingga 3 perangkat secara bersamaan.",
+        "Performa Active Noise Cancellation (ANC) sangat rapi dan kompetitif di kelas flagship.",
+        "Dilengkapi fitur AI Sound Enhancement untuk memperbaiki kompresi audio Bluetooth."
+      ],
+      "pros": [
+        "Kualitas mikrofon dan noise reduction sangat unggul dibandingkan kompetitor utama.",
+        "ANC sangat efektif dan stabil tanpa mengubah tonal suara secara drastis.",
+        "Konektivitas multipoint hingga 3 device lintas platform yang sangat praktis."
+      ],
+      "cons": [
+        "Karakter suara bawaan masih terasa sangat V-shaped dengan treble yang agak bright.",
+        "Equalizer aplikasi masih terbatas pada 8-band frekuensi tetap tanpa pengaturan parametrik."
+      ],
+      "buyIf": "Anda mencari TWS dengan kualitas mikrofon terbaik untuk telepon/meeting, ANC sangat senyap, dan fitur produktivitas tinggi.",
+      "skipIf": "Anda adalah audiophile murni yang sangat memuja tonal balance natural tanpa perlu repot melakukan EQ manual.",
+      "specs": {
+        "IP Rating": "IP55",
+        "Microphone": "8 MEMS mics + 2 bone conduction sensors",
+        "Multipoint": "Up to 3 devices",
+        "EQ": "8-band graphic equalizer",
+        "Special Feature": "AI cloud note taker and casing display (Pro Max version)"
       },
       "featured": false,
       "status": "publish"
