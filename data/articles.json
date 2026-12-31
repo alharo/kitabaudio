@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T13:29:51.657Z",
+  "lastSyncedAt": "2026-12-31T14:30:20.838Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 33,
+  "totalArticles": 34,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1551,6 +1551,54 @@
         "Fitur Unggulan": "Aura Light, RAW Editing, Pro Video Log",
         "Audio": "Bit-Perfect Hi-Res Audio Support",
         "Estimasi Harga": "Rp 25.000.000"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-freebuds-pro-5",
+      "title": "Review Huawei FreeBuds Pro 5: TWS Flagship Kaya Fitur",
+      "productName": "Huawei FreeBuds Pro 5",
+      "brand": "Huawei",
+      "category": "tws",
+      "priceIdr": 2500000,
+      "priceLabel": "~Rp 2,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Recommended TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-05-04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0XFZmrsLKs4",
+      "youtubeTitle": "Hampir Tanpa Kekurangan - Huawei FreeBuds Pro 5",
+      "image": "huawei-freebuds-pro-5.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeBuds Pro 5",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520FreeBuds%2520Pro%25205&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "subId": "webapp_kitabaudio_tws_huaweifreebu",
+      "tldr": "Huawei FreeBuds Pro 5 adalah TWS flagship dengan koneksi multipoint lintas platform, mikrofon jernih, dan ANC efektif seharga Rp2,5 jutaan.",
+      "highlights": [
+        "Mendukung koneksi multipoint lintas platform untuk Android, iOS, dan MacBook",
+        "Dilengkapi fitur NearLink dan codec audio L2HC untuk transmisi lossless",
+        "Kualitas mikrofon terbaik di kelasnya untuk panggilan dan rekaman outdoor",
+        "Daya tahan baterai andal dengan dukungan aplikasi AI Life yang fleksibel",
+        "Layanan garansi menarik berupa penggantian satu tangkai hilang dengan biaya terjangkau"
+      ],
+      "pros": [
+        "Mikrofon sangat jernih dan peredam bising luar biasa",
+        "Koneksi multipoint lintas brand berfungsi tanpa kendala",
+        "Desain ergonomis dengan kontrol gestur jepit yang unik"
+      ],
+      "cons": [
+        "Customisasi EQ bawaan memiliki logika penyesuaian yang agak membingungkan",
+        "Mid-range agak tebal pada frekuensi tertentu sehingga vokal terasa tebal"
+      ],
+      "buyIf": "Anda mencari TWS flagship dengan mikrofon superior dan fitur multipoint lintas device.",
+      "skipIf": "Anda membutuhkan kustomisasi EQ yang presisi dan sangat mendalam untuk tuning suara.",
+      "specs": {
+        "Bluetooth": "6.0",
+        "Driver": "Dual driver acoustic system",
+        "Codecs": "L2HC lossless transmission",
+        "Companion App": "AI Life",
+        "ANC": "Adaptive noise cancellation"
       },
       "featured": false,
       "status": "publish"
