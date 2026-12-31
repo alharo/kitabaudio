@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T20:29:53.693Z",
-  "lastResult": "published:topping-dx5-mark-ii",
+  "lastRunAt": "2026-12-31T21:29:48.660Z",
+  "lastResult": "published:redmi-buds-8-lite",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -45,11 +45,34 @@
     "F9TTmsUoETo",
     "WXS-jAvrsQo",
     "_I3KYxmixLs",
-    "0AWaI5IZb7I"
+    "0AWaI5IZb7I",
+    "2d__e2RL0dg"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T21:29:48.660Z",
+      "trigger": "cron",
+      "runId": "53041291103",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "redmi-buds-8-lite",
+          "productName": "Redmi Buds 8 Lite",
+          "videoId": "2d__e2RL0dg",
+          "videoDate": "2026-02-18",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T20:29:53.693Z",
       "trigger": "cron",
@@ -1498,11 +1521,11 @@
     {
       "videoId": "2d__e2RL0dg",
       "title": "TWS 300ribuan - Redmi Buds 8 Lite",
-      "publishedAt": "2026-03-05",
-      "publishedText": "10 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-02-18",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 851,
-      "description": ""
+      "description": "TWS 300ribuan - Redmi Buds 8 Lite\nDicompare langsung dengan Huawei Freebuds SE 4 ANC dan Soundcore R60i NC\n\nShopee | TiktokShop | Tokped\nRedmi Buds 8 Lite: https://s.shopee.co.id/4LE8lXWzKE | https://vt.tokopedia.com/t/ZS9efFouEc... | - \nHuawei Freebuds SE 4 ANC: https://s.shopee.co.id/9pZ5JfPBmK | https://vt.tokopedia.com/t/ZS91vgGDjW... | https://tk.tokopedia.com/ZSmc78XpL/\nSoundcore R60i NC: https://s.shopee.co.id/8AQrKdHBPf | https://vt.tokopedia.com/t/ZS9efYNMAX... | https://tk.tokopedia.com/ZSmc7RW29/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro & Specs\n0:19 - Disclaimer & Support Channel\n0:49 - Built, Fit, Control\n1:56 - Noise Cancellation\n3:11 - Urutan ANC Subjektif\n3:49 - Transparency\n4:18 - Sound Quality\n8:54 - Custom EQ\n9:28 - Kekurangan EQ\n11:05 - App Run Thru\n11:38 - vs Huawei Freebuds SE 4 ANC\n12:03 - vs Soundcore R60i NC\n12:35 - Mic Test\n13:04 - Konklusi, ekspektasi, validasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #bose #sennheiser #wirelessearbuds #redmi #xiaomi"
     },
     {
       "videoId": "q-sOKor3aNk",
