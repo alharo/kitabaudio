@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T11:29:47.394Z",
-  "lastResult": "published:gk-streak",
+  "lastRunAt": "2026-12-31T12:29:49.250Z",
+  "lastResult": "published:vivo-x300-ultra",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -36,11 +36,40 @@
     "f_ef2eD1pfk",
     "ObVmPvw64wU",
     "rtjIvMdc5mw",
-    "i0QNVdEXJ68"
+    "i0QNVdEXJ68",
+    "fR1usV5i_LE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T12:29:49.250Z",
+      "trigger": "cron",
+      "runId": "52964786090",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "vivo-x300-ultra",
+          "productName": "vivo X300 Ultra",
+          "videoId": "fR1usV5i_LE",
+          "videoDate": "2026-05-12",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "2FBv6h5j9S8",
+          "title": "CrinEar Reference - IEM Netral Terbaik 2026",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T11:29:47.394Z",
       "trigger": "cron",
@@ -1116,11 +1145,11 @@
     {
       "videoId": "fR1usV5i_LE",
       "title": "Tutor Kamera vivo X300 Ultra Untuk Influencer & Content Creator",
-      "publishedAt": "2026-06-03",
-      "publishedText": "7 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-05-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1899,
-      "description": ""
+      "description": "Tutor setting Kamera Vivo X300 Ultra dengan warna ala2 warna film buat lifestyle influencer sehari2 posting di instagram maupun vertical vlog di Tiktok!\n\nKOREKSI:\n29:24 itu maksudnya Rear Mic Pickup\nIni pertama kali saya review HP maaf kalo masih banyak kurangnya dan kepanjangan ya, Tapi gua coba sedetail yang gua bisa. \n\nShoutout to Janet yang udah mau jadi model foto/video di review kali ini\nInstagram:    / janetabigail  \nLIGHTROOM PRESET: http://lynk.id/fernandagunsan/3e33dm2...\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:31 - Disclaimer & Camera Specs\n1:21 - Koleksi ZEISS ku\n1:35 - Color Style Setting\n3:53 - Humanistic Street Photography\n4:35 - vivo x300 Ultra vs ZEISS Lens part 1\n6:31 - ZEISS Distagon & Shimmer Diffusion Filter\n7:12 - Halo or Halation\n7:50 - Aura Light on/off\n8:01 - Grain\n8:14 - Settingan Color Fernanda Gunsan\n8:25 - Everyday Lifestyle Influencer Instagram Sample\n10:23 - Food Photography\n10:48 - Event Photography\n11:17 - Foto di Cafe\n11:38 - RAW Lighting\n12:24 - Pro Photo Mode\n13:55 - Macro Photo\n14:19 - Selfie Camera \n15:32 - OOTD Full Body Selfie\n16:07 - Matiin HDR\n16:31 - Low Light Foto Malem\n17:20 - Ai Erase\n17:36 - Low Light, Humanistic, Slow Shutter\n18:05 - RAW Photo\n19:08 - 50MP 200MP Super Resolution\n19:36 - vivo X300 Ultra - ZEISS Bokeh Battle\n20:45 - Gallery Photo Editor\n21:55 - LOG PRO VIDEO\n22:54 - 4k 60fps Slow Mo\n23:05 - Video Color Style (NON PRO)\n23:28 - Sample Video with Fernanda's Color\n24:56 - IG Story & Tiktok Vlog Sample\n26:13 - Selfie Cam Video Auto Focus\n26:24 - Kekurangan Video Selfie\n26:44 - Macro Video with Custom Color\n27:15 - Video Editor di Gallery vivo\n27:46 - Audio Setting for Video Recording\n29:54 - BitPerfect Si Paling Audiophile\n30:33 - Improvement dari X200 Pro milikku\n31:12 - Thanks for watching!\n\n\n#tech #phone #smartphone #electronics #gadget #photography #phonephotography #camera #gadget #iphone #vivo"
     },
     {
       "videoId": "yoSDBVzwBuE",
@@ -2455,6 +2484,12 @@
       "title": "Speaker Bookshelf Bagus 2026 - Polytron Audivo PHS 5B",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T11:29:39.585Z"
+    },
+    {
+      "videoId": "2FBv6h5j9S8",
+      "title": "CrinEar Reference - IEM Netral Terbaik 2026",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T12:29:42.866Z"
     }
   ]
 }

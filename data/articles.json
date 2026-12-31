@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T11:29:50.578Z",
+  "lastSyncedAt": "2026-12-31T12:29:51.880Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 31,
+  "totalArticles": 32,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1502,6 +1502,55 @@
         "Driver Configuration": "1 Dynamic Driver + 1 Micro-Planar Tweeter",
         "Category": "In-Ear Monitor",
         "Price Range": "Rp400.000an"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "vivo-x300-ultra",
+      "title": "Review vivo X300 Ultra: Kamera ZEISS Terbaik untuk Kreator",
+      "productName": "vivo X300 Ultra",
+      "brand": "vivo",
+      "category": "dac-amp",
+      "priceIdr": 25000000,
+      "priceLabel": "~Rp 25 jt",
+      "score": 9.2,
+      "verdictBadge": "Kamera Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-05-12",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fR1usV5i_LE",
+      "youtubeTitle": "Tutor Kamera vivo X300 Ultra Untuk Influencer & Content Creator",
+      "image": "vivo-x300-ultra.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X300 Ultra",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X300%2520Ultra&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_vivox300ultr",
+      "subId": "webapp_kitabaudio_dacamp_vivox300ultr",
+      "tldr": "vivo X300 Ultra hadir dengan kemampuan kamera ZEISS luar biasa, kontrol warna ala film, dan fitur audio bit-perfect seharga Rp25 jutaan untuk kreator konten.",
+      "highlights": [
+        "Sistem kamera utama dengan lensa ZEISS dan sensor telefoto yang konsisten tajam.",
+        "Pilihan color style melimpah seperti negatif, sunlit, dan textured untuk estetika ala film.",
+        "Fitur Aura Light dan pengaturan manual mendalam untuk skenario low light.",
+        "Perekaman video mendukung Log Pro serta pengaturan audio fleksibel untuk kreator.",
+        "Dukungan Bit-Perfect playback untuk para audiophile yang mengutamakan kualitas suara."
+      ],
+      "pros": [
+        "Kualitas foto dan bokeh ala lensa ZEISS asli yang sangat natural.",
+        "Kustomisasi warna, grain, dan tone foto sangat kaya langsung dari galeri.",
+        "Fitur video dan perekaman mikrofon eksternal yang sangat mumpuni."
+      ],
+      "cons": [
+        "Antarmuka pengaturan kamera cukup rumit bagi pengguna awam.",
+        "Harga jual yang tergolong tinggi di kelas flagship."
+      ],
+      "buyIf": "Anda seorang content creator, lifestyle influencer, atau pecinta fotografi mobile yang menginginkan estetika warna film ala ZEISS tanpa ribet.",
+      "skipIf": "Anda mencari smartphone flagship dengan harga lebih terjangkau atau lebih mengutamakan performa gaming murni.",
+      "specs": {
+        "Brand": "vivo",
+        "Model": "X300 Ultra",
+        "Kamera Utama": "ZEISS Optics with Multiple Focal Lengths",
+        "Fitur Unggulan": "Aura Light, RAW Editing, Pro Video Log",
+        "Audio": "Bit-Perfect Hi-Res Audio Support",
+        "Estimasi Harga": "Rp 25.000.000"
       },
       "featured": false,
       "status": "publish"
