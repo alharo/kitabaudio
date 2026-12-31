@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T10:30:13.396Z",
-  "lastResult": "published:fat-frequency-sakura",
+  "lastRunAt": "2026-12-31T11:29:47.394Z",
+  "lastResult": "published:gk-streak",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -35,11 +35,40 @@
     "83OVYoxo_RU",
     "f_ef2eD1pfk",
     "ObVmPvw64wU",
-    "rtjIvMdc5mw"
+    "rtjIvMdc5mw",
+    "i0QNVdEXJ68"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T11:29:47.394Z",
+      "trigger": "cron",
+      "runId": "52956545362",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "gk-streak",
+          "productName": "GK Streak",
+          "videoId": "i0QNVdEXJ68",
+          "videoDate": "2026-05-26",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "mXrHxbBLLDA",
+          "title": "Speaker Bookshelf Bagus 2026 - Polytron Audivo PHS 5B",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T10:30:13.396Z",
       "trigger": "cron",
@@ -1069,11 +1098,11 @@
     {
       "videoId": "i0QNVdEXJ68",
       "title": "GK Streak IEM 400rb \"Udah Planar Bang\" vs GK Kunten",
-      "publishedAt": "2026-06-03",
-      "publishedText": "7 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-05-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 795,
-      "description": ""
+      "description": "GK Streak IEM 400rb vs GK Kunten vs KZ Saga vs Kinera Wyvern vs Tangzu Waner 2 Red Lion\n\nShopee | TiktokShop | Tokped\nGK KUNTEN: https://s.shopee.co.id/4LIKn4LQHZ | - | https://tk.tokopedia.com/ZS4upsj96/\nKZ Saga: https://s.shopee.co.id/3LPnbIEg2N | - | https://tk.tokopedia.com/ZS4up3nqU/\nGK Streak: https://s.shopee.co.id/LmC1rJxAr | - | https://tk.tokopedia.com/ZS4up7DKe/\nKinera Celest Wyvern: https://s.shopee.co.id/40fUOoHrS3 | - | https://tk.tokopedia.com/ZS4us5gYa/\nTangzu Waner 2 Red Lion: https://s.shopee.co.id/19LdeSaKP | - | https://tk.tokopedia.com/ZS4uGY5sn/\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Disclaimer & Support Channel\n0:38 - GK Kunten Better dari KZ Saga\n1:35 - Nozzle Filter\n2:33 - GK Streak Built\n3:23 - Ada Planarnya bang\n3:44 - Driver Planar Murmer vs Mahal\n6:33 - Intinya suaranya aja gimana\n7:12 - Sound Quality vs GK Kunten\n8:51 - vs Kinera Wyvern\n10:16 - vs Tangzu Red Lion\n11:58 - Konklusi, Rekomendasi, Validasi\n\nIni review tetep ada faktor subjektifitasnya yaa. Tidak wajib mengikuti ini, bisa dengerin review yang lain, review luar dan lain sebagainya.\n\nDisclaimer: Tidak untuk menjadi paling tahu, bukan paling audio, bukan si paling audiophile or si paling pro hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria.\n\nJika lebih tahu, lebih paham punya penjelasan sendiri or punya rekomendasi sendiri, silakan posting sendiri di youtube masing2. Komentar sampaikan dengan bijak. \nDi video ini saya tidak bermaksud menggurui, atau mencoba menjadi si paling nabi panutan, atau jadi si sotoy paling benar. Saya pure hanya mau jelasin ini ke followers pribadi yang mungkin masih awam dan berbagi informasi ke mereka yang MAU saja ini bukan untuk komunitas atau teman-teman audiophile yang sudah expert dan bukan juga untuk audio professional. ini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya agar tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\nSaya bikin video ini tidak ada tujuan untuk dijadikan panutan atau butuh affirmasi atau butuh social recognition dari masyarakat tertentu. Tidak sama sekali. Saya hanya seneng saja ngontennya, bahasnya, diskusinya dengan kawan - kawan dan followers yang suka pada nanyain tentang hal ini.  Sekali lagi mohon maaf apabila ada kesalahan penyebutan di video ini yang tidak disengaja diujarkan.\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz"
     },
     {
       "videoId": "2FBv6h5j9S8",
@@ -2420,6 +2449,12 @@
       "title": "Cara Pasang Subwoofer Aktif Di Rumah - KEF KC62 & Kube 8 Mie",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T06:29:52.164Z"
+    },
+    {
+      "videoId": "mXrHxbBLLDA",
+      "title": "Speaker Bookshelf Bagus 2026 - Polytron Audivo PHS 5B",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T11:29:39.585Z"
     }
   ]
 }
