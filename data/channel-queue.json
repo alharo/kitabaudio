@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T02:26:20.045Z",
-  "lastResult": "published:5 (earfun-wave-pro-x-2026-11...)",
+  "lastRunAt": "2026-12-31T02:30:16.759Z",
+  "lastResult": "published:lenovo-tab-plus-gen-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -26,11 +26,34 @@
     "xxoJehgEy68",
     "waCBJ3IX_LI",
     "Mpu_ZpsWqHA",
-    "CPBx8uB9AUI"
+    "CPBx8uB9AUI",
+    "YhxWqYpcuLY"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T02:30:16.759Z",
+      "trigger": "cron",
+      "runId": "52886640247",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "lenovo-tab-plus-gen-2",
+          "productName": "Lenovo Tab Plus Gen 2",
+          "videoId": "YhxWqYpcuLY",
+          "videoDate": "2026-09-15",
+          "category": "speaker-mic",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T02:26:20.045Z",
       "trigger": "workflow_dispatch",
@@ -642,11 +665,11 @@
     {
       "videoId": "YhxWqYpcuLY",
       "title": "Speaker Jadi Tablet - Lenovo Tab Plus Gen 2",
-      "publishedAt": "2026-10-01",
-      "publishedText": "3 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-15",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 984,
-      "description": ""
+      "description": "Speaker Jadi Tablet - Lenovo Tab Plus Gen 2. Tablet ini didesain oleh JBL dan langsung gua compare sama JBL Flip 6 dan Speaker Macbook gw juga!\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: \nhttp://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer & Support Channel\n0:51 - Specs\n1:10 - Layar\n3:02 - Berat & Speaker samping\n4:06 - Micro SD slot\n4:35 - Accesories\n4:57 - Jadi Player with Dongle DAC\n6:25 - Kamera\n6:38 - Rotating kickstand\n6:59 - Speaker Config\n8:37 - Dolby Feature\n10:02 - Review Suara vs Speaker Bluetooth (Subjektif)\n12:00 - Bluetooth Speaker Mode\n12:13 - Sound Comparison\n12:53 - Sound Quality (Objective)\n14:31 - Bagaimana saya memilih Tablet\n15:21 - Konklusi, rekomendasi, ekspektasi\n\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #speaker #bluetoothespeaker #lenovo #androidtablet #tablet #ipad"
     },
     {
       "videoId": "Y1zXauaI7rk",

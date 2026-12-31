@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T02:26:23.374Z",
+  "lastSyncedAt": "2026-12-31T02:30:19.216Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 21,
+  "totalArticles": 22,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1021,6 +1021,55 @@
         "Connectivity": "Bluetooth, USB-C Audio, 3.5mm Analog",
         "Spatial Audio": "Immersive Audio Support",
         "Battery Life": "Standard long-lasting wireless playback"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "lenovo-tab-plus-gen-2",
+      "title": "Lenovo Tab Plus Gen 2 Review: Tablet Suara Dahsyat",
+      "productName": "Lenovo Tab Plus Gen 2",
+      "brand": "Lenovo",
+      "category": "speaker-mic",
+      "priceIdr": 4500000,
+      "priceLabel": "~Rp 4,5 jt",
+      "score": 8.1,
+      "verdictBadge": "Tablet Audio Unik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-09-15",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YhxWqYpcuLY",
+      "youtubeTitle": "Speaker Jadi Tablet - Lenovo Tab Plus Gen 2",
+      "image": "lenovo-tab-plus-gen-2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Lenovo Tab Plus Gen 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520Tab%2520Plus%2520Gen%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_lenovotabplu",
+      "subId": "webapp_kitabaudio_speakermic_lenovotabplu",
+      "tldr": "Lenovo Tab Plus Gen 2 menawarkan kualitas audio yang sangat kencang dan jernih dibanding tablet biasa. Cocok untuk penikmat multimedia, namun cukup berat untuk dibaca.",
+      "highlights": [
+        "Dilengkapi sistem multi-driver speaker terintegrasi yang didesain bertenaga",
+        "Layar 12 inci beresolusi 2.5K dengan refresh rate 120 Hz",
+        "Memiliki built-in rotating kickstand yang praktis di bagian belakang",
+        "Mendukung penggunaan slot Micro SD untuk ekspansi memori",
+        "Bisa difungsikan sebagai mode Bluetooth speaker eksternal"
+      ],
+      "pros": [
+        "Suara speaker jauh lebih kencang, tebal, dan jernih dibanding tablet pada umumnya",
+        "Fitur kickstand bawaan sangat fleksibel untuk posisi portrait maupun landscape",
+        "Layar cerah dengan warna yang tajam dan nyaman untuk media player"
+      ],
+      "cons": [
+        "Bobot perangkat tergolong berat (sekitar 700 gram) sehingga agak melelahkan jika dipegang lama",
+        "Posisi tangan saat memegang tablet dalam mode landscape berisiko menutup grill speaker",
+        "Performa UI terkadang terasa sedikit kurang mulus pada beberapa skenario"
+      ],
+      "buyIf": "Anda mencari tablet khusus multimedia dengan kualitas speaker internal paling kencang dan jernih di kelasnya.",
+      "skipIf": "Anda membutuhkan tablet yang ringan untuk membaca dalam waktu lama atau mencari performa gaming berat.",
+      "specs": {
+        "Layar": "12 inci IPS, Resolusi 2.5K, 120 Hz",
+        "Konektivitas": "Wi-Fi Only, Bluetooth",
+        "Penyimpanan": "Slot Micro SD tersedia",
+        "Fitur Audio": "Multi-driver speaker setup, Dolby Audio",
+        "Bobot": "Sekitar 0.76 kg"
       },
       "featured": false,
       "status": "publish"
