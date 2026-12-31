@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T09:31:06.584Z",
+  "lastSyncedAt": "2026-12-31T10:30:16.017Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 29,
+  "totalArticles": 30,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1215,6 +1215,53 @@
         "Battery Life": "Up to 40 hours total playtime",
         "Controls": "Physical buttons",
         "Connectivity": "Bluetooth with Dual Device Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "fat-frequency-sakura",
+      "title": "Review Fat Frequency Sakura & IEM Reality Club",
+      "productName": "Fat Frequency Sakura",
+      "brand": "Fat Frequency",
+      "category": "iem",
+      "priceIdr": 23000000,
+      "priceLabel": "~Rp 23 jt",
+      "score": 9.2,
+      "verdictBadge": "Pilihan Musisi Pro",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-07-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rtjIvMdc5mw",
+      "youtubeTitle": "In Ear Monitor Reality Club 2026 & System Wireless Monitoring-nya",
+      "image": "fat-frequency-sakura.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fat Frequency Sakura",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFat%2520Frequency%2520Sakura&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency",
+      "subId": "webapp_kitabaudio_iem_fatfrequency",
+      "tldr": "Fat Frequency Sakura adalah IEM custom kelas atas yang digunakan oleh musisi profesional Reality Club, menawarkan detail suara luar biasa dengan harga universal mulai Rp23 juta.",
+      "highlights": [
+        "Digunakan oleh personel band indie populer Reality Club di atas panggung.",
+        "Menggunakan sistem wireless monitoring profesional Sennheiser EW G4 dan shure.",
+        "Fat Frequency Sakura memiliki opsi custom fit untuk kenyamanan maksimal dan isolasi suara yang sempurna.",
+        "Dilengkapi teknologi Stage Studio untuk penyesuaian karakter suara dan linear impedance.",
+        "Anggota kru dan musisi lain juga menggunakan IEM populer seperti Truthear Nova dan Pula PA02."
+      ],
+      "pros": [
+        "Kualitas suara sangat jernih dan detail untuk monitoring panggung.",
+        "Fitting sangat pas di telinga berkat opsi custom molding.",
+        "Konsisten di berbagai sumber berkat linear impedance."
+      ],
+      "cons": [
+        "Harga yang sangat tinggi untuk versi custom.",
+        "Ketersediaan terbatas dan harus memesan khusus."
+      ],
+      "buyIf": "Anda adalah musisi profesional atau audiophile berbudget tinggi yang membutuhkan IEM kustom dengan performa panggung terbaik.",
+      "skipIf": "Anda mencari IEM harian dengan anggaran terbatas atau tidak membutuhkan fitting kustom.",
+      "specs": {
+        "Driver": "Multi-driver configuration",
+        "Brand Origin": "Singapore",
+        "Type": "In-Ear Monitor (Custom / Universal)",
+        "Features": "Stage Studio Technology, Linear Impedance"
       },
       "featured": false,
       "status": "publish"

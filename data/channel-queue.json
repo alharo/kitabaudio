@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T09:31:04.825Z",
-  "lastResult": "published:fiio-eh13",
+  "lastRunAt": "2026-12-31T10:30:13.396Z",
+  "lastResult": "published:fat-frequency-sakura",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -34,11 +34,34 @@
     "Q3mCGHfk_2s",
     "83OVYoxo_RU",
     "f_ef2eD1pfk",
-    "ObVmPvw64wU"
+    "ObVmPvw64wU",
+    "rtjIvMdc5mw"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T10:30:13.396Z",
+      "trigger": "cron",
+      "runId": "52948252218",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "fat-frequency-sakura",
+          "productName": "Fat Frequency Sakura",
+          "videoId": "rtjIvMdc5mw",
+          "videoDate": "2026-07-03",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T09:31:04.825Z",
       "trigger": "cron",
