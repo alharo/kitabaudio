@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T01:32:52.718Z",
-  "lastResult": "published:sony-wh-1000xm4c",
+  "lastRunAt": "2026-12-31T02:26:20.045Z",
+  "lastResult": "published:5 (earfun-wave-pro-x-2026-11...)",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -21,11 +21,95 @@
     "2r2FGurv5RY",
     "kjqOUpPw6_4",
     "t2_kQKPILXs",
-    "DH13jMYbUnA"
+    "DH13jMYbUnA",
+    "cN6n8Q4z15M",
+    "xxoJehgEy68",
+    "waCBJ3IX_LI",
+    "Mpu_ZpsWqHA",
+    "CPBx8uB9AUI"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T02:26:20.045Z",
+      "trigger": "workflow_dispatch",
+      "runId": "52885460054",
+      "batchTarget": 5,
+      "status": "published",
+      "publishedCount": 5,
+      "skippedCount": 4,
+      "articles": [
+        {
+          "slug": "earfun-wave-pro-x-2026-11",
+          "productName": "Earfun Wave Pro X (2026-11)",
+          "videoId": "cN6n8Q4z15M",
+          "videoDate": "2026-11-03",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "huawei-freebuds-neo",
+          "productName": "Huawei FreeBuds Neo",
+          "videoId": "xxoJehgEy68",
+          "videoDate": "2026-10-28",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "kiwi-ears-belle",
+          "productName": "Kiwi Ears Belle",
+          "videoId": "waCBJ3IX_LI",
+          "videoDate": "2026-10-20",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "sennheiser-momentum-true-wireless-5",
+          "productName": "Sennheiser Momentum True Wireless 5",
+          "videoId": "Mpu_ZpsWqHA",
+          "videoDate": "2026-10-12",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        },
+        {
+          "slug": "bose-quietcomfort-headphone-2nd-gen",
+          "productName": "Bose QuietComfort Headphone 2nd Gen",
+          "videoId": "CPBx8uB9AUI",
+          "videoDate": "2026-09-30",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "MidxPuE6c10",
+          "title": "Headset Kabel Tapi ANC - Bose Noise Cancelling Wired Earbuds",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "muAZMcnbP50",
+          "title": "Bose Ultra Open Earbuds 2nd Gen - Open Ear Anting Nge-Bass!",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "iGEZVhVr0ik",
+          "title": "IEM Terbaik 1juta - CrinEar Nightfall",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "d0roWNDiGp0",
+          "title": "Pilih IEM Type C atau 3.5 ?",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "5 artikel diposting, 4 dilewati"
+    },
     {
       "at": "2026-12-31T01:32:52.718Z",
       "trigger": "cron",
@@ -486,29 +570,29 @@
     {
       "videoId": "cN6n8Q4z15M",
       "title": "Earfun Wave Pro X - Headphone Wireless Sound Terbaik Bajet Mid",
-      "publishedAt": "2026-11-30",
-      "publishedText": "1 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-11-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1075,
-      "description": ""
+      "description": "Earfun Wave Pro X - Headphone Wireless Sound Terbaik Bajet Mid sudah lawah headphone bluetooth terbaik lainnya di bajet yang sama seperti Soundcore Space 2, Sony WH-CH730N ataupun ke headphone mahal lainnnya seperti Sony WH-1000XM6, Bose QuietComfort Headphones, hingga Sennheiser HDB 630\n\nShopee | Tokped\nEarfun Wave Pro X: https://s.shopee.co.id/7VHhP2r7M4 | https://tk.tokopedia.com/ZSp8srpeD/\nSoundcore Space 2: https://s.shopee.co.id/4LKfbKP3ir | https://tk.tokopedia.com/ZSp8spHRb/\nSony WH-CH730N: https://s.shopee.co.id/7KyHAubWlj | https://tk.tokopedia.com/ZSp8GkCNd/\nBose QuietComfort: https://s.shopee.co.id/2qVronf8Es | https://tk.tokopedia.com/ZSp8GV8jE/\nSENNHEISER HDB 630: https://s.shopee.co.id/7fb7aSDn9h\nSony WH-1000XM6: https://s.shopee.co.id/1BNdqj1KLg\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:51 - Disclaimer & Support Channel\n1:28 - Case, Build, Fit\n2:45 - ANC & Transparency\n4:14 - Driver\n5:01 - Sound Quality\n6:09 - EQ\n7:39 - Song Test\n9:52 - Mode Kabel Type C & Jack 3.5\n11:50 - VS Soundcore Space 2\n12:27 - VS Sony WH-CH730N\n13:05 - VS Bose QC, Sony XM6, Sennheiser HDB 630\n14:34 - Fiio EH13\n15:51 - Mic Test\n16:50 - Rekomendasi, Ekspektasi, Validasi\n\n\nRekomendasi headphone bluetooth terbaik Bose, Sony, Sennheiser Momentum 5\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #speaker #bluetoothespeaker #sony #bose"
     },
     {
       "videoId": "xxoJehgEy68",
       "title": "Huawei Freebuds Neo Mampu Lawan Earfun dan Tozo",
-      "publishedAt": "2026-10-31",
-      "publishedText": "2 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1052,
-      "description": ""
+      "description": "Huawei Freebuds Neo Mampu Lawan Earfun Air Pro 4+ dan Tozo Aerosound 6 Pro\n\nShopee | Tokped | Tiktok\nHuawei Freebuds Neo: https://s.shopee.co.id/6Am8ulNyiu | - |  https://vt.tokopedia.com/t/ZS9yUp9HD6...\nEarfun Air Pro 4+ : https://s.shopee.co.id/qkcZ0Biqf | https://tk.tokopedia.com/ZSggnr5CE/ |  https://vt.tokopedia.com/t/ZS9yUpcqhr...\nTozo Aerosound 6 Pro: https://s.shopee.co.id/6q1piXlEd2 | https://tk.tokopedia.com/ZSggnoTJP/ |  https://vt.tokopedia.com/t/ZS9yUpgL5S...\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n0:35 - Specs\n1:04 - Build, Control, Fit\n2:29 - ANC & Transparency\n4:40 - Sound Quality\n7:25 - vs Huawei Freebuds 7i\n8:45 - tonal vs Earfun & Tozo\n11:01 - Song Test\n13:03 - EQ & App Run Thru \n14:11 - vs Earfun Air Pro 4 Plus\n15:14 - vs Tozo Aerosound 6 Pro\n15:43 - Mic Comparison\n16:12 - Ekspektasi, Konklusi, Rekomendasi\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #speaker #bluetoothspeaker"
     },
     {
       "videoId": "waCBJ3IX_LI",
       "title": "Rekomendasi IEM 500ribu - 1juta (Cozoy, Nicehck, Euiu, Kiwi Ears, Ziigaat, Arisyn, Kinera, Moondrop)",
-      "publishedAt": "2026-10-31",
-      "publishedText": "2 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-20",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1470,
-      "description": ""
+      "description": "IEM 500ribuan - under 1jtan - Kiwi Ears Chorus, Belle, Cadenza II, NiceHCK Tears, Cozoy D2, Tanchjim Ola 2, ooopusX Op.22 dan lain2.\n\nShopee | Tokped | Tiktok\nKiwi Ears Chorus: https://s.shopee.co.id/2LZQF0U0SE | https://tk.tokopedia.com/ZSggQeXJA/ | https://vt.tokopedia.com/t/ZS9yBVPHpt...\nKiwi Ears Belle: https://s.shopee.co.id/9V2amFedY7 | https://tk.tokopedia.com/ZSggQhpGp/ | https://vt.tokopedia.com/t/ZS9yBVkKCQ...\nCadenza II: https://s.shopee.co.id/qkcSSqX61 | - | https://vt.tokopedia.com/t/ZS9yBVxnrq...\nNiceHCK Tears: https://s.shopee.co.id/2LZQFJI8c4 | https://tk.tokopedia.com/ZSggQ4jJ7/ | https://vt.tokopedia.com/t/ZS9yBVGUjT...\nCozoy D2: https://s.shopee.co.id/1BNSrmrycG | https://tk.tokopedia.com/ZSggXNqtv/ | https://vt.tokopedia.com/t/ZS9yBVTNTo...\nTanchjim Ola 2: https://s.shopee.co.id/7fawbqwe4S\nooopusX Op.22: https://s.shopee.co.id/70LFpu6rvw \nEUIU EI - E01: https://s.shopee.co.id/60SicxhUwJ | https://tk.tokopedia.com/ZSggXmgeW/\nZiiGaat x Vivir Digital Rumba: https://s.shopee.co.id/40heFR2SN3\nINAWAKEN Dawn Ms: https://s.shopee.co.id/8AXDDNe16z | https://tk.tokopedia.com/ZSgg4anvk/\nINAWAKEN Dawn Mistwood: https://s.shopee.co.id/6fiPU5Z35B\nKEFINE Klean SV: https://s.shopee.co.id/9pfRCdQ0SQ | https://tk.tokopedia.com/ZSgg4HHbQ/\nMoondrop LAN 2: https://s.shopee.co.id/9fM10TeSzK\nKinera Celest SOL: https://s.shopee.co.id/2LZQH4vyew | https://tk.tokopedia.com/ZSgg4Tx5X/\nTinHifi C3 Mk II: https://s.shopee.co.id/2gCGfrd48A | https://tk.tokopedia.com/ZSggV5CGp/ \n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:   / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n00:14 - TONTON INI DULU\n03:23 - Disclaimer, Support Channel\n03:34 - Kiwi Ears Chorus & Belle\n04:55 - NiceHCK Tears\n06:55 - EUIU EI - E01\n08:10 - ZiiGaat x Vivir Digital: Rumba\n09:28 - TinHifi C3 Mk II\n11:13 - INAWAKEN Dawn Ms & Mistwood\n12:20 - Cozoy D2\n14:13 - KEFINE Klean SV\n15:48 - Tanchjim Ola 2\n17:03 - Moondrop LAN 2\n18:09 - Kinera Celest SOL \n19:14 - ooopusX Op.22\n21:00 - Kiwi Ears Cadenza II\n\nRekomendasi IEM 500ribuan - 1jtan - Kiwi Ears Chorus/Belle/Cadenza II, EUIU EI E01, ZiiGaat x Vivir Digital: Rumba, INAWAKEN Dawn Ms & Mistwood, KEFINE Klean SV, Moondrop LAN 2,  TinHifi C3 Mk II, Kinera Celest SOL, NiceHCK Tears, Cozoy D2, Tanchjim Ola 2, ooopusX Op.22 dan lain2\n\nIni review tetep ada faktor subjektifitasnya yaa. Tidak wajib mengikuti ini, bisa dengerin review yang lain, review luar dan lain sebagainya.\n\nDisclaimer: Tidak untuk menjadi paling tahu, bukan paling audio, bukan si paling audiophile or si paling pro hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria.\n\nJika lebih tahu, lebih paham punya penjelasan sendiri or punya rekomendasi sendiri, silakan posting sendiri di youtube masing2.\nDi video ini saya tidak bermaksud menggurui, atau mencoba menjadi si paling nabi panutan, atau jadi si sotoy paling benar. Saya pure hanya mau jelasin ini ke followers pribadi yang mungkin masih awam dan berbagi informasi ke mereka yang MAU saja ini bukan untuk komunitas atau teman-teman audiophile yang sudah expert dan bukan juga untuk audio professional. ini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika "
     },
     {
       "videoId": "muAZMcnbP50",
@@ -531,11 +615,11 @@
     {
       "videoId": "Mpu_ZpsWqHA",
       "title": "Ganti Batre TWS Sendiri - Sennheiser Momentum True Wireless 5",
-      "publishedAt": "2026-10-31",
-      "publishedText": "2 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-10-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1096,
-      "description": ""
+      "description": "Sennheiser Momentum True Wireless 5 lawan Airpods Pro 3 vs Sony WF-1000XM6 vs Bose QuietComfort Ultra, earfun air pro 4 plus\n\nShopee | Tokped\nSENNHEISER MTW 5: https://s.shopee.co.id/Lp4WHTHbW | https://tk.tokopedia.com/ZSbTp6uWq/ |  https://vt.tokopedia.com/t/ZS9yUG9Yt6...\nAirpods Pro 3: https://s.shopee.co.id/9fLbNcj2jy\nSONY WF-1000XM6: https://s.shopee.co.id/1LgTSTFx8F | https://tk.tokopedia.com/ZSbTsY38V/\nBose QuietComfort Ultra: https://s.shopee.co.id/7KxgbeK8Ve \n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Ganti Batrenya!\n1:24 - Disclaimer & Support Channel\n1:44 - MTW 5 vs MTW 4\n2:15 - Build, case, color, fit\n3:14 - ANC & Transparency\n4:57 - Sound Quality\n7:36 - EQ\n8:55 - Technicality\n9:34 - App Run Thru\n11:11 - Dolby Atmos Mode\n12:02 - vs Sony XM6\n12:42 - vs Airpods Pro 3\n13:42 - vs Bose QC Ultra 2\n14:22 - Mic Comparison\n15:11 - Rangkuman Kekurangan\n16:39 - Konklusi, Rekomendasi, Ekspektasi\n\n\nRekomendasi TWS terbaik Bose, Sony, Sennheiser Momentum True Wireless 5\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #speaker #bluetoothespeaker #sony #bose"
     },
     {
       "videoId": "d0roWNDiGp0",
@@ -549,11 +633,11 @@
     {
       "videoId": "CPBx8uB9AUI",
       "title": "Headphone Bluetooth ANC Kedap - Bose QuietComfort 2nd Gen",
-      "publishedAt": "2026-10-01",
-      "publishedText": "3 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1129,
-      "description": ""
+      "description": "Headphone Bluetooth terbaik ANC - Bose QuietComfort headphone 2nd Gen sudah dicompare Sony WH-1000XM6, Bose QuietComfort Ultra 2nd Gen, JBL Tour One M3 dan lain2\n\nShopee | Tokped\nBose QuietComfort 2nd Gen: https://s.shopee.co.id/2BFQyGuCPD | https://tk.tokopedia.com/ZSbX9xNrb/\nSony WH-1000XM6: https://s.shopee.co.id/70KgjHsi4i | https://tk.tokopedia.com/ZSbXmXWYR/\nBose QuietComfort Ultra 2nd Gen: https://s.shopee.co.id/8Kq4JtTZov | https://tk.tokopedia.com/ZSbXuaP5J/\nJBL Tour One M3: https://s.shopee.co.id/80DDvcGj4H | https://tk.tokopedia.com/ZSbXHrfuL/\nSony WH-1000XM5: https://s.shopee.co.id/2gBha5hm2K | https://tk.tokopedia.com/ZSbXH726f/\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - vs 1st Gen\n0:33 - Disclaimer & Support Channel\n0:49 - Case, cable\n1:25 - Build, button, control, color\n2:31 - Fit and ANC\n4:22 - Sound Quality\n5:29 - EQ\n5:45 - Technicality\n7:24 - App Run Thru\n8:34 - Type C mode\n9:45-  Song Test\n11:07 - Sound & comfort subjective comparison\n12:19 - Spatial or Immersive mode\n12:59 - vs QC Ultra 2nd Gen\n13:29 - vs Sony XM6\n14:33 - vs JBL Tour One M3\n15:27 - vs Sony XM5\n16:23 - Mic Test\n17:33 - Rekomendasi, Ekspektasi, Validasi\n\nRekomendasi headphone bluetooth terbaik Bose, Sony, Sennheiser Momentum 5\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz #speaker #bluetoothespeaker #sony #bose"
     },
     {
       "videoId": "YhxWqYpcuLY",
@@ -2002,6 +2086,30 @@
       "title": "Kenapa AIO gak ada Kipas Tengah di CPU? kaya Noctua NL-LC1",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-30T23:29:42.164Z"
+    },
+    {
+      "videoId": "MidxPuE6c10",
+      "title": "Headset Kabel Tapi ANC - Bose Noise Cancelling Wired Earbuds",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T02:20:28.761Z"
+    },
+    {
+      "videoId": "muAZMcnbP50",
+      "title": "Bose Ultra Open Earbuds 2nd Gen - Open Ear Anting Nge-Bass!",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T02:20:58.358Z"
+    },
+    {
+      "videoId": "iGEZVhVr0ik",
+      "title": "IEM Terbaik 1juta - CrinEar Nightfall",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T02:20:58.358Z"
+    },
+    {
+      "videoId": "d0roWNDiGp0",
+      "title": "Pilih IEM Type C atau 3.5 ?",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T02:21:03.375Z"
     }
   ]
 }
