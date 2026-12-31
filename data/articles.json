@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T14:30:20.838Z",
+  "lastSyncedAt": "2026-12-31T15:29:53.870Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 34,
+  "totalArticles": 35,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -1646,6 +1646,54 @@
         "konektivitas": "Bluetooth, 2.4 GHz Wireless Dongle, Wired Type-C",
         "fitur_utama": "Active Noise Cancellation (ANC), Detachable Boom Mic",
         "kategori_produk": "Wireless Headphone"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "tin-hifi-t6",
+      "title": "Review Tin HiFi T6: IEM 1 Jutaan dengan Teknikalitas Luas",
+      "productName": "Tin HiFi T6",
+      "brand": "Tin HiFi",
+      "category": "iem",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 8.5,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-04-08",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XTCZoN0G14c",
+      "youtubeTitle": "Tin Hifi T6 - IEM Terbaik 1juta 2026 vs Tangzu vs Simgot vs Tanchjim",
+      "image": "tin-hifi-t6.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tin HiFi T6",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F29994183613&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6",
+      "subId": "webapp_kitabaudio_iem_tinhifit6",
+      "tldr": "Tin HiFi T6 hadir di kelas harga 1 jutaan dengan teknikalitas dan soundstage yang sangat luas. Worth it bagi pencari kejernihan dan koherensi tinggi.",
+      "highlights": [
+        "Konfigurasi driver menggunakan 1 Dynamic Driver dan 1 Balance Armature yang sangat koheren",
+        "Menyediakan kabel modular dengan opsi plug 3.5mm dan 4.4mm dalam paket penjualan",
+        "Dilengkapi opsi nozzle filter berbeda untuk penyesuaian tonalitas",
+        "Soundstage memiliki dimensi ketinggian (height) dan kelegaan ruang yang superior",
+        "Respon terhadap EQ sangat baik untuk memaksimalkan keseimbangan tonal"
+      ],
+      "pros": [
+        "Koherensi suara 1DD dan 1BA sangat menyatu dengan timbre alami",
+        "Soundstage luas dengan kedalaman dan kelegaan vertikal yang sangat baik",
+        "Kelengkapan aksesoris melimpah termasuk kabel modular dan berbagai jenis eartips"
+      ],
+      "cons": [
+        "Bagian low-mid agak terasa kopong dan vokal default bisa terdengar sedikit nasal",
+        "Desain konektor QDC dengan ear-hook kaku kurang nyaman bagi sebagian pengguna",
+        "Tonalitas default memiliki jarak yang cukup jauh antara sub-bass dan area mid"
+      ],
+      "buyIf": "Kamu mencari IEM di kisaran harga 1 jutaan dengan fokus utama pada teknikalitas luas, soundstage lega, dan koherensi driver yang sangat matang.",
+      "skipIf": "Kamu lebih menyukai tuningan suara yang sepenuhnya netral tanpa dorongan sub-bass berlebih dan mid-range yang tenggelam.",
+      "specs": {
+        "driver": "1 Dynamic Driver + 1 Balance Armature",
+        "cable": "Modular cable dengan opsi plug 3.5mm dan 4.4mm",
+        "connector": "QDC 2-pin",
+        "nozzle": "Interchangeable nozzle filters"
       },
       "featured": false,
       "status": "publish"

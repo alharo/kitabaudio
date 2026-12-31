@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T14:30:18.289Z",
-  "lastResult": "published:huawei-freebuds-pro-5",
+  "lastRunAt": "2026-12-31T15:29:52.053Z",
+  "lastResult": "published:tin-hifi-t6",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -39,11 +39,34 @@
     "i0QNVdEXJ68",
     "fR1usV5i_LE",
     "dSPjP6jZIk4",
-    "0XFZmrsLKs4"
+    "0XFZmrsLKs4",
+    "XTCZoN0G14c"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T15:29:52.053Z",
+      "trigger": "cron",
+      "runId": "52990842950",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "tin-hifi-t6",
+          "productName": "Tin HiFi T6",
+          "videoId": "XTCZoN0G14c",
+          "videoDate": "2026-04-08",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T14:30:18.289Z",
       "trigger": "cron",
@@ -1262,11 +1285,11 @@
     {
       "videoId": "XTCZoN0G14c",
       "title": "Tin Hifi T6 - IEM Terbaik 1juta 2026 vs Tangzu vs Simgot vs Tanchjim",
-      "publishedAt": "2026-05-04",
-      "publishedText": "8 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-04-08",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1078,
-      "description": ""
+      "description": "Tin Hifi T6 - IEM Terbaik 1juta 2026. Tinhifi T6 sudah dicompare dengan Tangzu Xuan NV, Simgot EW300, Tachnjim Nora, Agasound Sublimation, Moondrop Rays dan yang lainnnya.\n\nShopee | TiktokShop | Tokped :\nTin Hifi T6: https://s.shopee.co.id/gM7zka5fc | - | https://tk.tokopedia.com/ZSHpHQ2QX/\nTangzu Xuan NV: - \nSimgot EW300: https://s.shopee.co.id/4VYqZ0xLjC | - | https://tk.tokopedia.com/ZSHpHpa7Y/\nTachnjim Nora: - \nAgasound Sublimation: https://s.shopee.co.id/2qQcaAbhFz | - | https://tk.tokopedia.com/ZSHp96N6t/\nMoondrop Rays: -\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:20 - Disclaimer & Support Channel\n0:35 - Inside Box, Cable, Eartips\n02:50 - Fitting\n03:10 - Driver & Drivability\n04:27 - Sound Technicality\n07:22 - Sound Tonality\n09:57 - EQ\n10:56 - Song Test\n12:31 - vs Tangzu Xuan NV\n13:06 - vs Simgot EW300\n13:26 - vs Tanchjim Nora\n13:58 - vs Agasound Sublimation\n14:27 - vs Moondrop Rays\n15:36 - Let's say semua di-EQ\n15:52 - vs other hype IEM di 1jutaan\n16:33 - Ekspektasi, Konklusi, Rekomendasi\n\n\nIni review tetep ada faktor subjektifitasnya yaa. Tidak wajib mengikuti ini, bisa dengerin review yang lain, review luar dan lain sebagainya.\n\nDisclaimer: Tidak untuk menjadi paling tahu, bukan paling audio, bukan si paling audiophile or si paling pro hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria.\n\nJika lebih tahu, lebih paham punya penjelasan sendiri or punya rekomendasi sendiri, silakan posting sendiri di youtube masing2.\nDi video ini saya tidak bermaksud menggurui, atau mencoba menjadi si paling nabi panutan, atau jadi si sotoy paling benar. Saya pure hanya mau jelasin ini ke followers pribadi yang mungkin masih awam dan berbagi informasi ke mereka yang MAU saja ini bukan untuk komunitas atau teman-teman audiophile yang sudah expert dan bukan juga untuk audio professional. ini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya agar tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\nSaya bikin video ini tidak ada tujuan untuk dijadikan panutan atau butuh affirmasi atau butuh social recognition dari masyarakat tertentu. Tidak sama sekali. Saya hanya seneng saja ngontennya, bahasnya, diskusinya dengan kawan - kawan dan followers yang suka pada nanyain tentang hal ini.  Sekali lagi mohon maaf apabila ada kesalahan penyebutan di video ini yang tidak disengaja diujarkan.\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #kz"
     },
     {
       "videoId": "GcPgqPV5zm4",
