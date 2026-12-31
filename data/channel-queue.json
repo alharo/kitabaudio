@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T22:30:20.720Z",
-  "lastResult": "published:sony-wf-1000xm6",
+  "lastRunAt": "2026-12-31T23:29:52.436Z",
+  "lastResult": "published:apple-music-spotify-dan-youtube-music",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -47,11 +47,34 @@
     "_I3KYxmixLs",
     "0AWaI5IZb7I",
     "2d__e2RL0dg",
-    "q-sOKor3aNk"
+    "q-sOKor3aNk",
+    "5tAL83-EROk"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T23:29:52.436Z",
+      "trigger": "cron",
+      "runId": "53055595559",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "apple-music-spotify-dan-youtube-music",
+          "productName": "Apple Music, Spotify, dan YouTube Music",
+          "videoId": "5tAL83-EROk",
+          "videoDate": "2026-02-12",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T22:30:20.720Z",
       "trigger": "cron",
@@ -1562,11 +1585,11 @@
     {
       "videoId": "5tAL83-EROk",
       "title": "Perbandingan Spotify vs Apple Music vs Youtube Music di Indonesia",
-      "publishedAt": "2026-03-05",
-      "publishedText": "10 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-02-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 2486,
-      "description": ""
+      "description": "di 8:34 itu kena copirite guys, jadi dipotong dari youtubenya langsung gone. Jadi kalo bener2 mau compare gw kasih semua file rekaman Null Test nya ada di drive ini yaah:\nhttps://drive.google.com/drive/folder...\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n00:00 - Disclaimer\n01:01 - Alat Test & Cara Test\n01:43 - Support Channel\n02:09 - Test 1 & Kekurangan Alat Test\n03:12 - Patokan Test-nya apa?\n04:07 - Test 2 - Eversolo \n06:33 - Routingan tes di HP\n06:51 - Test 3 - HP Vivo x200 Pro\n08:03 - Test 3 - HP Xiaomi 14\n08:54- Test 3 - HP Pixel 7 Pro\n10:05- Test 4 - HP 24/48khz \n11:49 - Test 5 - MacBook Air\n12:41 - Alasan perbedaan suara di HP\n13:43 - Skema Nyetel Hi Res\n16:23 - Test 6 - Hi res Test\n18:17 - Perbedaan Loudness\n21:11 - Kolorasi App\n21:53 - Percuma Kah Tambah DAC?\n22:47 - Kesimpulan sisi Sound\n24:14 - Search Engine & UI\n25:41 - Spotify Go To Song Radio & Release Radar\n26:39 - Spotify Connect, Apple/Youtube CAST\n28:40 - Desktop App\n29:52 - Youtube Music & Video Ecosystem\n30:39 - Transfer Playlist\n30:50 - Apple Music DOLBY ATMOS\n36:06 - Perbandingan Paket & Harga\n37:21- Topik ini memang paling enak buat bait\n38:12 - Prioritaskan SERVICE drpd SI PALING BENER SOUND\n39:06 - Test aja langganan sebulan semua\n39:55 - Tentang Pembagian Royalti Musisi\n40:39 - Closing\n\nPenjelasan awam super duper mudah dimengerti tidak ada visualisasi seniat ini sedetail ini. Sampai bikin deck presentasi, semacam kelas seminar singkat antar consumer.\n\nDisclaimer: Tidak untuk menjadi paling tahu, bukan paling audio, bukan si paling audiophile or si paling pro hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria.\n\nJika lebih tahu, lebih paham punya penjelasan sendiri silakan rekam sendiri youtubenya share di kolom komentar. \nDi video ini saya tidak bermaksud menggurui, atau mencoba menjadi si paling nabi panutan, atau jadi si sotoy paling benar. Saya pure hanya mau jelasin ini ke followers pribadi yang mungkin masih awam dan berbagi informasi ke mereka yang MAU saja ini bukan untuk komunitas atau teman-teman audiophile yang sudah expert dan bukan juga untuk audio professional. ini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya agar tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\nSaya bikin video ini tidak ada tujuan untuk dijadikan panutan atau butuh affirmasi atau butuh social recognition dari masyarakat tertentu. Tidak sama sekali. Saya hanya seneng saja ngontennya, bahasnya, diskusinya dengan kawan - kawan dan followers yang suka pada nanyain tentang hal ini.  Sekali lagi mohon maaf apabila ada kesalahan penyebutan di video ini yang tidak disengaja diujarkan.\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #audiointerface #soundcard #hiresaudio #applemusic #spotify"
     },
     {
       "videoId": "6TdXr_Os-1Y",

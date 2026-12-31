@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T22:30:23.415Z",
+  "lastSyncedAt": "2026-12-31T23:29:55.825Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 42,
+  "totalArticles": 43,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2031,6 +2031,55 @@
         "ANC": "Active Noise Cancellation",
         "Connectivity": "Dual Device Connection",
         "App Support": "Xiaomi Earbuds App"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "apple-music-spotify-dan-youtube-music",
+      "title": "Perbandingan Kualitas Streaming Musik: Spotify vs Apple Music vs YouTube Music",
+      "productName": "Apple Music, Spotify, dan YouTube Music",
+      "brand": "Multi-Platform",
+      "category": "dac-amp",
+      "priceIdr": 55000,
+      "priceLabel": "~Rp 55 rb",
+      "score": 8.5,
+      "verdictBadge": "Pilihan Layanan Terbaik",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-02-12",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5tAL83-EROk",
+      "youtubeTitle": "Perbandingan Spotify vs Apple Music vs Youtube Music di Indonesia",
+      "image": "apple-music-spotify-dan-youtube-music.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Apple Music, Spotify, dan YouTube Music",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DApple%2520Music%252C%2520Spotify%252C&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_applemusicsp",
+      "subId": "webapp_kitabaudio_dacamp_applemusicsp",
+      "tldr": "Perbandingan komprehensif kualitas suara, fitur, dan ekosistem antara Spotify, Apple Music, dan YouTube Music untuk pengguna umum.",
+      "highlights": [
+        "Melakukan pengujian null test dan kompresi audio menggunakan hardware profesional seperti Eversolo dan DAC eksternal.",
+        "Membahas perbedaan performa clocking, jitter, dan downsampling pada berbagai sistem operasi smartphone dan PC.",
+        "Menyoroti fitur unik seperti Spotify Connect, Apple Music Dolby Atmos, dan integrasi video YouTube Music.",
+        "Membandingkan algoritma pencarian, rekomendasi lagu, dan UI dari masing-masing platform streaming.",
+        "Memberikan perbandingan harga paket langganan individual hingga keluarga di Indonesia."
+      ],
+      "pros": [
+        "Kualitas audio lossless pada Apple Music dan Spotify versi tertentu sangat transparan di atas kertas.",
+        "Ekosistem fitur tambahan yang sangat kaya seperti Dolby Atmos dan integrasi video YouTube Premium.",
+        "Fitur casting dan konektivitas lintas perangkat (Spotify Connect, AirPlay, Cast) yang sangat praktis."
+      ],
+      "cons": [
+        "Kinerja sistem Android melakukan downsampling/up-sampling yang dapat memengaruhi kualitas audio jika tanpa mode eksklusif.",
+        "Beberapa platform seperti Apple Music belum mendukung exclusive mode di Windows secara native.",
+        "Harga paket bervariasi dengan tingkat kompresi file yang berbeda-beda tiap tier."
+      ],
+      "buyIf": "Anda ingin memilih layanan streaming musik yang paling pas dengan ekosistem gadget dan preferensi fitur harian Anda.",
+      "skipIf": "Anda adalah audiophile garis keras yang hanya ingin memutar file lokal bit-perfect secara offline.",
+      "specs": {
+        "platforms": "Android, iOS, Windows, macOS, Web",
+        "audio_formats": "Lossless, Hi-Res, Lossy AAC, Ogg Vorbis, Opus",
+        "spatial_audio": "Didukung oleh Apple Music (Dolby Atmos)",
+        "connectivity": "Spotify Connect, Apple AirPlay, Google Cast",
+        "testing_tools": "Eversolo DMP-A6, Kayin RU9, Delta Wave, Antelope"
       },
       "featured": false,
       "status": "publish"
