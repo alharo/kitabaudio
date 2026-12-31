@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T02:30:16.759Z",
-  "lastResult": "published:lenovo-tab-plus-gen-2",
+  "lastRunAt": "2026-12-31T03:30:05.341Z",
+  "lastResult": "published:oppo-enco-buds3s",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -27,11 +27,40 @@
     "waCBJ3IX_LI",
     "Mpu_ZpsWqHA",
     "CPBx8uB9AUI",
-    "YhxWqYpcuLY"
+    "YhxWqYpcuLY",
+    "u28zMXI6pwY"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2026-12-31T03:30:05.341Z",
+      "trigger": "cron",
+      "runId": "52894186054",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "oppo-enco-buds3s",
+          "productName": "Oppo Enco Buds3s",
+          "videoId": "u28zMXI6pwY",
+          "videoDate": "2026-09-10",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Y1zXauaI7rk",
+          "title": "Sony IER-M500 - IEM Panggung Ala Sony",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2026-12-31T02:30:16.759Z",
       "trigger": "cron",
@@ -683,11 +712,11 @@
     {
       "videoId": "u28zMXI6pwY",
       "title": "TWS 300ribuan - OPPO Enco Buds3s Review & Comparison",
-      "publishedAt": "2026-10-01",
-      "publishedText": "3 bln lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-09-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 745,
-      "description": ""
+      "description": "TWS 300ribuan dari Oppo, Oppo - Enco Buds3s vs Huawei Freebuds SE 4 ANC, Soundcore R60i NC, Baseus BP1 Ultra, Earfun Air Pro 4i\n\nShopee | Tokped\nOppo Enco Buds3s: https://s.shopee.co.id/9peKbqYtpy\nHuawei Freebuds SE 4 ANC: https://s.shopee.co.id/1AOtrDg2y | https://tk.tokopedia.com/ZSqXbrnrV/\nSoundcore R60i NC: https://s.shopee.co.id/6VNse7TW47 | https://tk.tokopedia.com/ZSqXbnK6K/\nBaseus BP1 Ultra: https://s.shopee.co.id/9AOdpBb34O | https://tk.tokopedia.com/ZSqXgkqgp/\nEarfun Air Pro 4i: https://s.shopee.co.id/5q8BrA76gv | https://tk.tokopedia.com/ZSqXgBuNU/\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n0:33 - Specs\n1:06 - Built, Multipoint Pairing\n2:18 - Sound & Frequency Response\n5:16 - EQ, App Run Thru\n6:09 - Control\n6:19 - vs Baseus BP1 Ultra\n6:53 - vs Soundcore R60i NC\n7:27 - vs Huawei Freebuds SE4 ANC\n8:05 - vs Earfun Air Pro 4i\n8:34 - Technicality and Song Test\n9:45 - Tier Subjective Sementara\n10:08 - Mic Comparison\n11:01 - Konklusi, ekspektasi, rekomendasi\n\n#iem #tws #chifi #dac  #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #airpods #sony #wirelessearbuds #fiio #moondrop #speaker #bluetoothspeaker #tws #oppo"
     },
     {
       "videoId": "VbOkMUO3RiM",
@@ -2133,6 +2162,12 @@
       "title": "Pilih IEM Type C atau 3.5 ?",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T02:21:03.375Z"
+    },
+    {
+      "videoId": "Y1zXauaI7rk",
+      "title": "Sony IER-M500 - IEM Panggung Ala Sony",
+      "reason": "no_gadget_review_signal",
+      "at": "2026-12-31T03:29:52.152Z"
     }
   ]
 }
