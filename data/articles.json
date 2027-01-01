@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T03:29:47.779Z",
+  "lastSyncedAt": "2027-01-01T04:29:46.405Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 47,
+  "totalArticles": 48,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2275,6 +2275,54 @@
         "Harga": "Sekitar Rp300.000",
         "Fitur Utama": "Active Noise Cancellation (ANC), Mikrofon HD, Bluetooth, Custom EQ",
         "Kompetitor": "Huawei Freebuds SE 4 ANC, Soundcore R60i NC, Soundpeats Clear"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "tozo-aerosound-6-pro",
+      "title": "Review Tozo Aerosound 6 Pro: TWS Sejutan dengan Fitur Lengkap",
+      "productName": "Tozo Aerosound 6 Pro",
+      "brand": "Tozo",
+      "category": "tws",
+      "priceIdr": 950000,
+      "priceLabel": "~Rp 950 rb",
+      "score": 8.6,
+      "verdictBadge": "Sangat Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0ME5mWtLubE",
+      "youtubeTitle": "Tozo Aerosound 6 Pro - TWS Under 1juta Bagus 2026",
+      "image": "tozo-aerosound-6-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tozo Aerosound 6 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_tozoaerosoun",
+      "subId": "webapp_kitabaudio_tws_tozoaerosoun",
+      "tldr": "Tozo Aerosound 6 Pro adalah TWS di bawah satu juta Rupiah yang menawarkan ANC handal, aplikasi canggih, dan fitur semi-parametric EQ.",
+      "highlights": [
+        "Dilengkapi koneksi Bluetooth 6.0 dengan latensi rendah sekitar 50 ms serta dukungan codec LDAC, AAC, dan SBC.",
+        "Fitur Active Noise Cancellation (ANC) dan transparency mode yang bersih serta sangat kompetitif di kelasnya.",
+        "Memiliki casing pintar dengan layar sentuh kecil yang memudahkan pengaturan ANC dan fungsi force pairing.",
+        "Fitur Advanced EQ semi-parametrik memberikan kebebasan kustomisasi tonal suara yang mendalam.",
+        "Daya tahan baterai diklaim sangat awet hingga total 60 jam penggunaan dengan kualitas mikrofon jernih."
+      ],
+      "pros": [
+        "Kualitas peredaman ANC efektif meredam suara sekitar untuk TWS di bawah satu juta Rupiah.",
+        "Pengaturan advanced equalizer semi-parametrik sangat fleksibel dan jarang ditemui pada kompetitor sekelasnya.",
+        "Fitur kontrol fisik di casing dan dukungan multipoint connection sangat fungsional untuk penggunaan harian."
+      ],
+      "cons": [
+        "Karakter suara default agak bright dan membutuhkan penyesuaian EQ agar tidak terlalu tajam di frekuensi tinggi.",
+        "Pemisahan instrumen (instrument separation) masih sedikit kalah dibanding TWS hybrid dengan driver tambahan."
+      ],
+      "buyIf": "Anda mencari TWS di bawah satu juta Rupiah dengan fitur ANC mumpuni dan kustomisasi equalizer mendalam.",
+      "skipIf": "Anda lebih menyukai karakter suara TWS bawaan yang sangat warm tanpa perlu repot melakukan tuning EQ.",
+      "specs": {
+        "Bluetooth": "Version 6.0",
+        "Codecs": "LDAC, AAC, SBC",
+        "ANC": "Active Noise Cancellation",
+        "Battery Life": "Up to 60 hours total",
+        "App Support": "Tozo App with Advanced EQ"
       },
       "featured": false,
       "status": "publish"

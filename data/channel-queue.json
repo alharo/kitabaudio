@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T03:29:44.563Z",
-  "lastResult": "published:soundpeats-c30",
+  "lastRunAt": "2027-01-01T04:29:43.104Z",
+  "lastResult": "published:tozo-aerosound-6-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -52,11 +52,34 @@
     "6TdXr_Os-1Y",
     "03O7y-jlAWQ",
     "Hsi3xTenGsg",
-    "yA0QheI-Eos"
+    "yA0QheI-Eos",
+    "0ME5mWtLubE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T04:29:43.104Z",
+      "trigger": "cron",
+      "runId": "53088594444",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "tozo-aerosound-6-pro",
+          "productName": "Tozo Aerosound 6 Pro",
+          "videoId": "0ME5mWtLubE",
+          "videoDate": "2026-01-13",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T03:29:44.563Z",
       "trigger": "cron",
@@ -1737,11 +1760,11 @@
     {
       "videoId": "0ME5mWtLubE",
       "title": "Tozo Aerosound 6 Pro - TWS Under 1juta Bagus 2026",
-      "publishedAt": "2026-02-03",
-      "publishedText": "11 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-01-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1243,
-      "description": ""
+      "description": "Tozo Aerosound 6 Pro - TWS Under 1juta Bagus 2026\nLangsung dicompare sama Earfun air pro 4, soundpeats H3, dan Earfun air pro 4+\n \nKitab Audio filter excel/laptop: https://bit.ly/kitabaudio\nKitab Audio Browser HP: https://bit.ly/kitab-audio\nSupport Channel: https://saweria.co/fernandagunsan\nFrequency Response Graph: https://fernandagunsan.squig.link\nALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n0:36 - Specs https://s.shopee.co.id/50SqprKxaL\n02:18 - Build, Fit\n03:14 - ANC & Transparency\n05:40 - Control Casing\n07:36 - Sound Quality\n12:27 - Song Test\n15:10 - App Run Thru & Equalizer\n17:50 - vs Earfun Air Pro 4 https://s.shopee.co.id/3fxTFJX47w | https://vt.tokopedia.com/t/ZSH3hhHGBs...\n18:15 - vs Soundpeats H3 & Earfun Air Pro 4+ https://s.shopee.co.id/40aJdy8JN3 | https://vt.tokopedia.com/t/ZSH3hhX3KT... vs https://s.shopee.co.id/8zyzb87gQj | https://vt.tokopedia.com/t/ZSHTtqrDkL...\n18:52 - Mic Test\n19:07 - Konklusi, Validasi, Rekomendasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei  #airpods #sony #soundcore #tozo #tws"
     },
     {
       "videoId": "VPY7Sgmpb_o",
