@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T04:29:43.104Z",
-  "lastResult": "published:tozo-aerosound-6-pro",
+  "lastRunAt": "2027-01-01T05:29:42.682Z",
+  "lastResult": "published:tozo-h20",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -53,11 +53,50 @@
     "03O7y-jlAWQ",
     "Hsi3xTenGsg",
     "yA0QheI-Eos",
-    "0ME5mWtLubE"
+    "0ME5mWtLubE",
+    "v_zjT2ZCJtY"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T05:29:42.682Z",
+      "trigger": "cron",
+      "runId": "53094668453",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 3,
+      "articles": [
+        {
+          "slug": "tozo-h20",
+          "productName": "Tozo H20",
+          "videoId": "v_zjT2ZCJtY",
+          "videoDate": "2026-01-02",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "VPY7Sgmpb_o",
+          "title": "Setup Awam Soundbar 5.1 Dengan Sony Theatre System 6",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "y6ii8dS0zyE",
+          "title": "Xenns Mangird Tea Pro SE - IEM Bagus Banget Under 10 Juta, TAPI...",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "nAtWZgADKrw",
+          "title": "Audio Technica Kembali dengan OWS ATH-AC5TW dan ATH-CC500BT2",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 3 dilewati"
+    },
     {
       "at": "2027-01-01T04:29:43.104Z",
       "trigger": "cron",
@@ -1796,11 +1835,11 @@
     {
       "videoId": "v_zjT2ZCJtY",
       "title": "Tozo H20 - Headphone Bluetooth Under 1 Juta 2026",
-      "publishedAt": "2026-02-03",
-      "publishedText": "11 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-01-02",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1054,
-      "description": ""
+      "description": "Tozo H20  review langsung compare sama Earfun Tune Pro, Earfun Wave Pro dan Soundpeats Space Pro. Driver upgrade, Mic dan baterai juga upgrade dari Tozo H10\n \n\nKitab Audio\nBuat filter excel/laptop: https://bit.ly/kitabaudio\nBuat Browser HP doang: https://bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer & Support Channel\n0:38 - Tozo H20 vs Tozo H10 https://s.shopee.co.id/1qVYtqOoRF vs https://s.shopee.co.id/6VHOSSa8ws\n2:15 - Earpads, Build, Fit\n4:32 - Noise Cancellation & Transparency\n5:23 - Sound Quality\n7:34 - EQ\n9:03 - Song Test\n11:22 - Volume Linearity\n11:40 - VS Earfun Tune Pro \n12:26 - Soundpeats Space Pro https://s.shopee.co.id/10wRuOqdeS\n13:01 - Jadi yang mane bang\n14:10 - App Run Thru\n15:02 - Mic Test\n15:40 - Konklusi, Ekspektasi, Value\n\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei #twsmurah #airpods #sony #soundcore #soundpeats #jbl #sennheiser #bose #samsung #xiaomi #edifier #earfun #tozo"
     },
     {
       "videoId": "tGDn50qoLQo",
@@ -2940,6 +2979,24 @@
       "title": "Streaming Spotify Lossless di Wiim Amp Ultra, Streamer + Amp Speaker Passive",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T01:29:48.013Z"
+    },
+    {
+      "videoId": "VPY7Sgmpb_o",
+      "title": "Setup Awam Soundbar 5.1 Dengan Sony Theatre System 6",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T05:29:37.406Z"
+    },
+    {
+      "videoId": "y6ii8dS0zyE",
+      "title": "Xenns Mangird Tea Pro SE - IEM Bagus Banget Under 10 Juta, TAPI...",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T05:29:37.407Z"
+    },
+    {
+      "videoId": "nAtWZgADKrw",
+      "title": "Audio Technica Kembali dengan OWS ATH-AC5TW dan ATH-CC500BT2",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T05:29:37.407Z"
     }
   ]
 }
