@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T09:30:38.378Z",
-  "lastResult": "published:sennheiser-momentum-true-wireless-4",
+  "lastRunAt": "2027-01-01T10:29:45.116Z",
+  "lastResult": "published:soundcore-r60i-nc",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -58,11 +58,34 @@
     "tGDn50qoLQo",
     "98SgsztLlBE",
     "r8Z6jTW7DLA",
-    "7FWEdTEopww"
+    "7FWEdTEopww",
+    "PGqFEjz4hxo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T10:29:45.116Z",
+      "trigger": "cron",
+      "runId": "53125769831",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-r60i-nc",
+          "productName": "Soundcore R60i NC",
+          "videoId": "PGqFEjz4hxo",
+          "videoDate": "2025-11-30",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T09:30:38.378Z",
       "trigger": "cron",
@@ -2001,11 +2024,11 @@
     {
       "videoId": "PGqFEjz4hxo",
       "title": "Soundcore R60i NC TWS Murah 300 Ribu + Comparison",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-11-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1056,
-      "description": ""
+      "description": "Soundcore R60i NC TWS Murah 300 Ribu Melawan Kompetisinya\nMelawan Huawei Freebuds SE 4 ANC, Tozo Aerosound 3, Earfun Air Pro 4i dan lainnya. Maap lupa bagian rekomendasi dan ekspektasi. Gw taro di Meet Expectation and Okay to slightly recommended\n\nLINK SHOPEE: \nSoundcore R60i NC - https://s.shopee.co.id/8Ki5mWLFLO\nHuawei Freebuds SE 4 ANC - https://s.shopee.co.id/5L4W40U8xE\nBaseus BP1 Pro - https://s.shopee.co.id/805HEx5J0s\nTozo Aerosound 3 - https://s.shopee.co.id/qc6htOoMP\nEarfun Air Pro 4i - https://s.shopee.co.id/8AOhRPaN3T\n\nLINK TIKTOK: \nSoundcore R60i NC - https://vt.tokopedia.com/t/ZSHT9tDVcB...\nHuawei Freebuds SE 4 ANC - https://s.shopee.co.id/8AOhRPaN3T\nBaseus BP1 Pro - https://vt.tokopedia.com/t/ZSHTVe1us2...\nTozo Aerosound 3 - https://vt.tokopedia.com/t/ZSHTVeYbGp...\nEarfun Air Pro 4i - https://vt.tokopedia.com/t/ZSHW97J6Wt...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:18 - Disclaimer + Support Channel  \n0:43 - Build, Fit, vs Soundcore R50i NC\n1:15 - ANC\n3:36 - Apa Itu Multipoint\n5:55 - Sound Quality\n8:23 - App Run Thru\n8:58 - Tentang LDAC di TWS Murah\n10:48 - Custom EQ\n12:22 - VS Huawei Freebuds SE 4 ANC\n13:04 - Baseus BP1 Pro\n14:27 - VS Earfun Air Pro 4i\n15:07 - VS Tozo Aerosound 3\n15:54 - Mic Test\n16:34 - Konklusi\n\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei #twsmurah"
     },
     {
       "videoId": "11nRFdRb4W4",

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T09:30:41.076Z",
+  "lastSyncedAt": "2027-01-01T10:29:48.378Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 53,
+  "totalArticles": 54,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2559,6 +2559,53 @@
         "Connectivity": "Bluetooth",
         "Sound": "Audiophile tuning",
         "Category": "TWS Wireless Earbuds"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundcore-r60i-nc",
+      "title": "Soundcore R60i NC Review: TWS Murah 300 Ribuan Berfitur Lengkap",
+      "productName": "Soundcore R60i NC",
+      "brand": "Soundcore",
+      "category": "tws",
+      "priceIdr": 300000,
+      "priceLabel": "~Rp 300 rb",
+      "score": 8,
+      "verdictBadge": "Layak Dipertimbangkan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-11-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PGqFEjz4hxo",
+      "youtubeTitle": "Soundcore R60i NC TWS Murah 300 Ribu + Comparison",
+      "image": "soundcore-r60i-nc.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore R60i NC",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60",
+      "subId": "webapp_kitabaudio_tws_soundcorer60",
+      "tldr": "Soundcore R60i NC adalah TWS 300 ribuan yang worth it berkat fitur dual-device connection dan ANC lumayan. Cocok untuk pengguna awam.",
+      "highlights": [
+        "Dibekali fitur multipoint atau dual device connection yang praktis untuk berpindah perangkat.",
+        "Peningkatan kualitas suara dan tuning dari generasi sebelumnya seperti R50i NC.",
+        "Performa Active Noise Cancellation (ANC) lebih kedap dan minim white noise dibanding kelas harganya.",
+        "Dukungan aplikasi Soundcore untuk pengaturan EQ dan mode transparan.",
+        "Desain case ergonomis dengan opsi penambahan mini strap atau gantungan."
+      ],
+      "pros": [
+        "Fitur dual-device connection sangat handal untuk produktivitas.",
+        "Bass tebal dan menyenangkan untuk pendengar awam.",
+        "Build quality dan fitting yang aman serta nyaman."
+      ],
+      "cons": [
+        "Custom EQ di aplikasi masih terbatas di bawah 100 Hz.",
+        "Suara agak V-shape dan sub-bass terkadang berlebih.",
+        "Driver masih sedikit butek dibanding beberapa kompetitor di kelasnya."
+      ],
+      "buyIf": "Anda mencari TWS 300 ribuan dengan fitur multipoint praktis dan bass yang fun.",
+      "skipIf": "Anda audiophile yang membutuhkan tuning netral presisi tinggi tanpa dominasi bass.",
+      "specs": {
+        "connectivity": "Bluetooth dengan Multipoint Connection",
+        "feature": "Active Noise Cancellation (ANC)",
+        "price_estimate": "Sekitar Rp300.000"
       },
       "featured": false,
       "status": "publish"
