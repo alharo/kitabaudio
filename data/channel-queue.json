@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T11:29:42.968Z",
-  "lastResult": "published:earfun-air-pro-4-plus",
+  "lastRunAt": "2027-01-01T12:29:46.638Z",
+  "lastResult": "published:huawei-freebuds-se-4-anc",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -60,11 +60,45 @@
     "r8Z6jTW7DLA",
     "7FWEdTEopww",
     "PGqFEjz4hxo",
-    "11nRFdRb4W4"
+    "11nRFdRb4W4",
+    "1fGWH-EBK1Y"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T12:29:46.638Z",
+      "trigger": "cron",
+      "runId": "53138555930",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "huawei-freebuds-se-4-anc",
+          "productName": "Huawei Freebuds SE 4 ANC",
+          "videoId": "1fGWH-EBK1Y",
+          "videoDate": "2025-11-09",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "jELOwo79PAk",
+          "title": "Boya Magic - Memaksimalkan Potensi Mic Murah",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "1CjyJvMFyjc",
+          "title": "Saya Salah Tentang \"Ekosistem\" Apple Airpods Pro 3 dengan iOs",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-01T11:29:42.968Z",
       "trigger": "cron",
@@ -2083,11 +2117,11 @@
     {
       "videoId": "1fGWH-EBK1Y",
       "title": "Huawei Freebuds SE 4 ANC Resmi Kalahkan TOZO Aerosound 3",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-11-09",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1026,
-      "description": ""
+      "description": "Huawei Freebuds SE 4 ANC Resmi Kalahkan TOZO Aerosound 3. Driver terbaik 200 ribu. very good resolution, and imaging for the price. Tuningan juga lebih mudah dikoreksi melalui EQ nya. less V than Tozo. GASKAN! Fernanda Gunsan Approve.\n\nLINK SHOPEE\nHuawei Freebuds SE 4 ANC  - https://s.shopee.co.id/2Vjl3cG5UT\nTozo Aerosound3 - https://s.shopee.co.id/4VVRrXj3Vv\nMoondrop Space Travel 2 - https://s.shopee.co.id/9AHHUcXWE9\nEarfun Air Pro 4i - https://s.shopee.co.id/132ZsUOGW\n\nLink tiktokshop: \nHuawei Freebuds SE 4 ANC  - https://vt.tokopedia.com/t/ZSH3JvQ15M...\nTozo Aerosound3 - https://vt.tokopedia.com/t/ZSHTVeYbGp...\nMoondrop Space Travel 2 - https://vt.tokopedia.com/t/ZSHGTjwMKN...\nEarfun Air Pro 4i - https://vt.tokopedia.com/t/ZSHW97J6Wt...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n00:23 - Disclaimer + Support My Channel \n01:24 - Review Singkat Satset Awam\n03:44 - Built, Fit\n04:47 - Control\n5:23 - App Run Thru\n5:50 - ANC and Transparency \n7:39 - Sound Quality\n10:25 - EQ Fernanda Gunsan\n11:10 - Song Test\n13:16 - VS Tozo Aerosound 3\n14:13 - VS Moondrop Space Travel 2\n14:52 - vs Earfun Air Pro 4i\n15:46 - Mic Test\n16:19 - Ekspektasi, Konklusi, Rekomendasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei #twsmurah"
     },
     {
       "videoId": "HAlwlRfCULM",
@@ -3158,6 +3192,18 @@
       "title": "Kumpulan IEM Terbaik 2025",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T09:29:42.319Z"
+    },
+    {
+      "videoId": "jELOwo79PAk",
+      "title": "Boya Magic - Memaksimalkan Potensi Mic Murah",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T12:29:40.815Z"
+    },
+    {
+      "videoId": "1CjyJvMFyjc",
+      "title": "Saya Salah Tentang \"Ekosistem\" Apple Airpods Pro 3 dengan iOs",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T12:29:40.816Z"
     }
   ]
 }
