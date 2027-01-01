@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T02:29:45.942Z",
-  "lastResult": "published:sony-linkbuds-clip",
+  "lastRunAt": "2027-01-01T03:29:44.563Z",
+  "lastResult": "published:soundpeats-c30",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -51,11 +51,34 @@
     "5tAL83-EROk",
     "6TdXr_Os-1Y",
     "03O7y-jlAWQ",
-    "Hsi3xTenGsg"
+    "Hsi3xTenGsg",
+    "yA0QheI-Eos"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T03:29:44.563Z",
+      "trigger": "cron",
+      "runId": "53082378404",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundpeats-c30",
+          "productName": "Soundpeats C30",
+          "videoId": "yA0QheI-Eos",
+          "videoDate": "2026-01-16",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T02:29:45.942Z",
       "trigger": "cron",
@@ -1705,11 +1728,11 @@
     {
       "videoId": "yA0QheI-Eos",
       "title": "TWS 300ribuan - Soundpeats C30 dan Soundpeats Q3 Pro Review",
-      "publishedAt": "2026-02-03",
-      "publishedText": "11 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-01-16",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1118,
-      "description": ""
+      "description": "TWS 300ribuan - Soundpeats C30 dan Soundpeats Q3 Pro\nvs Soundpeats Clear, Huawei Freebuds SE 4 ANC, Soundcore R60i NC\n\nShopee\nSoundpeats C30: https://s.shopee.co.id/7VAftqoPN1\nSoundpeats Q3 Pro: https://s.shopee.co.id/806wUnHF69\nSoundpeats Clear: https://s.shopee.co.id/6fbYuMqzIC\nHuawei Freebuds SE 4 ANC: https://s.shopee.co.id/3fxxHZnTis\nSoundcore R60i NC: https://s.shopee.co.id/20pjLqy8Dw\n\nTiktok\nSoundpeats C30: https://vt.tokopedia.com/t/ZSHoCrbGaA...\nSoundpeats Q3 Pro: https://vt.tokopedia.com/t/ZS91vvvVuD...\nSoundpeats Clear: https://vt.tokopedia.com/t/ZSH3unGkPS...\nHuawei Freebuds SE 4 ANC: https://vt.tokopedia.com/t/ZS91vgGDjW...\nSoundcore R60i NC: https://s.shopee.co.id/AUmSHsSye4\n \nKitab Audio filter excel/laptop: https://bit.ly/kitabaudio\nKitab Audio Browser HP: https://bit.ly/kitab-audio\nSupport Channel: https://saweria.co/fernandagunsan\nFrequency Response Graph: https://fernandagunsan.squig.link\nALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:24 - Disclaimer & Support Channel\n0:43 - Specs Soundpeats Clear, C30, Q3 Pro\n1:06 - Build quality, eartips, fitting\n2:30 - ANC & Transparency\n3:30 - Sound Quality\n8:57 - Best Soundpeats TWS\n9:35 - Song Test\n10:18 - Equalizer\n12:10 - VS Huawei Freebuds SE 4 ANC \n13:28 - Soundcore R60i NC \n14:50 - Mic Comparison\n15:29 - Konklusi, Ekspektasi, Validasi\n17:17 - BA Brand Lu bang? Brand apa paling bagus?\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #soundcore #tozo #tws #soundpeats"
     },
     {
       "videoId": "0ME5mWtLubE",
