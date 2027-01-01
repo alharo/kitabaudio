@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T21:29:47.306Z",
-  "lastResult": "published:moondrop-space-travel-2",
+  "lastRunAt": "2027-01-01T22:29:44.901Z",
+  "lastResult": "published:kinera-celest-wyvern",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -70,11 +70,34 @@
     "qLJTUT9fcUk",
     "1ycK0tP1YZ0",
     "E0yGj6A7UMg",
-    "-amKyuyeVz0"
+    "-amKyuyeVz0",
+    "7TgnCf-9yvE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T22:29:44.901Z",
+      "trigger": "cron",
+      "runId": "53209527607",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "kinera-celest-wyvern",
+          "productName": "Kinera Celest Wyvern",
+          "videoId": "7TgnCf-9yvE",
+          "videoDate": "2025-08-19",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T21:29:47.306Z",
       "trigger": "cron",
@@ -1389,28 +1412,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T22:11:00.190Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52850127774",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "aune-ar3000",
-          "productName": "Aune AR3000",
-          "videoId": "6c6uL_ubNJw",
-          "videoDate": "2026-11-28",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2326,11 +2327,11 @@
     {
       "videoId": "7TgnCf-9yvE",
       "title": "Setup Audio Gaming - Guide dan Rekomendasi Produk",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-19",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1345,
-      "description": ""
+      "description": "Setup Audio Gaming - Guide dan Rekomendasi Produk\nIni jalur jalur ngesetup buat main game gimana aja sih? gw jelasin di sini dan beberapa orang juga suka main game pakai IEM jadi ya gw kasih tau aja possibilitynya seperti apa dan rekomendasi produknya ada apa aja.\n\nShopee\nVention Soundcard: https://s.shopee.co.id/7KnNQFaXJY\nVention kabel: https://s.shopee.co.id/7V6ncmCeDV\nSony Inzone H3: https://s.shopee.co.id/6pr6plzYv2\nAudeze Maxwell: https://s.shopee.co.id/2B5HHNhGnm\nAudient EVO4: https://s.shopee.co.id/3VaerylcWA\nKinera Celest Wyvern: https://s.shopee.co.id/2Vi7gEn0HH\nEPZ G20: https://s.shopee.co.id/2B5HHg9kM2\nMoondrop Gravity Rays: https://s.shopee.co.id/1BCk5syf4A\nKinera Celest Ruyi: https://s.shopee.co.id/50PSfIsihM\nFiiO Jade JA11: https://s.shopee.co.id/5pyZezXxu2\nKiwi Ears Allegro Mini: https://s.shopee.co.id/6pr6qtbxca\nBQEYZ Lin: https://s.shopee.co.id/9KYRpWrPnH\nMoondrop ECHO-A: https://s.shopee.co.id/BKCujHC6K\nXinhs 8 Core: https://s.shopee.co.id/Vx3JP913W\nKinera Celest Sky Wing: https://s.shopee.co.id/50PSfmFeYz\nTinhifi AI Mic Pro: https://s.shopee.co.id/1LWAJ6SoyG\nKinera Celest Ruyi Pro: https://s.shopee.co.id/5AissBvUC1\nKinera Gramr Pro: https://s.shopee.co.id/3fu55UTxQm\nTRN RedChain: https://s.shopee.co.id/4q62TfGOFE\nSennheiser HD650: https://s.shopee.co.id/qZtiM8PJm\n\nTiktok\nVention Soundcard: https://vt.tokopedia.com/t/ZSHtcNBBmL...\nVention kabel: https://vt.tokopedia.com/t/ZSHtcNHP58...\nSony Inzone H3: https://vt.tokopedia.com/t/ZSHtcNpw2n...\nKinera Celest Wyvern: https://vt.tokopedia.com/t/ZSHtcNKC53...\nEPZ G20: https://vt.tokopedia.com/t/ZSHtcFeT2f...\nMoondrop Gravity Rays: https://vt.tokopedia.com/t/ZSHtcFNf9k...\nKinera Celest Ruyi: https://vt.tokopedia.com/t/ZSHtcF6DAL...\nFiiO Jade JA11: https://vt.tokopedia.com/t/ZSHtcFfPdF...\nKiwi Ears Allegro Mini: https://vt.tokopedia.com/t/ZSHtcF4PCc...\nBQEYZ Lin: https://vt.tokopedia.com/t/ZSHtcFsmVc...\nMoondrop ECHO-A: https://vt.tokopedia.com/t/ZSHtcFvCHA...\nXinhs 8 Core: https://vt.tokopedia.com/t/ZSHtcYLsFg...\nKinera Celest Sky Wing: https://vt.tokopedia.com/t/ZSHtcYjyR8...\nTinhifi AI Mic Pro: https://vt.tokopedia.com/t/ZSHtcjWv37...\nKinera Gramr Pro: https://vt.tokopedia.com/t/ZSHtc6eMuq...\nTRN RedChain: https://vt.tokopedia.com/t/ZSHtc6FatX...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Support this channel\n0:50 - Kriteria Pergamingan\n1:52 - Setup Gaming 1\n3:28 - Test Mic Setup Gaming 1\n3:44 - Kok Mic Headset Gak Nyala?\n4:35 - Manjangin Kabel (extension)\n5:30 - Setup Gaming 2\n6:46 - Jalur Gaming 3\n7:17 - Jalur Gaming 4\n7:45 - Jalur Gaming 5\n8:34 - Kekurangan Setup Gaming IEM + DAC\n9:37 - Gedein Mic Gaming\n10:43 - Rekomendasi IEM Gaming\n13:10 - Rekomendasi DAC Dongle Gaming\n14:43 - Rekomendasi Kabel IEM + Mic \n17:01 - Lebih penting dari Setup Audio\n17:52 - Headphone Open Back\n18:45 - Test Mic\n19:01 - EPZ G20\n19:17 - Moondrop Rays\n19:33 - Kinera Sky Wing + BQEYZ Lin \n19:50 - Kinera Grammr +  BQEYZ Lin\n20:11 - Kinera Ruyi Pro\n20:24 - Xinhs SPC + BQEYZ Lin\n20:46 - Kinera Wyven + Ruyi   \n21:03 - Kinera Wyvern + Fiio Ja11\n21:23 - Kinera Wyvern + Moondrop Echo\n21:38 - Kinera Wyern + Allegro Mini  \n21:50 - Tin Hifi Ai Mic Pro\n22:01 - Kinera Ruyi Pro lagi\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #audiointerface #soundcard #iem #fiio #tech #pc #kinera #earphones #tangzu #softears #DAC #soundcard #audiointerface #audioequipment #pc #gaming #gamingpc #gamingsetup #desksetup"
     },
     {
       "videoId": "hTgDQHY-7kg",
