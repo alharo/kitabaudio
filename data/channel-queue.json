@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T22:29:44.901Z",
-  "lastResult": "published:kinera-celest-wyvern",
+  "lastRunAt": "2027-01-01T23:29:42.979Z",
+  "lastResult": "published:softears-studio-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -71,11 +71,45 @@
     "1ycK0tP1YZ0",
     "E0yGj6A7UMg",
     "-amKyuyeVz0",
-    "7TgnCf-9yvE"
+    "7TgnCf-9yvE",
+    "3l3lZwSx1KA"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T23:29:42.979Z",
+      "trigger": "cron",
+      "runId": "53216449103",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "softears-studio-2",
+          "productName": "Softears Studio 2",
+          "videoId": "3l3lZwSx1KA",
+          "videoDate": "2025-07-19",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "hTgDQHY-7kg",
+          "title": "Cayin RU9 - Masa Depan DAC !",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "_lc_7YYKClk",
+          "title": "CrinEar Daybreak - 2 Juta Terbaik lawan EPZ P50 dan Ziigaat Lush",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-01T22:29:44.901Z",
       "trigger": "cron",
@@ -1390,28 +1424,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-30T22:29:47.086Z",
-      "trigger": "cron",
-      "runId": "52853271309",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "oppo-find-x10",
-          "productName": "Oppo Find X10",
-          "videoId": "2r2FGurv5RY",
-          "videoDate": "2026-11-26",
-          "category": "speaker-mic",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2354,11 +2366,11 @@
     {
       "videoId": "3l3lZwSx1KA",
       "title": "Seperti Apa In Ear Monitor Musisi Manggung - Softears Studio 2",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-07-19",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 990,
-      "description": ""
+      "description": "Jadi Gini In Ear Monitor Musisi Manggung - Softears Studio 2\n\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://squig.link/lab/fernandagunsan/\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nReview ada sisi objektif, dan subjektifnya. Tiap produk juga ada target audience yang berbeda. Cocok di lu belum tentu cocok di mayoritas orang atau trend tuning meta saat ini. Ini hanya pendapat pribadi gua sendiri untuk followers/viewers sendiri buat yang mau ikutin gua dan kitab audio gua aja. Bukan buat kalangan/grup/forum tertentu. Tidak untuk di-share kemana2 kecuali untuk merekomendasikan temen secara pribadi bukan untuk grup/kalangan/forum tertentu. Silakan tonton reviewer lain sebagai pembanding. Ini bukan si paling benar. Jika ada indikasi yang ngeshare video/screenshot video/kitab ke forum/grup/kalangan tertentu sebagai rage bait atau sekiranya akan menimbulkan keributan, sebaiknya admin reject saja agar postingan tidak lolos. Ini review damai diposting di akun sendiri, untuk subscriber sendiri. Tidak pernah untuk grup/kalangan/forum tertentu. Terima kasih. \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n0:51 - Unboxing & Accessories\n1:18 - Build Quality & Driver Config\n1:37 - Fitting\n2:26 - Custom IEM \n2:44 - Volume Linearity\n2:59 - Sound Tonality\n4:23 - Sound Technicality\n5:12 - Song Test + Imaging & Soundstage\n6:08 - Song Test 2, Bass & Vocal\n7:19 - Song Test 3, Snare, Low Mid\n7:55 - Perspektif tuning untuk manggung?\n9:34 - Softears Studio 2 vs 64audio & Ultimate Ears\n10:46 - Gak semua musisi juga suka tuning ini\n11:31 - VS Softears Volume S & Studio 4\n12:23 - Ziigaat Lush\n12:52 - Moondrop Kadenz\n13:29 - Target Audience Recap\n14:31 - Pros & Cons in Short\n15:25 - Konklusi, Rekomendasi, Ekspektasi\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #audiointerface #soundcard #iem #fiio #tech #pc #kinera #earphones #tangzu #softears"
     },
     {
       "videoId": "HJIappe6xQg",
@@ -3306,6 +3318,18 @@
       "title": "ANC Terkedap 2025 - Bose QuietComfort Ultra 2nd Gen",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T21:29:37.145Z"
+    },
+    {
+      "videoId": "hTgDQHY-7kg",
+      "title": "Cayin RU9 - Masa Depan DAC !",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T23:29:38.691Z"
+    },
+    {
+      "videoId": "_lc_7YYKClk",
+      "title": "CrinEar Daybreak - 2 Juta Terbaik lawan EPZ P50 dan Ziigaat Lush",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T23:29:38.692Z"
     }
   ]
 }

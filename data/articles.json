@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T22:29:48.200Z",
+  "lastSyncedAt": "2027-01-01T23:29:46.289Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 66,
+  "totalArticles": 67,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -3178,6 +3178,53 @@
         "Driver": "Dynamic Driver",
         "Connector": "0.78mm 2-Pin",
         "Microphone": "In-line with mic option"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "softears-studio-2",
+      "title": "Review Softears Studio 2: IEM Musisi untuk Panggung",
+      "productName": "Softears Studio 2",
+      "brand": "Softears",
+      "category": "iem",
+      "priceIdr": 3500000,
+      "priceLabel": "~Rp 3,5 jt",
+      "score": 7.8,
+      "verdictBadge": "Musisi Panggung",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-07-19",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3l3lZwSx1KA",
+      "youtubeTitle": "Seperti Apa In Ear Monitor Musisi Manggung - Softears Studio 2",
+      "image": "softears-studio-2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Softears Studio 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoftears%2520Studio%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_softearsstud",
+      "subId": "webapp_kitabaudio_iem_softearsstud",
+      "tldr": "Softears Studio 2 adalah IEM khusus musisi panggung dengan midrange tebal dan suara hangat. Cocok untuk monitoring bervolume tinggi, namun kurang pas bagi audiofil.",
+      "highlights": [
+        "Menggunakan dual balanced armature driver dengan soft spiral technology untuk performa panggung.",
+        "Fitting sangat kedap dengan pasif noise reduction hingga 25 dB.",
+        "Punya karakter suara tebal di area low-mid dan midrange agar vokal serta instrumen tidak tipis.",
+        "Treble di-roll off dengan aman sehingga tidak bikin telinga pedas saat diputar dengan volume kencang.",
+        "Kelengkapan aksesoris melimpah termasuk case kokoh ala pelikan dan alat pembersih khusus."
+      ],
+      "pros": [
+        "Fitting sangat nyaman, stabil, dan isolasi suara pasif sangat baik.",
+        "Midrange dan vokal tebal, sangat ideal untuk monitoring musisi saat manggung.",
+        "Tidak ada gejala treble sibilant atau nusuk meski dipakai dengan volume tinggi."
+      ],
+      "cons": [
+        "Kurang cocok untuk audiofil yang menyukai tuning meta atau V-shape dengan sub-bass dalam.",
+        "Sub-bass cepat hilang dan tekstur timbrenya masih terasa sedikit plastik.",
+        "Minim kehadiran udara (air presence) di frekuensi tinggi."
+      ],
+      "buyIf": "Anda adalah musisi panggung atau vokalist yang butuh IEM dengan midrange tebal dan aman di volume tinggi.",
+      "skipIf": "Anda adalah audiofil yang mencari suara jernih beresolusi tinggi dengan sub-bass dalam ala target tuning meta.",
+      "specs": {
+        "Driver": "Dual Balanced Armature",
+        "Isolation": "Passive noise reduction up to 25 dB",
+        "Cable": "Detachable cable"
       },
       "featured": false,
       "status": "publish"
