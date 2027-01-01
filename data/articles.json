@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T07:30:03.681Z",
+  "lastSyncedAt": "2027-01-01T08:30:00.872Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 51,
+  "totalArticles": 52,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2465,6 +2465,53 @@
         "Amplification": "Quad buffer 634",
         "Fitur Utama": "True Tube Mode, PCM Filter Selection, Gain Control",
         "Konektivitas": "USB Type-C"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sennheiser-hdb-630",
+      "title": "Review Sennheiser HDB 630: Headphone Wireless End-Game",
+      "productName": "Sennheiser HDB 630",
+      "brand": "Sennheiser",
+      "category": "headphone",
+      "priceIdr": 9000000,
+      "priceLabel": "~Rp 9 jt",
+      "score": 8.7,
+      "verdictBadge": "Audio Tertinggi",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-12-13",
+      "youtubeUrl": "https://www.youtube.com/watch?v=r8Z6jTW7DLA",
+      "youtubeTitle": "Headphone Bluetooth Suara Terbaik - Sennheiser HDB 630",
+      "image": "sennheiser-hdb-630.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sennheiser HDB 630",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F19631445%2F5106451329&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sennheiserhd",
+      "subId": "webapp_kitabaudio_headphone_sennheiserhd",
+      "tldr": "Sennheiser HDB 630 menawarkan kualitas suara terbaik dan separasi instrumen kelas atas untuk audiophile dengan harga sekitar 9 juta Rupiah.",
+      "highlights": [
+        "Dilengkapi dongle Bluetooth transmitter khusus untuk koneksi lossless",
+        "Daya tahan baterai mencapai 60 jam dengan ANC aktif",
+        "Fitur EQ parametrik profesional langsung via aplikasi pendukung",
+        "Pemisahan instrumen dan separasi suara yang sangat akurat",
+        "Kualitas mikrofon jernih dengan pendekatan noise reduction alami"
+      ],
+      "pros": [
+        "Kualitas suara dan teknikalitas terbaik di kelas headphone wireless",
+        "Daya tahan baterai sangat awet hingga 60 jam",
+        "Mendukung mode kabel USB-C dengan pemrosesan digital yang baik"
+      ],
+      "cons": [
+        "Harga jual tergolong tinggi di pasaran",
+        "Desain earpads terasa agak kecil dan kurang pas bagi pengguna kacamata"
+      ],
+      "buyIf": "Anda mencari headphone wireless dengan kualitas suara paling akurat dan separasi audio terbaik.",
+      "skipIf": "Anda memiliki anggaran terbatas atau sering menggunakan kacamata yang mengganggu seal ANC.",
+      "specs": {
+        "baterai": "Hingga 60 jam dengan ANC",
+        "konektivitas": "Bluetooth, USB-C, Dongle Transmitter",
+        "fitur_unggulan": "Parametric EQ, Crossfeed, ANC adaptif",
+        "kategori": "Headphone Wireless"
       },
       "featured": false,
       "status": "publish"

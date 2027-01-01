@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T07:30:01.879Z",
-  "lastResult": "published:onix-beta-xi2",
+  "lastRunAt": "2027-01-01T08:29:57.720Z",
+  "lastResult": "published:sennheiser-hdb-630",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -56,11 +56,34 @@
     "0ME5mWtLubE",
     "v_zjT2ZCJtY",
     "tGDn50qoLQo",
-    "98SgsztLlBE"
+    "98SgsztLlBE",
+    "r8Z6jTW7DLA"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T08:29:57.720Z",
+      "trigger": "cron",
+      "runId": "53113261868",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sennheiser-hdb-630",
+          "productName": "Sennheiser HDB 630",
+          "videoId": "r8Z6jTW7DLA",
+          "videoDate": "2025-12-13",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T07:30:01.879Z",
       "trigger": "cron",
@@ -1908,11 +1931,11 @@
     {
       "videoId": "r8Z6jTW7DLA",
       "title": "Headphone Bluetooth Suara Terbaik - Sennheiser HDB 630",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-12-13",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1421,
-      "description": ""
+      "description": "Headphone Wireless Suara Terbaik - Sennheiser HDB 630\nMelawan Sony WH-1000XM6 dan Sennheiser Momentum 4\n\nShopee\nSennheiser HDB 630: https://s.shopee.co.id/BMlyFOjX2\nSennheiser Momentum 4: https://s.shopee.co.id/6Adz7Mhngn\nSony WH-1000XM6: https://s.shopee.co.id/7fSmu9oYAK\n\nTiktokShop\nSony WH-1000XM6: https://vt.tokopedia.com/t/ZSHTy1H9Tu...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n\n0:00 - Intro\n0:24 - Disclaimer & Support Channel\n0:51 - casing\n1:30 - Bluetooth Transmitter BTD 700\n2:42 - Build, Earpads, Fit\n4:53 - Baterai & Mode kabel\n5:47 - Control\n6:52 - Noise Cancellation & Transparency\n9:08 - Volume Linearity\n9:52 - Sound Quality\n12:03 - PRO GRADE PARAMETRIC EQ\n14:07 - Song Test\n16:18 - App Run Thru\n20:11 - Kompetisi &valuenya\n12:16 - Mic Test\n23:00 - Rekomendasi, Konklusi, Ekspektasi\n\n#iem #tws #chifi #samsung #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #earfun \n#audio #kz #earphones #softears  #audioequipment  #gaming #twsmurah #bluetoothspeaker #bluetoothheadphones #sony #bose #sennheiser"
     },
     {
       "videoId": "uJJtMAEsKno",
