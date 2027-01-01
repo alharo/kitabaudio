@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T01:29:54.734Z",
-  "lastResult": "published:moondrop-old-fashioned",
+  "lastRunAt": "2027-01-01T02:29:45.942Z",
+  "lastResult": "published:sony-linkbuds-clip",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -50,11 +50,34 @@
     "q-sOKor3aNk",
     "5tAL83-EROk",
     "6TdXr_Os-1Y",
-    "03O7y-jlAWQ"
+    "03O7y-jlAWQ",
+    "Hsi3xTenGsg"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T02:29:45.942Z",
+      "trigger": "cron",
+      "runId": "53076052860",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-linkbuds-clip",
+          "productName": "Sony Linkbuds Clip",
+          "videoId": "Hsi3xTenGsg",
+          "videoDate": "2026-01-23",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T01:29:54.734Z",
       "trigger": "cron",
@@ -1673,11 +1696,11 @@
     {
       "videoId": "Hsi3xTenGsg",
       "title": "Era Baru OWS Anting Bagi Sony - Linkbuds Clip Review",
-      "publishedAt": "2026-02-03",
-      "publishedText": "11 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-01-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1084,
-      "description": ""
+      "description": "Sungguh era baru bagi Sony, yang biasanya berinovasi dengan OWSnya dengan memberikan kita bentuk2 yang unik seperti Linkbuds Open. Kini, Sony nyoba banget buat berbaur dengan bentuk OWS yg juga lagi ramai brand lain bikin yaitu OWS bentuk Anting. \nSony Linkbuds Clip vs Linkbuds Open vs Linkbuds Fit.\n\nShopee\nSony Linkbuds Clip : https://s.shopee.co.id/AUoHOf70xY\nSony Linkbuds Open : https://s.shopee.co.id/4fqUS4483A\nSony Linkbuds Fit: https://s.shopee.co.id/9KcK0U84Q9\nSoundcore Aerofit 2: https://s.shopee.co.id/8AQMcWuSuM\nEarfun Clip: https://s.shopee.co.id/4q9ueQxGy0\nSoundpeats Pearl Clip Pro: https://s.shopee.co.id/60Ls2b6FG4\n\nTiktok\nSony Linkbuds Clip : https://vt.tokopedia.com/t/ZS91vq15aE...\nSony Linkbuds Open : https://vt.tokopedia.com/t/ZSH3uWgcgk...\nSony Linkbuds Fit: https://vt.tokopedia.com/t/ZSH3hr3JyG...\nSoundcore Aerofit 2: https://vt.tokopedia.com/t/ZSH32srT8E...\nEarfun Clip: https://vt.tokopedia.com/t/ZSH3u7arCR...\nSoundpeats Pearl Clip Pro: https://vt.tokopedia.com/t/ZS91vqFRJU...\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer & Support Channel\n0:41 - Specs\n0:58 - Build, Fit, Air Fitting Supporter\n4:35 - Control\n4:58 - Sound Quality & Bocoran Suara\n6:34 - Song Test\n8:20 - Technicality Soundstage & Imaging\n9:43 - Custom EQ & App Run Thru\n11:32 - Hukum Rimba OWS\n12:26 - Sony Linkbuds Open & Ide Earbuds Sony\n13:27 - Target Audience\n14:32 - Harga & Comparison\n15:58 - Mic Test\n16:32 - Konklusi, Ekspektasi, Validasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #soundcore #tozo #tws #soundpeats #shokz"
     },
     {
       "videoId": "yA0QheI-Eos",

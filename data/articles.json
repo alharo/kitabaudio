@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T01:29:57.517Z",
+  "lastSyncedAt": "2027-01-01T02:29:49.076Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 45,
+  "totalArticles": 46,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2176,6 +2176,55 @@
         "Connector": "2-Pin Detachable",
         "Driver": "Dynamic Driver",
         "Category": "Headphone"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-linkbuds-clip",
+      "title": "Review Sony Linkbuds Clip: OWS Unik Model Anting Premium",
+      "productName": "Sony Linkbuds Clip",
+      "brand": "Sony",
+      "category": "tws",
+      "priceIdr": 3000000,
+      "priceLabel": "~Rp 3 jt",
+      "score": 7.8,
+      "verdictBadge": "Good Lifestyle OWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-01-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Hsi3xTenGsg",
+      "youtubeTitle": "Era Baru OWS Anting Bagi Sony - Linkbuds Clip Review",
+      "image": "sony-linkbuds-clip.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony Linkbuds Clip",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48154511261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds",
+      "subId": "webapp_kitabaudio_tws_sonylinkbuds",
+      "tldr": "Sony Linkbuds Clip adalah TWS open-ear berdesain anting premium seharga Rp3 jutaan. Cocok untuk lifestyle dan olahraga outdoor, namun kurang ideal untuk pencinta bass tebal.",
+      "highlights": [
+        "Mengusung desain open-ear model jepit anting yang sedang tren",
+        "Dilengkapi aksesori air fitting supporter untuk mengunci posisi di telinga",
+        "Mendukung multipoint connection dan aplikasi Sony Sound Connect",
+        "Menawarkan tiga preset suara: standard, voice boost, dan sound leakage reduction",
+        "Ideal untuk penggunaan outdoor agar tetap aware dengan suara sekitar"
+      ],
+      "pros": [
+        "Desain anting yang mewah, ringan, dan stabil digunakan tanpa atau dengan karet tambahan",
+        "Kualitas suara jernih dengan staging luas khas open-back",
+        "Kontrol sentuh lengkap termasuk pintasan Spotify tap"
+      ],
+      "cons": [
+        "Bass terbatas terutama pada frekuensi sub-bass",
+        "Harga tergolong tinggi di kelasnya",
+        "Loudness kurang optimal saat dipakai di lingkungan bising"
+      ],
+      "buyIf": "Anda mencari OWS model anting premium untuk olahraga lari atau penggunaan harian di kantor yang mengutamakan kenyamanan dan kesadaran lingkungan.",
+      "skipIf": "Anda mencari TWS dengan bass menggelegar, isolasi suara yang baik, atau memiliki anggaran terbatas.",
+      "specs": {
+        "Battery Life": "Up to 37 hours total with 9 hours playback",
+        "IP Rating": "IPX4",
+        "Connectivity": "Multipoint connection",
+        "Sound Modes": "Standard, Voice Boost, Sound Leakage Reduction",
+        "Price": "Rp 3.000.000"
       },
       "featured": false,
       "status": "publish"
