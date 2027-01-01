@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T12:29:46.638Z",
-  "lastResult": "published:huawei-freebuds-se-4-anc",
+  "lastRunAt": "2027-01-01T13:30:11.546Z",
+  "lastResult": "published:earfun-tune-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -61,11 +61,34 @@
     "7FWEdTEopww",
     "PGqFEjz4hxo",
     "11nRFdRb4W4",
-    "1fGWH-EBK1Y"
+    "1fGWH-EBK1Y",
+    "HAlwlRfCULM"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T13:30:11.546Z",
+      "trigger": "cron",
+      "runId": "53145196325",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "earfun-tune-pro",
+          "productName": "Earfun Tune Pro",
+          "videoId": "HAlwlRfCULM",
+          "videoDate": "2025-11-06",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T12:29:46.638Z",
       "trigger": "cron",
@@ -2126,11 +2149,11 @@
     {
       "videoId": "HAlwlRfCULM",
       "title": "Earfun Tune Pro - Headphone 600ribu ANC dan Vocal Terbaik",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-11-06",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1137,
-      "description": ""
+      "description": "Earfun Tune Pro - Headphone 600ribu ANC dan Vocal Terbaik\nDicompare langsung dengan Tozo H10, Edifier W800bt Pro, dan Soundpeats Space Pro.\n\nLINK SHOPEE: \nEarfun Tune Pro - https://s.shopee.co.id/50R1hkpEH8\nEarfun Wave Life - https://s.shopee.co.id/8V1aif4YbT \nEarfun Wave Pro - https://s.shopee.co.id/3qFlA6zn7L (earpads replacement: https://s.shopee.co.id/7KpdKYTmEU)\nEdifier W800bt Pro - https://s.shopee.co.id/3fwKxqh8MH\nTozo H10 - https://s.shopee.co.id/7fSTjDrpd1 (earpads replacement: https://s.shopee.co.id/AUmf6Rl2cT)\nSoundpeats Space Pro - https://s.shopee.co.id/2LQxNTbBUQ\n\nLink TiktokShop: \nEarfun Tune Pro - https://vt.tokopedia.com/t/ZSH3etRqvH...\nEarfun Wave Life - https://vt.tokopedia.com/t/ZSHTyd8Stu...\nEarfun Wave Pro - https://vt.tokopedia.com/t/ZSHTyeyYk6...\nEdifier W800bt Pro - https://vt.tokopedia.com/t/ZSHTydP3NV...\nTozo H10 - https://vt.tokopedia.com/t/ZSHTyeGmfW...\nSoundpeats Space Pro - https://vt.tokopedia.com/t/ZSHTye7e5c...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:23 - Disclaimer + Support Akun  \n0:44 - VS Earfun Wave Life & Wave Pro\n3:34 - Fitting, Earpads, Build\n5:41 - Control\n5:53 - ANC & Transparency\n7:47 - Volume Linearity\n8:16 - Sound Quality + Song Test\n12:32 - Type C Cable Mode\n13:15 - App Run Thru + EQ   \n14:11 - vs Edifier W800bt Pro\n14:45 - vs Tozo H10\n15:40 - vs Soundpeats Space Pro\n16:47 - Mic Test\n17:44 - Konklusi, Rekomendasi, Ekspektasi\n\n#iem #tws #chifi  #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech\n#audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun"
     },
     {
       "videoId": "SKaa-UzC1Nw",

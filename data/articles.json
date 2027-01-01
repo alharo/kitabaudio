@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T12:29:49.712Z",
+  "lastSyncedAt": "2027-01-01T13:30:14.719Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 56,
+  "totalArticles": 57,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2701,6 +2701,54 @@
         "ANC": "Yes (Ultra/Mid/Low modes)",
         "App Support": "iOS and Android",
         "Connectivity": "Bluetooth"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-tune-pro",
+      "title": "Review Earfun Tune Pro: Headphone 600 Ribu Vokal Terbaik",
+      "productName": "Earfun Tune Pro",
+      "brand": "Earfun",
+      "category": "headphone",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 8.5,
+      "verdictBadge": "Best Vocal Headphone",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-11-06",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HAlwlRfCULM",
+      "youtubeTitle": "Earfun Tune Pro - Headphone 600ribu ANC dan Vocal Terbaik",
+      "image": "earfun-tune-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Tune Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr",
+      "subId": "webapp_kitabaudio_headphone_earfuntunepr",
+      "tldr": "Earfun Tune Pro adalah headphone wireless 600 ribuan terbaik dengan ANC kedap dan vokal natural, sangat cocok untuk pencinta vokal dan akustik.",
+      "highlights": [
+        "Dibanderol di kisaran harga 600 ribuan dengan fitur ANC yang sangat kedap.",
+        "Kualitas vokal sangat natural, halus, dan memiliki separasi layer yang baik di kelasnya.",
+        "Daya tahan baterai sangat masif hingga mencapai 120 jam tanpa ANC.",
+        "Fitting yang sangat nyaman digunakan dalam waktu lama bahkan bagi pengguna kacamata.",
+        "Mendukung koneksi kabel Type-C yang membuat mikrofon dan DSP tetap aktif."
+      ],
+      "pros": [
+        "Vokal sangat jernih, halus, tidak sibilant, dan kaya detail instrumen.",
+        "Peredaman ANC sangat efektif dan rapi untuk meredam kebisingan sekitar.",
+        "Baterai sangat awet dengan ketahanan luar biasa panjang."
+      ],
+      "cons": [
+        "Preset default agak bright di rentang 4 hingga 8 kHz sehingga butuh penyesuaian EQ.",
+        "Mode ANC aktif dapat sedikit mengubah tonal suara asli (lower mids berkurang).",
+        "Penggantian earpads tidak semudah beberapa kompetitor di kelasnya."
+      ],
+      "buyIf": "Kamu mencari headphone wireless budget dengan kualitas vokal terbaik, ANC kedap, dan kenyamanan tinggi.",
+      "skipIf": "Kamu mengutamakan dukungan codec LDAC resolusi tinggi atau butuh kemudahan instan mengganti earpads.",
+      "specs": {
+        "Battery Life": "Up to 120 hours (ANC Off)",
+        "ANC": "Active Noise Cancellation up to -45 dB",
+        "Connectivity": "Bluetooth, USB Type-C Audio Mode",
+        "App Support": "10-band Custom EQ via App"
       },
       "featured": false,
       "status": "publish"
