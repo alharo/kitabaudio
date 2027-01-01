@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T17:29:47.740Z",
-  "lastResult": "published:xenns-mangird-tea-pro",
+  "lastRunAt": "2027-01-01T18:29:50.804Z",
+  "lastResult": "published:tangzu-xuan-nv",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -66,11 +66,45 @@
     "SKaa-UzC1Nw",
     "xBZfLWmwwsQ",
     "Bs_MgdpP0Xo",
-    "x_HFROKvXX8"
+    "x_HFROKvXX8",
+    "qLJTUT9fcUk"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T18:29:50.804Z",
+      "trigger": "cron",
+      "runId": "53180760538",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "tangzu-xuan-nv",
+          "productName": "Tangzu Xuan NV",
+          "videoId": "qLJTUT9fcUk",
+          "videoDate": "2025-09-10",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "7I4onJN7K1M",
+          "title": "Tutorial Mengunjungi Fuji Rock Festival di Jepang",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "fKDqLuhyEYg",
+          "title": "Ziigaat Odyssey 2 - Pemenang Dari Semua IEM Ziigaat",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-01T17:29:47.740Z",
       "trigger": "cron",
@@ -1389,28 +1423,6 @@
       ],
       "skipped": [],
       "message": "3 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T21:29:24.925Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52843500052",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "vivo-x500-pro-max",
-          "productName": "vivo X500 Pro Max",
-          "videoId": "dwxv-FAC0XE",
-          "videoDate": "2026-12-16",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2272,11 +2284,11 @@
     {
       "videoId": "qLJTUT9fcUk",
       "title": "Rekomendasi IEM 1 Juta - Q3 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-09-10",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1134,
-      "description": ""
+      "description": "Rekomendasi IEM 1Juta tapi masih di bawah 2 juta - Q3 2025\nBantu checkout pakai link di video langsung, jangan diwishlist atau via Kitab Audio\n\nShopee\nSimgot EW300: https://s.shopee.co.id/9AFALQeQr8\nTangzu Xuan NV: https://s.shopee.co.id/4fmkzBdufL\nSoratune Yi01: -\nMoondrop Rays: https://s.shopee.co.id/5L2RmSHsPZ\nTruthear Pure: https://s.shopee.co.id/1LWJ17SiH6\nJuzear Defiant: https://s.shopee.co.id/7pjml57TzE\nHarmonic Empire Xiao Qiao: https://s.shopee.co.id/AUkXw0Izhp\nTanchjim Nora: https://s.shopee.co.id/10vQjNeHp\n\nTiktok\nSimgot EW300: https://vt.tokopedia.com/t/ZSHnhUHXjr...\nTangzu Xuan NV: https://vt.tokopedia.com/t/ZSHnhUpW8c...\nSoratune Yi01: https://vt.tokopedia.com/t/ZSHnhUv1Sh...\nMoondrop Rays: https://vt.tokopedia.com/t/ZSHnhUEHA9...\nTruthear Pure: https://vt.tokopedia.com/t/ZSHnhyJEqc...\nJuzear Defiant: https://vt.tokopedia.com/t/ZSHnhyjTqm...\nHarmonic Empire Xiao Qiao: https://vt.tokopedia.com/t/ZSHnhyacdg...\nTanchjim Nora: https://vt.tokopedia.com/t/ZSHnhyXYJq...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nDisclaimer:  Rekomendasi bersifat subjektif , bukan paling audio, bukan si paling audiophile or si paling pro, hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria. Jika tidak suka tidak perlu dishare kemana2\n\nJika lebih tahu, lebih paham punya rekomendasio sendiri silakan rekam sendiri youtubenya dan bikin share tier list sendiri. \nini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya. Sehingga tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\n0:00 - Intro\n0:20 - Disclaimer & Support Akun\n1:02 - Penjelasan Region Frekuensi\n5:08 - Simgot EW300\n5:46 - Tangzu Xuan NV\n6:54 - Soratune Yi01\n8:27 - Moondrop Rays\n9:46 - Truthear Pure\n11:16 - Juzear Defiant\n12:50 - Harmonic Empire Xiao Qiao\n13:44 - Tanchjim Nora\n14:38 - Song Test\n16:55 - Urutan Bias Preferensi \n17:57 - DAC Pairing & Practice EQ\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem #tws"
     },
     {
       "videoId": "oBagNNrm_y8",
@@ -3281,6 +3293,18 @@
       "title": "Eversolo PLAY - Setup Audio HiFi Gen Z Pemula dengan Speaker Pasif",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T16:29:42.686Z"
+    },
+    {
+      "videoId": "7I4onJN7K1M",
+      "title": "Tutorial Mengunjungi Fuji Rock Festival di Jepang",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T18:29:39.909Z"
+    },
+    {
+      "videoId": "fKDqLuhyEYg",
+      "title": "Ziigaat Odyssey 2 - Pemenang Dari Semua IEM Ziigaat",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T18:29:39.910Z"
     }
   ]
 }

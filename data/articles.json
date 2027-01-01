@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T17:29:50.474Z",
+  "lastSyncedAt": "2027-01-01T18:29:52.511Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 61,
+  "totalArticles": 62,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2942,6 +2942,52 @@
         "Driver": "Dual Dynamic Driver",
         "Connector": "2-Pin 0.78mm",
         "Category": "In-Ear Monitor"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "tangzu-xuan-nv",
+      "title": "Rekomendasi IEM 1 Jutaan Terbaik",
+      "productName": "Tangzu Xuan NV",
+      "brand": "Tangzu",
+      "category": "iem",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 8.8,
+      "verdictBadge": "Pilihan Utama",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-09-10",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qLJTUT9fcUk",
+      "youtubeTitle": "Rekomendasi IEM 1 Juta - Q3 2025",
+      "image": "tangzu-xuan-nv.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tangzu Xuan NV",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F20487520746&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv",
+      "subId": "webapp_kitabaudio_iem_tangzuxuannv",
+      "tldr": "Tangzu Xuan NV menawarkan midbass bersih dan vokal maju di kisaran harga satu jutaan, sangat cocok untuk pencinta audio detail.",
+      "highlights": [
+        "Komparasi berbagai IEM populer di kelas harga satu jutaan.",
+        "Pembahasan mendalam mengenai region frekuensi audio.",
+        "Tangzu Xuan NV dan Soratune Yi01 menjadi favorit personal pengulas.",
+        "Pengujian langsung menggunakan beberapa track lagu referensi.",
+        "Panduan penggunaan DAC dongle dan teknik dasar EQ."
+      ],
+      "pros": [
+        "Midbass bersih dan posisi vokal yang maju.",
+        "Imaging dan soundstage terasa luas di kelasnya.",
+        "Build quality shell yang padat dan nyaman."
+      ],
+      "cons": [
+        "Agak sedikit sulit di-drive jika menggunakan sumber yang lemah.",
+        "Kuantitas sub-bass tidak terlalu masif."
+      ],
+      "buyIf": "Anda mencari IEM di kisaran harga satu jutaan dengan vokal jernih dan staging luas.",
+      "skipIf": "Anda adalah seorang basshead murni yang menginginkan dentuman sub-bass sangat masif.",
+      "specs": {
+        "driver": "Dynamic Driver",
+        "budget": "1 Jutaan IDR",
+        "category": "In-Ear Monitor"
       },
       "featured": false,
       "status": "publish"
