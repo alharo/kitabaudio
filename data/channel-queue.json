@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2026-12-31T23:29:52.436Z",
-  "lastResult": "published:apple-music-spotify-dan-youtube-music",
+  "lastRunAt": "2027-01-01T00:30:08.949Z",
+  "lastResult": "published:huawei-freeclip-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -48,11 +48,34 @@
     "0AWaI5IZb7I",
     "2d__e2RL0dg",
     "q-sOKor3aNk",
-    "5tAL83-EROk"
+    "5tAL83-EROk",
+    "6TdXr_Os-1Y"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T00:30:08.949Z",
+      "trigger": "cron",
+      "runId": "53062390812",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "huawei-freeclip-2",
+          "productName": "Huawei FreeClip 2",
+          "videoId": "6TdXr_Os-1Y",
+          "videoDate": "2026-02-03",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2026-12-31T23:29:52.436Z",
       "trigger": "cron",
@@ -1594,11 +1617,11 @@
     {
       "videoId": "6TdXr_Os-1Y",
       "title": "OWS Anting Paling Hype - Huawei FreeClip 2 Review & Comparison",
-      "publishedAt": "2026-03-05",
-      "publishedText": "10 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-02-03",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1003,
-      "description": ""
+      "description": "OWS Anting atau sering disebut C Shape itu salah satu Pioneernya emang Huawei FreeClip. Kali ini gua dapat sample yang FreeClip dua dan seperti biasa no brief, no draft, no preview, no revisi langsung gua compare sama yang Sony Linkbuds Clip kemaren juga. Selengkapnya tonton video aja.\n\nShopee\nHuawei FreeClip 2: https://s.shopee.co.id/gKLi71oPH\nSony Linkbuds Clip: https://s.shopee.co.id/AUoHOf70xY\nSoundcore Aerofit 2: https://s.shopee.co.id/8AQMcWuSuM\nSoundpeats Pearl Clip Pro: https://s.shopee.co.id/60Ls2b6FG4\nHuawei Freebuds SE 4 ANC: https://s.shopee.co.id/3fxxHZnTis\n\nTiktok\nHuawei FreeClip 2: https://vt.tokopedia.com/t/ZS91vgogvV...\nSony Linkbuds Clip: https://vt.tokopedia.com/t/ZS91vq15aE...\nSoundcore Aerofit 2: https://vt.tokopedia.com/t/ZSH32srT8E...\nSoundpeats Pearl Clip Pro: https://vt.tokopedia.com/t/ZS91vqFRJU...\nHuawei Freebuds SE 4 ANC: https://vt.tokopedia.com/t/ZS91vgGDjW...\n\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer & Support Channel\n0:51 - Specs\n1:14 - Build, Case\n2:30 - Fitting\n4:06 - Control\n4:50 - App Run Thru & EQ\n6:48 - Sound Quality\n8:53 - Song Test\n10:52 - vs Soundcore Aerofit 2 https://s.shopee.co.id/8AQMcWuSuM\n11:25 - vs Sony Linkbuds Clip https://s.shopee.co.id/AUoHOf70xY\n12:05 - vs OWS Murah\n12:45 - Target Audience\n13:36 - OWS vs TWS Karet Eartips Murah\n14:29 - Mic Test\n15:07 - Konklusi, Ekspektasi, Validasi\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #earfun #huawei  #airpods #sony #soundcore #tozo #tws #soundpeats #shokz"
     },
     {
       "videoId": "L-MlHAuCxn4",

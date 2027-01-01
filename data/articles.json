@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-31T23:29:55.825Z",
+  "lastSyncedAt": "2027-01-01T00:30:11.627Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 43,
+  "totalArticles": 44,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2080,6 +2080,54 @@
         "spatial_audio": "Didukung oleh Apple Music (Dolby Atmos)",
         "connectivity": "Spotify Connect, Apple AirPlay, Google Cast",
         "testing_tools": "Eversolo DMP-A6, Kayin RU9, Delta Wave, Antelope"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "huawei-freeclip-2",
+      "title": "Review Huawei FreeClip 2: TWS OWS Anting Terbaik Saat Ini",
+      "productName": "Huawei FreeClip 2",
+      "brand": "Huawei",
+      "category": "tws",
+      "priceIdr": 2500000,
+      "priceLabel": "~Rp 2,5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2026-02-03",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6TdXr_Os-1Y",
+      "youtubeTitle": "OWS Anting Paling Hype - Huawei FreeClip 2 Review & Comparison",
+      "image": "huawei-freeclip-2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeClip 2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F56453178388&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl",
+      "subId": "webapp_kitabaudio_tws_huaweifreecl",
+      "tldr": "Huawei FreeClip 2 adalah TWS OWS berbentuk anting dengan kualitas suara paling jernih dan volume terkencang di kelasnya, cocok untuk pengguna aktif.",
+      "highlights": [
+        "Desain C-shape ala anting yang sangat fleksibel dan nyaman dipakai berlama-lama",
+        "Kualitas suara sangat jernih, detail treble baik, dan volume maksimal jauh lebih kencang dari kompetitor",
+        "Daya tahan baterai impresif hingga total puluhan jam pemutaran",
+        "Kontrol sentuh dan swipe volume yang sangat lengkap serta responsif",
+        "Sertifikasi tahan air IP57 yang aman dipakai berolahraga lari maupun hujan-hujanan"
+      ],
+      "pros": [
+        "Driver jernih dengan separasi suara dan soundstage yang luas untuk ukuran OWS",
+        "Volume maksimal besar tanpa distorsi berarti di telinga",
+        "Fitting aman dan ramah bagi pengguna kacamata"
+      ],
+      "cons": [
+        "Kuantitas bass rendah khas tipikal earphone open-ear (OWS)",
+        "Harga relatif tinggi di kisaran dua jutaan rupiah"
+      ],
+      "buyIf": "Kamu mencari TWS open-ear berdesain anting dengan kualitas suara jernih, volume kencang, dan aman dipakai berolahraga sambil mendengarkan suara sekitar.",
+      "skipIf": "Kamu lebih memprioritaskan dentuman bass yang tebal dan isolasi suara maksimal yang hanya bisa diberikan oleh TWS ber-eartips karet.",
+      "specs": {
+        "Design": "C-shape Open-Ear (OWS)",
+        "IP Rating": "IP57 (Earbuds)",
+        "Bluetooth": "Version 6.0",
+        "Battery Life": "Up to 38-42 hours total with case",
+        "App Support": "AI Life App"
       },
       "featured": false,
       "status": "publish"
