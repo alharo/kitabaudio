@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T08:30:00.872Z",
+  "lastSyncedAt": "2027-01-01T09:30:41.076Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 52,
+  "totalArticles": 53,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2512,6 +2512,53 @@
         "konektivitas": "Bluetooth, USB-C, Dongle Transmitter",
         "fitur_unggulan": "Parametric EQ, Crossfeed, ANC adaptif",
         "kategori": "Headphone Wireless"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sennheiser-momentum-true-wireless-4",
+      "title": "Review Sennheiser Momentum True Wireless 4: TWS Terbaik",
+      "productName": "Sennheiser Momentum True Wireless 4",
+      "brand": "Sennheiser",
+      "category": "tws",
+      "priceIdr": 3500000,
+      "priceLabel": "~Rp 3,5 jt",
+      "score": 9.2,
+      "verdictBadge": "Best Sounding TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-12-04",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7FWEdTEopww",
+      "youtubeTitle": "Kumpulan TWS Terbaik 2025 di Indonesia",
+      "image": "sennheiser-momentum-true-wireless-4.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sennheiser Momentum True Wireless 4",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F21932271682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo",
+      "subId": "webapp_kitabaudio_tws_sennheisermo",
+      "tldr": "Sennheiser Momentum True Wireless 4 menawarkan kualitas suara terbaik di kelasnya dengan separasi instrumen memukau, cocok untuk audiophile.",
+      "highlights": [
+        "Menggunakan true response transducer dengan separasi suara yang sangat baik",
+        "Panggung suara atau soundstage terasa sangat luas dan megah",
+        "Punya tonal yang detail dengan high treble brilliance yang memanjakan telinga",
+        "Timbr dan dinamika suara terasa sangat natural serta akurat",
+        "Kualitas material dan rancang bangun produk premium khas Sennheiser"
+      ],
+      "pros": [
+        "Pemisahan instrumen dan separasi stereo imaging terbaik di kelasnya",
+        "Panggung suara luas dengan dinamika natural",
+        "Punya house tuning Sennheiser yang khas dan memukau"
+      ],
+      "cons": [
+        "Kualitas mikrofon masih di bawah ekspektasi untuk harganya",
+        "Harga jual tergolong cukup mahal dibanding kompetitor"
+      ],
+      "buyIf": "Kamu adalah audiophile sejati yang mengutamakan kualitas suara, separasi instrumen, dan panggung suara terluas pada sebuah TWS.",
+      "skipIf": "Kamu memiliki anggaran terbatas atau sangat mengandalkan kejernihan mikrofon untuk kebutuhan telepon dan meeting.",
+      "specs": {
+        "Driver": "True Response Transducer",
+        "Connectivity": "Bluetooth",
+        "Sound": "Audiophile tuning",
+        "Category": "TWS Wireless Earbuds"
       },
       "featured": false,
       "status": "publish"

@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T08:29:57.720Z",
-  "lastResult": "published:sennheiser-hdb-630",
+  "lastRunAt": "2027-01-01T09:30:38.378Z",
+  "lastResult": "published:sennheiser-momentum-true-wireless-4",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -57,11 +57,45 @@
     "v_zjT2ZCJtY",
     "tGDn50qoLQo",
     "98SgsztLlBE",
-    "r8Z6jTW7DLA"
+    "r8Z6jTW7DLA",
+    "7FWEdTEopww"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T09:30:38.378Z",
+      "trigger": "cron",
+      "runId": "53119467659",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "sennheiser-momentum-true-wireless-4",
+          "productName": "Sennheiser Momentum True Wireless 4",
+          "videoId": "7FWEdTEopww",
+          "videoDate": "2025-12-04",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "uJJtMAEsKno",
+          "title": "Memahami Soundbar Untuk Smart TV - Sony Theatre Bar 6",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "rpwYs6uduEk",
+          "title": "Kumpulan IEM Terbaik 2025",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-01T08:29:57.720Z",
       "trigger": "cron",
@@ -1958,11 +1992,11 @@
     {
       "videoId": "7FWEdTEopww",
       "title": "Kumpulan TWS Terbaik 2025 di Indonesia",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-12-04",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1527,
-      "description": ""
+      "description": "TWS Terbaik 2025 KONTEN INI TIDAK TERLALU PENTING. Tier list paling update adalah Kitab Kitab Kitab dan Kitab audio. \n\n0:00 - Intro\n0:22 - Disclaimer & Support Channel y\n0:38 - Best Sounding  \n4:55 - Best ANC\n8:10 - Best Transparency\n9:55 - Best Mic\n12:39 - Best Battery Life\n14:03 - Most Overhyped\n15:22 - Best Low Budget TWS\n18:49 - TWS Tanpa Karet/Half-inear\n21:49 - Best OWS\n23:33 - Best Fitting\n23:58 - Best Overall Menurut Kalian? + Ga masuk Indo\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nShopee\nSennheiser Momentum 4 - https://s.shopee.co.id/7fSVOhDwPF\nSamsung Galaxy Buds 3 Pro - https://s.shopee.co.id/9KajIjFFSM \nSony WF-1000XM5 - https://s.shopee.co.id/4q8K1QDDFK\nSennheiserr Accentum - https://s.shopee.co.id/8fL2akVlLK\nSoundpeats H3 - https://s.shopee.co.id/VzKrmm1q6\nEarfun Air Pro 4+ - https://s.shopee.co.id/4LC3R0Fixc\nBose QuietComfort Earbuds Ultra Gen2 - https://s.shopee.co.id/5L4acJcn4Q\nBose QuietComfort Earbuds - https://s.shopee.co.id/8fL2aPUgoi\nSony Linkbuds Fit - https://s.shopee.co.id/7AWEncg9pW\nSoundcore Liberty 5 - https://s.shopee.co.id/1BF1ZGDAat \nSamsung Galaxy Buds 3FE - https://s.shopee.co.id/1VrrydbKD6 \nAirpods Pro 3 - https://s.shopee.co.id/50Rk9MBiA6 rendah\nSoundcore Liberty 4NC - https://s.shopee.co.id/7Kpew1XxaK\nEdifier Neobuds Pro 3 - https://s.shopee.co.id/70CoXx7g2K\nXiaomi Buds 5 - https://s.shopee.co.id/8peSjQXbpc\nSoundcore P41i - https://s.shopee.co.id/8zxsvr7kEn\nEdifier Neodots - https://s.shopee.co.id/5fhQxscjFR\nEarfun Air Pro 4 - https://s.shopee.co.id/2VkPC8vHx0\nTozo Aerosound3 - https://s.shopee.co.id/1LYRo47faY\nSoundcore R60i NC - https://s.shopee.co.id/3B05zdM6VM\nHuawei Freebuds SE 4 ANC - https://s.shopee.co.id/3qFmmvUo0W\nMoondrop Space Travel 2 - https://s.shopee.co.id/50RkB9OkzN\nSamsung Galaxy Budscore - https://s.shopee.co.id/20o8bhlpVT\nEarfun Air Pro 4i - https://s.shopee.co.id/AUmgjOHyoa\nAirpods 4 ANC - https://s.shopee.co.id/5fhQzOele2\nJBL Live Flex 3 - https://s.shopee.co.id/3B060yfIvs\nXiaomi Buds 5 - https://s.shopee.co.id/AA9qLybtJI\nTozo A3 - https://s.shopee.co.id/2g3pQHk95D\nSoundcore K20i - https://s.shopee.co.id/4LC3PR6IuK\nSoundcore Aerofit 2 - https://s.shopee.co.id/8KiCAsFrpr\nSoundpeats Pearl Clip Pro - https://s.shopee.co.id/7fSVNmAZGG\n\nTiktok\nSennheiser Momentum 4 - https://vt.tokopedia.com/t/ZSH3hrJmXa...\nSamsung Galaxy Buds 3 Pro - https://vt.tokopedia.com/t/ZSktwgjWb/\nSony WF-1000XM5 - https://vt.tokopedia.com/t/ZSH3hruTn8...\nSennheiserr Accentum - https://vt.tokopedia.com/t/ZSHTyJDdHe...\nSoundpeats H3 - https://vt.tokopedia.com/t/ZSH3hhX3KT...\nEarfun Air Pro 4+ - https://vt.tokopedia.com/t/ZSHTtqrDkL...\nBose QuietComfort Earbuds Ultra Gen2 - https://vt.tokopedia.com/t/ZSH3hh7BBs...\nBose QuietComfort Earbuds - https://vt.tokopedia.com/t/ZSH3hrFLv3...\nSony Linkbuds Fit - https://vt.tokopedia.com/t/ZSH3hr3JyG... \nSoundcore Liberty 5 - \nSamsung Galaxy Buds 3FE - \nAirpods Pro 3 - \nSoundcore Liberty 4NC - https://vt.tokopedia.com/t/ZSH3uj9j93...\nEdifier Neobuds Pro 3 - https://vt.tokopedia.com/t/ZSHTtqP89x...\nXiaomi Buds 5 - https://vt.tokopedia.com/t/ZSAuPtrQ9/\nSoundcore P41i - \nEdifier Neodots - https://vt.tokopedia.com/t/ZSH3hkkFXP...\nEarfun Air Pro 4 - https://vt.tokopedia.com/t/ZSH3hhHGBs...\nTozo Aerosound3 - https://vt.tokopedia.com/t/ZSHTVeYbGp...\nSoundcore R60i NC - \nHuawei Freebuds SE 4 ANC - https://vt.tokopedia.com/t/ZSH3uS6ER1...\nMoondrop Space Travel 2 - https://vt.tokopedia.com/t/ZSHGTjwMKN...\nSamsung Galaxy Budscore - https://vt.tokopedia.com/t/ZSH3uyKu3e...\nEarfun Air Pro 4i - https://vt.tokopedia.com/t/ZSHW97J6Wt...\nAirpods 4 ANC - \nJBL Live Flex 3 - https://vt.tokopedia.com/t/ZSH3ut4QCE...\nXiaomi Buds 5 - https://vt.tokopedia.com/t/ZSAuPtrQ9/\nTozo A3 - https://vt.tokopedia"
     },
     {
       "videoId": "PGqFEjz4hxo",
@@ -3066,6 +3100,18 @@
       "title": "Audio Technica Kembali dengan OWS ATH-AC5TW dan ATH-CC500BT2",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T05:29:37.407Z"
+    },
+    {
+      "videoId": "uJJtMAEsKno",
+      "title": "Memahami Soundbar Untuk Smart TV - Sony Theatre Bar 6",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T09:29:42.318Z"
+    },
+    {
+      "videoId": "rpwYs6uduEk",
+      "title": "Kumpulan IEM Terbaik 2025",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T09:29:42.319Z"
     }
   ]
 }
