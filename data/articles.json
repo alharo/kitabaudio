@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T18:29:52.511Z",
+  "lastSyncedAt": "2027-01-01T19:29:50.685Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 62,
+  "totalArticles": 63,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2988,6 +2988,55 @@
         "driver": "Dynamic Driver",
         "budget": "1 Jutaan IDR",
         "category": "In-Ear Monitor"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "galaxy-buds-core",
+      "title": "Review Samsung Galaxy Buds Core: TWS Nyaman ANC Efektif",
+      "productName": "Galaxy Buds Core",
+      "brand": "Samsung",
+      "category": "tws",
+      "priceIdr": 700000,
+      "priceLabel": "~Rp 700 rb",
+      "score": 7.8,
+      "verdictBadge": "Layak Dipertimbangkan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-08-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1ycK0tP1YZ0",
+      "youtubeTitle": "Samsung Galaxy Buds Core - ANC Terbaik 700ribu",
+      "image": "galaxy-buds-core.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Galaxy Buds Core",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F42010327346&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_galaxybudsco",
+      "subId": "webapp_kitabaudio_tws_galaxybudsco",
+      "tldr": "Samsung Galaxy Buds Core menawarkan TWS berdesain kacang dengan ANC efektif dan pasif isolasi jempolan di kisaran harga 700 ribuan.",
+      "highlights": [
+        "Desain bentuk kacang dengan wingtip yang mengunci telinga dengan sangat stabil.",
+        "Passive isolation kedap dipadu Active Noise Cancellation (ANC) efektif tanpa bikin pusing.",
+        "Driver jernih dengan soundstage dan imaging yang meriah di kelasnya.",
+        "Transparansi natural walau fokusnya masih di frekuensi atas.",
+        "Tidak ada fitur custom EQ bebas dan absen multipoint untuk perangkat non-Samsung."
+      ],
+      "pros": [
+        "Fitting sangat pas, nyaman, dan mengunci kuat berkat tambahan wingtip.",
+        "Performa ANC dan isolasi pasif sangat baik untuk meredam bising harian.",
+        "Driver bawaan memiliki kejernihan dan teknikalitas yang bagus untuk harganya."
+      ],
+      "cons": [
+        "Tonality agak kurang akurat dengan mid-bass berlebih dan vokal kurang menonjol.",
+        "Tidak tersedia fitur custom EQ secara bebas, hanya ada preset bawaan.",
+        "Fitur multipoint / auto-switch terbatas hanya antar perangkat Samsung."
+      ],
+      "buyIf": "Lu cari TWS nyaman berdesain kacang dengan ANC bagus untuk penggunaan harian tanpa pusing.",
+      "skipIf": "Lu butuh custom EQ bebas atau sering berpindah device multipoint di luar ekosistem Samsung.",
+      "specs": {
+        "Model": "Galaxy Buds Core",
+        "Kategori": "TWS Wireless Earbuds",
+        "Fitur Utama": "Active Noise Cancellation (ANC), Transparency Mode, Wingtip Design",
+        "Konektivitas": "Bluetooth, Auto Switch Samsung ecosystem",
+        "Mikrofon": "Built-in mic untuk panggilan dan indoor/outdoor test"
       },
       "featured": false,
       "status": "publish"

@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T18:29:50.804Z",
-  "lastResult": "published:tangzu-xuan-nv",
+  "lastRunAt": "2027-01-01T19:29:48.469Z",
+  "lastResult": "published:galaxy-buds-core",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -67,11 +67,40 @@
     "xBZfLWmwwsQ",
     "Bs_MgdpP0Xo",
     "x_HFROKvXX8",
-    "qLJTUT9fcUk"
+    "qLJTUT9fcUk",
+    "1ycK0tP1YZ0"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T19:29:48.469Z",
+      "trigger": "cron",
+      "runId": "53188043304",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "galaxy-buds-core",
+          "productName": "Galaxy Buds Core",
+          "videoId": "1ycK0tP1YZ0",
+          "videoDate": "2025-08-30",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "oBagNNrm_y8",
+          "title": "Setup & Mixing Microphone Dynamic Murah - Fifine Amplitank 3",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T18:29:50.804Z",
       "trigger": "cron",
@@ -1383,46 +1412,6 @@
       ],
       "skipped": [],
       "message": "2 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T21:36:17.708Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52844508030",
-      "batchTarget": 3,
-      "status": "published",
-      "publishedCount": 3,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "sony-mdr-3r",
-          "productName": "Sony MDR-3R",
-          "videoId": "y5vT2V8O1e0",
-          "videoDate": "2026-12-15",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "sony-mdr-3r-h29m",
-          "productName": "Sony MDR 3R",
-          "videoId": "h29M_szY7uI",
-          "videoDate": "2026-12-10",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "vivo-x500-pro-max-2026-12",
-          "productName": "vivo X500 Pro Max (2026-12)",
-          "videoId": "MF5jPqwn1P0",
-          "videoDate": "2026-12-08",
-          "category": "dac-amp",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "3 artikel diposting"
     }
   ],
   "videos": [
@@ -2302,11 +2291,11 @@
     {
       "videoId": "1ycK0tP1YZ0",
       "title": "Samsung Galaxy Buds Core - ANC Terbaik 700ribu",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 759,
-      "description": ""
+      "description": "Samsung Galaxy Buds Core - ANC Terbaik 700ribu\n\nShopee\nSamsung Galaxy Buds Core: https://s.shopee.co.id/9zo6v3ACND\n\nTiktok\nSamsung Galaxy Buds Core: https://vt.tokopedia.com/t/ZSHt4xWt7x...\n\nLupa segmen Rekomendasi/Ekspektasi. gw tulis sini yak:\nEkspektasi: agak below expectation, karena belum ada custom EQ. That's it and maybe mic bisa improve lagi sedikit.\nRekomendasi : di Ok aja. Driver good, gak akan jelek, buat audience yg gak peduli tonal pasti fun2 aja kok bagus2 aja kalo mau tetep beli. sedih di multipoint antar brand non samsung saja yang kurang bisa direkomendasikan buat user yg gadgetnya multibrand.\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:26 - Disclaimer\n0:30 - Specs, Build, Fit\n1:46 - ANC\n4:16 - Transparency\n5:12 - Sound Quality\n7:13 - Ilustrasi suara (Dominasi frekuensi dimana?)\n7:55 - Ilustrasi Driver oke tapi Tunigan kurang\n9:30 - Preset EQ\n9:54 - Multipoint / Auto Switch\n10:08 - Sony WF-C510 vs JBL Wave Beam\n10:42 - Earfun Free Pro 3\n11:18 - Earfun Air 2\n11:39 - Moondrop Space Travel 2\n12:11 - Mic Test\n\n\n#audio #audiophile #kz #moondrop #headphones #chifi #fiio #iem #tech #pc #earphones #softears  #audioequipment  #gaming #tws #bluetoothspeaker #bluetoothheadphones #bose #sony #samsung"
     },
     {
       "videoId": "E0yGj6A7UMg",
@@ -3305,6 +3294,12 @@
       "title": "Ziigaat Odyssey 2 - Pemenang Dari Semua IEM Ziigaat",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T18:29:39.910Z"
+    },
+    {
+      "videoId": "oBagNNrm_y8",
+      "title": "Setup & Mixing Microphone Dynamic Murah - Fifine Amplitank 3",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T19:29:38.962Z"
     }
   ]
 }
