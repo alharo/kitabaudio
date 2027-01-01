@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T14:29:48.192Z",
+  "lastSyncedAt": "2027-01-01T15:29:52.312Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 58,
+  "totalArticles": 59,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2798,6 +2798,55 @@
         "Design": "Open Wearable Stereo (OWS)",
         "Connectivity": "Bluetooth dengan LDAC support",
         "App Support": "Xiaomi Earbuds"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "bose-quietcomfort-ultra-headphone-2nd-gen",
+      "title": "Review Bose QuietComfort Ultra 2nd Gen: Layak Beli?",
+      "productName": "Bose QuietComfort Ultra Headphone 2nd Gen",
+      "brand": "Bose",
+      "category": "headphone",
+      "priceIdr": 6000000,
+      "priceLabel": "~Rp 6 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Nyaman",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-10-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xBZfLWmwwsQ",
+      "youtubeTitle": "Headphone Wireless aptX Lossless - Bose QuietComfort Ultra Headphone 2nd Gen",
+      "image": "bose-quietcomfort-ultra-headphone-2nd-gen.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Bose QuietComfort Ultra Headphone 2nd Gen",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F24301994039&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom",
+      "subId": "webapp_kitabaudio_headphone_bosequietcom",
+      "tldr": "Bose QuietComfort Ultra 2nd Gen hadir dengan peningkatan mikrofon, mode kabel Type-C, dan ANC lebih rapi. Cocok untuk pengguna kacamata dan komuter.",
+      "highlights": [
+        "Hadir dengan mikrofon yang lebih jernih dan minim reverb dibanding generasi pertama.",
+        "Mendukung mode kabel Type-C yang memungkinkan fitur ANC dan audio tetap aktif saat dicolok.",
+        "Sangat nyaman digunakan dalam waktu lama, bahkan untuk pengguna kacamata berbingkai tebal.",
+        "Algoritma Active Noise Cancellation (ANC) dan transparency mode kelas atas yang sangat kedap.",
+        "Fitur Sleep Mode otomatis ketika headphone ditaruh dan tidak digunakan."
+      ],
+      "pros": [
+        "Kenyamanan earpads dan clamping force terbaik di kelasnya untuk pengguna kacamata.",
+        "Build quality dengan engsel berfinishing glossy dan opsi ANC Off yang kini bisa dimatikan total.",
+        "Performa ANC dan transparency mode yang sangat natural dan kedap."
+      ],
+      "cons": [
+        "Equalizer bawaan aplikasi masih terbatas menggunakan 3-band EQ.",
+        "Pemisahan instrumen (separation) dan layering musik terasa agak menyatu di kelas harganya.",
+        "Sektor treble pada generasi kedua terasa sedikit lebih bright dibanding generasi pertama."
+      ],
+      "buyIf": "Kamu mengutamakan kenyamanan maksimal untuk pemakaian jangka panjang dengan kacamata serta membutuhkan ANC terbaik.",
+      "skipIf": "Kamu membutuhkan equalizer presisi tinggi seperti 10-band EQ atau mengharapkan peningkatan suara drastis dari generasi pertama.",
+      "specs": {
+        "Type": "Wireless Over-Ear Headphone",
+        "ANC": "Advanced Active Noise Cancellation",
+        "Connectivity": "Bluetooth, USB Type-C Audio, 2.5mm to 3.5mm jack",
+        "EQ": "3-Band Equalizer",
+        "Special Features": "Immersive Audio, Sleep Mode, Multipoint Connection"
       },
       "featured": false,
       "status": "publish"

@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T14:29:45.518Z",
-  "lastResult": "published:xiaomi-openwear-stereo-pro",
+  "lastRunAt": "2027-01-01T15:29:50.225Z",
+  "lastResult": "published:bose-quietcomfort-ultra-headphone-2nd-gen",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -63,11 +63,40 @@
     "11nRFdRb4W4",
     "1fGWH-EBK1Y",
     "HAlwlRfCULM",
-    "SKaa-UzC1Nw"
+    "SKaa-UzC1Nw",
+    "xBZfLWmwwsQ"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T15:29:50.225Z",
+      "trigger": "cron",
+      "runId": "53158933347",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "bose-quietcomfort-ultra-headphone-2nd-gen",
+          "productName": "Bose QuietComfort Ultra Headphone 2nd Gen",
+          "videoId": "xBZfLWmwwsQ",
+          "videoDate": "2025-10-17",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "M7WSkpZsDCY",
+          "title": "Snowsky Tiny - DAC Dongle 300ribu  + Tutorial EQ",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T14:29:45.518Z",
       "trigger": "cron",
@@ -2199,11 +2228,11 @@
     {
       "videoId": "xBZfLWmwwsQ",
       "title": "Headphone Wireless aptX Lossless - Bose QuietComfort Ultra Headphone 2nd Gen",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-10-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1199,
-      "description": ""
+      "description": "Headphone Wireless aptX Lossles - Bose QuietComfort Ultra Headphone 2nd Gen vs Sony WH-1000XM6 dan Sennheiser Momentum 4\n\nSebelum bacot tentang \"Bluetooth bisa lossless? yakin?\" ini yg diomongin aptX Lossless yaa. Technically YES and NO. 16/44.1 itu punya bitrate 1,411 kbps. aptX Lossless mampu running hanya hingga 1,200 kbps. Jadi gak totally bisa. Tapi tidak semua lagu juga running di segitu kok. mostly 900-1,100 kbps. Dan TAMATIN VIDEO yang \"Apa Itu Lossless dulu\" biar kamu \"selesai\" dan tidak ingin komen untuk \"menjadi benar\" dan/atau nge-ragebait.\n\nShopee:\nBose QuietComfort Ultra 2nd Gen - https://s.shopee.co.id/4As5wglLto\nSony WH-1000XM6 - https://s.shopee.co.id/50RCwH7z8a\nSennheiser Momentum 4 - https://s.shopee.co.id/1VrKluAH82\n\nTiktokShop:\nBose QuietComfort Ultra 2nd Gen - https://vt.tokopedia.com/t/ZSH3jFyyYV...\nSony WH-1000XM6 - https://vt.tokopedia.com/t/ZSH3jFVK66...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:24 - Disclaimer + Support channel  \n0:50 - Rangkuman vs Generasi 1\n1:20 - Casing\n1:33 - Build \n2:01 - Fitting + Kacamata\n2:51 - Pairing & Control\n3:41 - App Run Thru\n6:09 - New Sleep Mode\n6:40 - Sound Quality\n8:31 - Frequency Response Graph\n9:34 - Song Test\n12:50 - ANC & Transparency\n13:48 - vs Sony WH-1000XM6\n16:10 - vs Sennheiser Momentum 4\n17:49 - Mic Test\n18:42 - Rekomendasi, Ekspektasi, Konklusi\n\n\n#iem #tws #chifi #samsung #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #earfun \n#audio #kz #earphones #softears  #audioequipment  #gaming #twsmurah #bluetoothspeaker #bluetoothheadphones #sony #bose"
     },
     {
       "videoId": "_jIkCvGC75Y",
@@ -3250,6 +3279,12 @@
       "title": "Saya Salah Tentang \"Ekosistem\" Apple Airpods Pro 3 dengan iOs",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T12:29:40.816Z"
+    },
+    {
+      "videoId": "M7WSkpZsDCY",
+      "title": "Snowsky Tiny - DAC Dongle 300ribu  + Tutorial EQ",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T15:29:39.118Z"
     }
   ]
 }
