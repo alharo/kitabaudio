@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T10:29:45.116Z",
-  "lastResult": "published:soundcore-r60i-nc",
+  "lastRunAt": "2027-01-01T11:29:42.968Z",
+  "lastResult": "published:earfun-air-pro-4-plus",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -59,11 +59,34 @@
     "98SgsztLlBE",
     "r8Z6jTW7DLA",
     "7FWEdTEopww",
-    "PGqFEjz4hxo"
+    "PGqFEjz4hxo",
+    "11nRFdRb4W4"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T11:29:42.968Z",
+      "trigger": "cron",
+      "runId": "53132130917",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "earfun-air-pro-4-plus",
+          "productName": "Earfun Air Pro 4 Plus",
+          "videoId": "11nRFdRb4W4",
+          "videoDate": "2025-11-28",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T10:29:45.116Z",
       "trigger": "cron",
@@ -2033,11 +2056,11 @@
     {
       "videoId": "11nRFdRb4W4",
       "title": "Earfun Air Pro 4+ TWS Terbaik 1juta 2025 & Rahasia Pabrik TWS di Shenzhen China",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-11-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1333,
-      "description": ""
+      "description": "Earfun Air Pro 4+ TWS Terbaik 1juta 2025 & Rahasia Pabrik TWS di Shenzhen China. \n\nSudah dicompare dengan Earfun Air Pro 4, Soundpeats H3, Airpods Pro 3, Sony C710, Edifier Neobuds Pro 3\n\nDISKON SHOPEEE\nEarfun Air pro 4+ - https://s.shopee.co.id/5q0hoJb4QX\nSamsung Galaxy Buds Core - https://s.shopee.co.id/7AW9mvHkTF\nEarfun Air pro 4 - https://s.shopee.co.id/805GmYygdo\nSony WF-C710N - https://s.shopee.co.id/VzFqz98F0\nSoundpeats H3 - https://s.shopee.co.id/AA9lMxOPDL\nBose QuietComfort Earbuds - https://s.shopee.co.id/30gaptiwUg\nEdifier NeoBuds 3 pro - https://s.shopee.co.id/60KCPe9nLL\n\nTiktok\nEarfun Air pro 4+ - https://vt.tokopedia.com/t/ZSHTtqrDkL...\nSamsung Galaxy Buds Core - https://vt.tokopedia.com/t/ZSHt4xWt7x...\nEarfun Air pro 4 - https://vt.tokopedia.com/t/ZSH3hhHGBs...\nSony WF-C710N - https://vt.tokopedia.com/t/ZSH3hk6NH8...\nSoundpeats H3 - https://vt.tokopedia.com/t/ZSH3hhX3KT...\nBose QuietComfort Earbuds - https://vt.tokopedia.com/t/ZSH3hrFLv3...\nEdifier NeoBuds 3 pro - https://vt.tokopedia.com/t/ZSHTtqP89x...\n\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:21 - Disclaimer + Support Channel  \n0:38 - vs Air Pro 4 & Air Pro 4i\n1:14 - Build, Fit, Eartips\n2:45 - Noise Cancelling & Transparency \n5:23 - App Run Thru\n5:40 - Eq Nanda\n6:14 - Sound Quality\n11:27 - Song Test\n12:42 - Vs Earfun Air Pro 4\n14:35 - VS Sony C710\n13:51 - VS Soundpeats H3\n14:38 - VS Bose QuietComfort Earbuds\n15:19 - VS Airpods Pro 3\n16:14 - VS Edifier Neobuds Pro 3\n17:12 - Mic Test\n18:07 - Kantor & Pabrik Earfun di China\n20:58 - Konklusi, Rekomendasi, Ekspektasi\n\n\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei #twsmurah #airpods #earfun"
     },
     {
       "videoId": "jELOwo79PAk",

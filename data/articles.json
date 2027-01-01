@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T10:29:48.378Z",
+  "lastSyncedAt": "2027-01-01T11:29:45.113Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 54,
+  "totalArticles": 55,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2606,6 +2606,53 @@
         "connectivity": "Bluetooth dengan Multipoint Connection",
         "feature": "Active Noise Cancellation (ANC)",
         "price_estimate": "Sekitar Rp300.000"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-air-pro-4-plus",
+      "title": "Review Earfun Air Pro 4 Plus: TWS Terbaik di Harga 1 Jutaan",
+      "productName": "Earfun Air Pro 4 Plus",
+      "brand": "Earfun",
+      "category": "tws",
+      "priceIdr": 1400000,
+      "priceLabel": "~Rp 1,4 jt",
+      "score": 9,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-11-28",
+      "youtubeUrl": "https://www.youtube.com/watch?v=11nRFdRb4W4",
+      "youtubeTitle": "Earfun Air Pro 4+ TWS Terbaik 1juta 2025 & Rahasia Pabrik TWS di Shenzhen China",
+      "image": "earfun-air-pro-4-plus.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Air Pro 4 Plus",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro",
+      "subId": "webapp_kitabaudio_tws_earfunairpro",
+      "tldr": "Earfun Air Pro 4 Plus menawarkan kualitas suara superior dan ANC handal di kisaran 1 jutaan, sangat cocok bagi pencari TWS value for money terbaik.",
+      "highlights": [
+        "Menggunakan konfigurasi hybrid driver dengan balancer armature dan dynamic driver.",
+        "Mendukung codec audio resolusi tinggi termasuk LDAC dan aptX Lossless.",
+        "Peningkatan pada sektor ANC yang kini bisa diatur secara manual melalui aplikasi.",
+        "Daya tahan baterai lebih badak serta peningkatan kualitas mikrofon dibandingkan seri sebelumnya.",
+        "Kualitas suara dan teknikalitas mampu bersaing dengan TWS kelas 2 jutaan ke atas."
+      ],
+      "pros": [
+        "Kualitas suara kaya detail dengan sub-bass deep rumble yang memuaskan.",
+        "Fitur ANC dan transparency mode yang semakin kedap serta natural.",
+        "Value for money sangat tinggi untuk kelas harga 1 jutaan dengan garansi 2 tahun."
+      ],
+      "cons": [
+        "Desain ear tips agak kotak karena penempatan driver yang unik sehingga butuh penyesuaian fitting.",
+        "Karakter suara default cenderung cukup bright dan tajam sebelum disesuaikan via EQ."
+      ],
+      "buyIf": "Kamu mencari TWS di kisaran harga 1 jutaan dengan kualitas suara audiophile, dukungan LDAC/aptX Lossless, serta ANC yang handal.",
+      "skipIf": "Kamu lebih menyukai TWS dengan bentuk earbud tanpa tangkai (bean shape) atau menginginkan suara default yang benar-benar flat tanpa perlu EQ.",
+      "specs": {
+        "Driver": "Hybrid (1x Balanced Armature + 1x Dynamic Driver)",
+        "Codec": "LDAC, aptX Lossless",
+        "Latency": "50ms Game Mode",
+        "Garansi": "2 Tahun"
       },
       "featured": false,
       "status": "publish"
