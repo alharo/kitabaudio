@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T13:30:11.546Z",
-  "lastResult": "published:earfun-tune-pro",
+  "lastRunAt": "2027-01-01T14:29:45.518Z",
+  "lastResult": "published:xiaomi-openwear-stereo-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -62,11 +62,34 @@
     "PGqFEjz4hxo",
     "11nRFdRb4W4",
     "1fGWH-EBK1Y",
-    "HAlwlRfCULM"
+    "HAlwlRfCULM",
+    "SKaa-UzC1Nw"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T14:29:45.518Z",
+      "trigger": "cron",
+      "runId": "53151970051",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "xiaomi-openwear-stereo-pro",
+          "productName": "Xiaomi OpenWear Stereo Pro",
+          "videoId": "SKaa-UzC1Nw",
+          "videoDate": "2025-10-27",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T13:30:11.546Z",
       "trigger": "cron",
@@ -2158,11 +2181,11 @@
     {
       "videoId": "SKaa-UzC1Nw",
       "title": "Xiaomi OpenWear Stereo Pro - OWS Driver Kaya IEM?",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-10-27",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 985,
-      "description": ""
+      "description": "Xiaomi OpenWear Stereo Pro - OWS Driver Kaya IEM?\nComparison langsung dengan OWS lain seperti Soundcore Aerofit 2, Huawei FreeArc, dan Earfun OpenJump. Juga ada perbandingannya kalo kalian lagi bingung mau beli TWS/OWS Xiaomi. Ada Xiaomi Buds 5, Xiaomi Buds 5 Pro, atau Redmi Buds 6 Pro\n\nLink Shopee\nXiaomi OWS: https://s.shopee.co.id/8zxLfD8wKJ\nRedmi Buds 6 Pro: https://s.shopee.co.id/4q7mhakPBC\nXiaomi Buds 5 Pro: https://s.shopee.co.id/1gAkvqP1Xl\nSoundcore Aerofit 2: https://s.shopee.co.id/4VUwJ6QQnN\n\nLink TiktokShop\nXiaomi OWS: https://vt.tokopedia.com/t/ZSH32svYsk...\nRedmi Buds 6 Po: https://vt.tokopedia.com/t/ZSH32pGBao...\nXiaomi Buds 5 Pro: https://vt.tokopedia.com/t/ZSH32pTCNg...\nXiaomi Buds 5: https://vt.tokopedia.com/t/ZSH32sLXXN...\nSoundcore Aerofit 2: https://vt.tokopedia.com/t/ZSH32srT8E...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:24 - Disclaimer & Support Channel\n0:49 - VS versi sebelumnya\n1:44 - Build, Fit\n2:42 - Target Audience OWS\n04:03 - Driver Spec\n04:38 - Sound Quality\n07:15 - Volume Mendengarkan\n07:36 - Reduksi Kebocoran\n07:59 - App Run Thru\n10:56 - vs Xiaomi Buds 5 half in ear\n11:56 - vs Xiaomi Buds 5 Pro & Redmi Buds 6 Pro\n12:46 - vs Huawei FreeArc\n13:10 - vs Soundcore Aerofit 2\n13:44 - vs Earfun OpenJump\n14:22 - Mic Test\n15:25 - Konklusi, Rekomendasi, Ekspektasi\n\n#iem #tws #chifi  #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech\n#audio #earphones #audioequipment  #gaming #twsmurah #ows #xiaomi"
     },
     {
       "videoId": "M7WSkpZsDCY",

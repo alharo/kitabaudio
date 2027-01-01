@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T13:30:14.719Z",
+  "lastSyncedAt": "2027-01-01T14:29:48.192Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 57,
+  "totalArticles": 58,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2749,6 +2749,55 @@
         "ANC": "Active Noise Cancellation up to -45 dB",
         "Connectivity": "Bluetooth, USB Type-C Audio Mode",
         "App Support": "10-band Custom EQ via App"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "xiaomi-openwear-stereo-pro",
+      "title": "Review Xiaomi OpenWear Stereo Pro: OWS Unik Rasa IEM",
+      "productName": "Xiaomi OpenWear Stereo Pro",
+      "brand": "Xiaomi",
+      "category": "tws",
+      "priceIdr": 1800000,
+      "priceLabel": "~Rp 1,8 jt",
+      "score": 7.8,
+      "verdictBadge": "Layak Dipertimbangkan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-10-27",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SKaa-UzC1Nw",
+      "youtubeTitle": "Xiaomi OpenWear Stereo Pro - OWS Driver Kaya IEM?",
+      "image": "xiaomi-openwear-stereo-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Xiaomi OpenWear Stereo Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1632696269%2F43124018362&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe",
+      "subId": "webapp_kitabaudio_tws_xiaomiopenwe",
+      "tldr": "Xiaomi OpenWear Stereo Pro menawarkan konsep OWS dengan konfigurasi driver mirip IEM, suara jernih, dan mikrofon sangat baik untuk pengguna kantoran.",
+      "highlights": [
+        "Menggunakan konfigurasi driver unik gabungan single dynamic, dual balanced armature, dan piezoelektrik.",
+        "Fitur open-ear yang nyaman dan aman untuk penggunaan kantoran serta olahraga ringan.",
+        "Dilengkapi teknologi penekanan kebocoran suara (sound leakage reduction) yang efektif.",
+        "Mendukung preset suara Harman Master dan Harman Effects untuk kejernihan vokal.",
+        "Mikrofon berkualitas tinggi yang sangat jernih di lingkungan outdoor bising."
+      ],
+      "pros": [
+        "Suara jernih, kaya detail, dan open sounding berkat dukungan tuning Harman.",
+        "Fitting sangat nyaman tanpa menutupi lubang telinga sehingga tetap aware sekitar.",
+        "Mikrofon sangat jernih untuk panggilan telepon dan rekaman."
+      ],
+      "cons": [
+        "Bass terasa tipis karena desain open-ear tidak kedap suara.",
+        "Tidak ada fitur custom EQ mandiri di dalam aplikasi tanpa mode spasial.",
+        "Treble bisa terasa agak pedas jika didengar pada volume tinggi."
+      ],
+      "buyIf": "Kamu mencari earphone open-ear untuk bekerja di kantor atau berolahraga yang tetap menjaga awareness terhadap suara sekitar.",
+      "skipIf": "Kamu menginginkan bass yang dalam, kedap suara maksimal, dan kustomisasi equalizer bebas tanpa batas.",
+      "specs": {
+        "Driver": "Triple Driver (Dynamic + 2 Balanced Armature + Piezoelectric)",
+        "Audio Tuning": "Harman AudioEFX & Harman Master",
+        "Design": "Open Wearable Stereo (OWS)",
+        "Connectivity": "Bluetooth dengan LDAC support",
+        "App Support": "Xiaomi Earbuds"
       },
       "featured": false,
       "status": "publish"
