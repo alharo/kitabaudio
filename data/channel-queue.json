@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T20:29:44.127Z",
-  "lastResult": "published:philips-tah2000",
+  "lastRunAt": "2027-01-01T21:29:47.306Z",
+  "lastResult": "published:moondrop-space-travel-2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -69,11 +69,40 @@
     "x_HFROKvXX8",
     "qLJTUT9fcUk",
     "1ycK0tP1YZ0",
-    "E0yGj6A7UMg"
+    "E0yGj6A7UMg",
+    "-amKyuyeVz0"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T21:29:47.306Z",
+      "trigger": "cron",
+      "runId": "53202450233",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "moondrop-space-travel-2",
+          "productName": "Moondrop Space Travel 2",
+          "videoId": "-amKyuyeVz0",
+          "videoDate": "2025-08-22",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "C8AYALHm4tM",
+          "title": "ANC Terkedap 2025 - Bose QuietComfort Ultra 2nd Gen",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T20:29:44.127Z",
       "trigger": "cron",
@@ -1382,28 +1411,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T21:59:35.173Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52847928622",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "qcy-melobuds-n20-pro-2026-12",
-          "productName": "QCY MeloBuds N20 Pro (2026-12)",
-          "videoId": "odmUZmF6mBI",
-          "videoDate": "2026-12-01",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2310,11 +2317,11 @@
     {
       "videoId": "-amKyuyeVz0",
       "title": "Moondrop Space Travel 2 - TWS Tuningan Terbaik Under 500ribu",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-22",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1032,
-      "description": ""
+      "description": "Moondrop Space Travel 2 - TWS Tuningan Terbaik Under 500ribu\nLawan Earfun Air 2, Sony WF-C510 dan JBL Wave Beam\n\nLink Diskon SHOPEE: https://s.shopee.co.id/40WWwH1oIL\nLink Diskon Tiktok: https://vt.tokopedia.com/t/ZSArLCQpF/\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Disclaimer + support channel  \n0:42 - Build, Colour, Case\n1:15 - Update from Version 1\n2:15 - Singkat Pros Cons \n4:00 - ANC & Transparency\n4:37 - Control\n5:16 - Volume\n5:52 - Sound Tonality\n7:08 - Technicality\n9:10 - VS Earfun Air 2\n11:03 - Vs Sony vs JBL\n12:01 - App Run Thru\n13:05 - PARAMETRIC EQ Baby!\n14:29 - TWS Moondrop Value Terbaik\n15:09 - Microphone Test\n16:00 - Konklusi, Rekomendasi, Ekspektasi\n\n\n#audio #audiophile #kz #moondrop #headphones #chifi #fiio #iem #tech #pc #earphones #softears  #audioequipment  #gaming #tws #bluetoothspeaker #bluetoothheadphones"
     },
     {
       "videoId": "7TgnCf-9yvE",
@@ -3292,6 +3299,12 @@
       "title": "Setup & Mixing Microphone Dynamic Murah - Fifine Amplitank 3",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T19:29:38.962Z"
+    },
+    {
+      "videoId": "C8AYALHm4tM",
+      "title": "ANC Terkedap 2025 - Bose QuietComfort Ultra 2nd Gen",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T21:29:37.145Z"
     }
   ]
 }
