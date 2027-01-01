@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T06:29:49.756Z",
+  "lastSyncedAt": "2027-01-01T07:30:03.681Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 50,
+  "totalArticles": 51,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2418,6 +2418,53 @@
         "Connectivity": "Bluetooth, Type-C Audio",
         "ANC": "Active Noise Cancellation with AI",
         "EQ Support": "10-band Equalizer"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "onix-beta-xi2",
+      "title": "Review Onix Beta XI2: Dongle DAC Tube dengan Vibe Analog",
+      "productName": "Onix Beta XI2",
+      "brand": "Onix",
+      "category": "dac-amp",
+      "priceIdr": 5000000,
+      "priceLabel": "~Rp 5 jt",
+      "score": 8.5,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-12-17",
+      "youtubeUrl": "https://www.youtube.com/watch?v=98SgsztLlBE",
+      "youtubeTitle": "Review DAC Tube - Onix Beta XI2",
+      "image": "onix-beta-xi2.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Onix Beta XI2",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOnix%2520Beta%2520XI2&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_onixbetaxi2",
+      "subId": "webapp_kitabaudio_dacamp_onixbetaxi2",
+      "tldr": "Onix Beta XI2 adalah dongle DAC tube seharga sekitar 5 jutaan yang menawarkan timbre analog tebal dan musikal, sangat cocok untuk pengguna IEM.",
+      "highlights": [
+        "Dilengkapi mode tube fisik yang memberikan lampu indikator oren dan nuansa suara lebih luas",
+        "Peningkatan dari seri Onix Alpha dengan tambahan quad buffer amplifier",
+        "Karakter suara warm, tebal, dan sangat natural mendekati vinyi atau tape analog",
+        "Antarmuka layar lengkap dengan pengaturan gain, PCM filter, hingga balance",
+        "Kompatibel sangat baik untuk penggunaan harian bersama IEM kelas menengah hingga atas"
+      ],
+      "pros": [
+        "Timbre instrumen akustik dan vokal terdengar sangat hidup, organik, dan emosional",
+        "Built quality solid dengan tambahan fitur mode tube yang memberikan kelegaan panggung suara",
+        "Menu pengaturan UI yang sangat kaya dan mudah dioperasikan langsung pada unit"
+      ],
+      "cons": [
+        "Konsumsi daya relatif boros karena mengaktifkan komponen tube fisik",
+        "Kurang ideal jika dipaksakan mendrive headphone besar beresistensi tinggi"
+      ],
+      "buyIf": "Kamu mencari dongle DAC portable berkarakter analog hangat dengan opsi tube untuk mendengarkan musik instrumen atau vokal.",
+      "skipIf": "Kamu lebih menyukai suara digital modern yang sangat jernih, transparan, netral, atau berfokus untuk mendrive full-size headphone berat.",
+      "specs": {
+        "DAC Chip": "Cirrus Logic CS43198",
+        "Amplification": "Quad buffer 634",
+        "Fitur Utama": "True Tube Mode, PCM Filter Selection, Gain Control",
+        "Konektivitas": "USB Type-C"
       },
       "featured": false,
       "status": "publish"

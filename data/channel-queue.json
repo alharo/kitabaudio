@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T06:29:46.490Z",
-  "lastResult": "published:sony-wh-1000xm6",
+  "lastRunAt": "2027-01-01T07:30:01.879Z",
+  "lastResult": "published:onix-beta-xi2",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -55,11 +55,34 @@
     "yA0QheI-Eos",
     "0ME5mWtLubE",
     "v_zjT2ZCJtY",
-    "tGDn50qoLQo"
+    "tGDn50qoLQo",
+    "98SgsztLlBE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T07:30:01.879Z",
+      "trigger": "cron",
+      "runId": "53107062400",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "onix-beta-xi2",
+          "productName": "Onix Beta XI2",
+          "videoId": "98SgsztLlBE",
+          "videoDate": "2025-12-17",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T06:29:46.490Z",
       "trigger": "cron",
@@ -1876,11 +1899,11 @@
     {
       "videoId": "98SgsztLlBE",
       "title": "Review DAC Tube - Onix Beta XI2",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-12-17",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1111,
-      "description": ""
+      "description": "Review DAC Tube - Onix Beta XI2\nvs Cayin RU9 dan DAC Dongle Lainnya\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:23 - Disclaimer & Support Akun\n0:42 - VS Onix Alpha XI1\n1:31 - Dongle Holster \n2:04 - Sound Onix Alpha & Beta\n4:20 - Kabel USB DAC\n5:05 - User Interface\n5:36 - Tentang PCM Filter\n7:11 - Chip sama, suara beda\n7:43 - Sound vs Cayin RU9\n9:34 - Dynamics & Timbre\n10:48 - Tone & Technicality\n11:46 - Drivability Untuk Headphone\n13:24 - IEM for testing\n13:58 - Song Test\n16:42 - Kekurangan\n17:26 - Konklusi, Ekspektasi, Rekomendasi\n\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem"
     },
     {
       "videoId": "r8Z6jTW7DLA",
