@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T05:29:45.999Z",
+  "lastSyncedAt": "2027-01-01T06:29:49.756Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 49,
+  "totalArticles": 50,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2371,6 +2371,53 @@
         "battery_life": "Up to 90 hours (ANC off)",
         "codecs": "LDAC",
         "connectivity": "Wireless and USB-C Wired Mode"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-wh-1000xm6",
+      "title": "Sony WH-1000XM6 Review: Headphone ANC Terbaik",
+      "productName": "Sony WH-1000XM6",
+      "brand": "Sony",
+      "category": "headphone",
+      "priceIdr": 5500000,
+      "priceLabel": "~Rp 5,5 jt",
+      "score": 9.2,
+      "verdictBadge": "Best Lifestyle",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-12-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tGDn50qoLQo",
+      "youtubeTitle": "Headphone Bluetooth Terbaik 2025 di Indonesia",
+      "image": "sony-wh-1000xm6.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WH-1000XM6",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm",
+      "subId": "webapp_kitabaudio_headphone_sonywh1000xm",
+      "tldr": "Sony WH-1000XM6 hadir dengan peningkatan EQ 10-band dan ANC kelas atas, sangat cocok untuk profesional dan pebisnis.",
+      "highlights": [
+        "Dilengkapi dukungan EQ 10-band untuk kustomisasi suara yang lebih presisi.",
+        "Peredam bising aktif atau ANC kelas atas yang sangat kedap.",
+        "Mikrofon terintegrasi dengan AI noise reduction yang sangat jernih untuk meeting.",
+        "Desain earcup yang nyaman dan pas di kepala untuk penggunaan seharian.",
+        "Kualitas suara natural dengan pembaruan firmware yang signifikan."
+      ],
+      "pros": [
+        "ANC sangat kedap dan meredam suara sekitar dengan sangat baik",
+        "Kualitas mikrofon sangat handal untuk panggilan dan meeting online",
+        "Kenyamanan tinggi untuk penggunaan dalam durasi panjang"
+      ],
+      "cons": [
+        "Harga saat pertama rilis tergolong sangat tinggi",
+        "Tidak dapat dilipat secara ringkas seperti beberapa pendahulunya"
+      ],
+      "buyIf": "Anda mencari headphone wireless lifestyle kelas atas dengan ANC terbaik dan mikrofon jernih untuk bekerja.",
+      "skipIf": "Anda mencari headphone yang sangat ringkas untuk dilipat ke dalam tas kecil atau memiliki budget terbatas.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Connectivity": "Bluetooth, Type-C Audio",
+        "ANC": "Active Noise Cancellation with AI",
+        "EQ Support": "10-band Equalizer"
       },
       "featured": false,
       "status": "publish"

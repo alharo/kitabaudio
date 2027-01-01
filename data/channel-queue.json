@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T05:29:42.682Z",
-  "lastResult": "published:tozo-h20",
+  "lastRunAt": "2027-01-01T06:29:46.490Z",
+  "lastResult": "published:sony-wh-1000xm6",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -54,11 +54,34 @@
     "Hsi3xTenGsg",
     "yA0QheI-Eos",
     "0ME5mWtLubE",
-    "v_zjT2ZCJtY"
+    "v_zjT2ZCJtY",
+    "tGDn50qoLQo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T06:29:46.490Z",
+      "trigger": "cron",
+      "runId": "53100762680",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-wh-1000xm6",
+          "productName": "Sony WH-1000XM6",
+          "videoId": "tGDn50qoLQo",
+          "videoDate": "2025-12-25",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T05:29:42.682Z",
       "trigger": "cron",
@@ -1844,11 +1867,11 @@
     {
       "videoId": "tGDn50qoLQo",
       "title": "Headphone Bluetooth Terbaik 2025 di Indonesia",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-12-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1367,
-      "description": ""
+      "description": "Headphone Bluetooth Terbaik 2025 di Indonesia\nKONTEN INI TIDAK TERLALU PENTING. Tier list paling update adalah Kitab Kitab Kitab dan Kitab audio. \n\nKitab Audio\nBuat filter excel/laptop: https://bit.ly/kitabaudio\nBuat Browser HP doang: https://bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Kitab Audio dan Support Channel\n0:37 - Headphone Wireless jangan dikabelin \n03:00 - Tozo H100 https://s.shopee.co.id/8067eH0WqQ , earpads https://s.shopee.co.id/5fiCs0uvJ4 | https://vt.tokopedia.com/t/ZSHTyduUbt...\n04:11 - Tozo H10 https://s.shopee.co.id/40ZyszcovL, earpads https://s.shopee.co.id/BNGJxilBj | https://vt.tokopedia.com/t/ZSHTyeGmfW...\n04:45 - Soundpeats Space Pro https://s.shopee.co.id/9zrC23hHuK | https://vt.tokopedia.com/t/ZSHTye7e5c...\n05:15 - EQ Pake Apa Si Bang?\n05:32 - Earfun Tune Pro https://vt.tokopedia.com/t/ZSH3etRqvH...\n06:40 - Earfun Wave Pro vs Edifier https://s.shopee.co.id/BNGK1cGOM | https://vt.tokopedia.com/t/ZSHTyeyYk6...\n07:54 - Sony Ult Wear https://s.shopee.co.id/1gC46oFjA2 | https://vt.tokopedia.com/t/ZSHTyJBVMj...\n08:48 - Sennheiser Accentum https://s.shopee.co.id/gJWwCsPxE | https://vt.tokopedia.com/t/ZSHTyJDdHe...\n10:11 - XM5 vs Sony Ult Wear vs XM4 https://s.shopee.co.id/8zyesRmTgk | https://vt.tokopedia.com/t/ZSHTyJNwmW...\n11:33 - Sennheiser Momentum 4 https://s.shopee.co.id/8fLoTnochi | https://vt.tokopedia.com/t/ZSHwGhdRGd...\n13:19 - Bose QuietComfort Ultra Headphone 2nd Gen https://s.shopee.co.id/2LRkw8q2UM | https://vt.tokopedia.com/t/ZSH3jFyyYV...\n14:27 - Sony WH-1000XM6 https://s.shopee.co.id/7KqQsp9qdc | https://vt.tokopedia.com/t/ZSH3jFVK66...\n18:05 - Meeting di Cafe Ai Noise Reduction\n18:57 - JBL Tour One M3 https://s.shopee.co.id/50SW70l5xA\n20:01 - Sennheiser HDB 630 https://s.shopee.co.id/8fLoTgrWHE\n21:57 - Ending\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #twsmurah #ows #earfun #huawei #twsmurah #airpods #sony #soundcore #soundpeats #jbl #sennheiser #bose #samsung #xiaomi #edifier"
     },
     {
       "videoId": "98SgsztLlBE",
