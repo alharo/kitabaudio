@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T15:29:50.225Z",
-  "lastResult": "published:bose-quietcomfort-ultra-headphone-2nd-gen",
+  "lastRunAt": "2027-01-01T16:29:53.578Z",
+  "lastResult": "published:earfun-air-pro-4i",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -64,11 +64,40 @@
     "1fGWH-EBK1Y",
     "HAlwlRfCULM",
     "SKaa-UzC1Nw",
-    "xBZfLWmwwsQ"
+    "xBZfLWmwwsQ",
+    "Bs_MgdpP0Xo"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T16:29:53.578Z",
+      "trigger": "cron",
+      "runId": "53166120886",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "earfun-air-pro-4i",
+          "productName": "Earfun Air Pro 4i",
+          "videoId": "Bs_MgdpP0Xo",
+          "videoDate": "2025-09-28",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "_jIkCvGC75Y",
+          "title": "Eversolo PLAY - Setup Audio HiFi Gen Z Pemula dengan Speaker Pasif",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T15:29:50.225Z",
       "trigger": "cron",
@@ -1381,46 +1410,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T16:40:14.361Z",
-      "trigger": "local",
-      "runId": "",
-      "batchTarget": 3,
-      "status": "published",
-      "publishedCount": 3,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "rekomendasi-iem-2026-favoritku",
-          "productName": "Rekomendasi IEM 2026 Favoritku",
-          "videoId": "_lRsFD7vjHQ",
-          "videoDate": "2026-12-29",
-          "category": "iem",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "rekomendasi-dongle-dac-dengan-eq-2026",
-          "productName": "Rekomendasi Dongle DAC Dengan EQ 2026",
-          "videoId": "ctkqLy2rNEE",
-          "videoDate": "2026-12-27",
-          "category": "dac-amp",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        },
-        {
-          "slug": "polytron-phs-6m2-speaker-akhir-tahun-2026-dan-subwoofer-psw-10a1",
-          "productName": "Polytron PHS 6M2 Speaker Akhir Tahun 2026 dan Subwoofer PSW 10A1",
-          "videoId": "iKXeKbrH1AA",
-          "videoDate": "2026-12-23",
-          "category": "speaker-mic",
-          "aiModel": "deterministic",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "3 artikel diposting"
     }
   ],
   "videos": [
@@ -2246,11 +2235,11 @@
     {
       "videoId": "Bs_MgdpP0Xo",
       "title": "Earfun Air Pro 4i - TWS Terbaik 500ribu 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-09-28",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1131,
-      "description": ""
+      "description": "Earfun Air Pro 4i - TWS Terbaik 500ribu 2025\nsudah saya coba dan compare dengan tws lain juga seperti Moondrop Space Travel 2, Samsung Galaxy Buds Core. Ini worthy buat dibeli. Sangat bagus. Silakan tonton reviewnya sampai habis ya untuk mengetahui kekurangan dan kelebihannya.\n\nLINK DISKON SHOPEE: https://s.shopee.co.id/LeC8nVvvy\nLink TiktokShop: https://vt.tokopedia.com/t/ZSHW97J6Wt...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:19 - Disclaimer + Support channel   \n0:46 - Build, Fit, Eartips\n1:26 - Ringkasan Air Pro 4 VS 4i\n1:59 - Air Pro 4i vs most competition\n2:46 - App Run Thru\n3:57 - ANC dan Transparency\n6:03 - Posisi Earfun Air 2 & Air Pro 4\n6:51 - Sound Quality\n9:15 - Custom EQ\n10:01 - VS Moondrop Space Travel 2\n12:24 - Song Test & Technicality\n14:00 - vs Samsung Galaxy Buds Core\n14:15 - vs Soundcore Liberty 5 and Liberty 4 NC\n15:08 - vs Earfun Air Pro 4\n15:45 - Garansi 2 Tahun\n16:15 - Mic Test\n\n#iem #tws #chifi #samsung #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #earfun \n#audio #kz #earphones #softears  #audioequipment  #gaming #twsmurah #bluetoothspeaker #bluetoothheadphones"
     },
     {
       "videoId": "x_HFROKvXX8",
@@ -3285,6 +3274,12 @@
       "title": "Snowsky Tiny - DAC Dongle 300ribu  + Tutorial EQ",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T15:29:39.118Z"
+    },
+    {
+      "videoId": "_jIkCvGC75Y",
+      "title": "Eversolo PLAY - Setup Audio HiFi Gen Z Pemula dengan Speaker Pasif",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T16:29:42.686Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-01T15:29:52.312Z",
+  "lastSyncedAt": "2027-01-01T16:29:55.506Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 59,
+  "totalArticles": 60,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -2847,6 +2847,55 @@
         "Connectivity": "Bluetooth, USB Type-C Audio, 2.5mm to 3.5mm jack",
         "EQ": "3-Band Equalizer",
         "Special Features": "Immersive Audio, Sleep Mode, Multipoint Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-air-pro-4i",
+      "title": "Review Earfun Air Pro 4i: TWS Terbaik di Harga 500 Ribuan",
+      "productName": "Earfun Air Pro 4i",
+      "brand": "Earfun",
+      "category": "tws",
+      "priceIdr": 500000,
+      "priceLabel": "~Rp 500 rb",
+      "score": 9.2,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-09-28",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Bs_MgdpP0Xo",
+      "youtubeTitle": "Earfun Air Pro 4i - TWS Terbaik 500ribu 2025",
+      "image": "earfun-air-pro-4i.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Air Pro 4i",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro",
+      "subId": "webapp_kitabaudio_tws_earfunairpro",
+      "tldr": "Earfun Air Pro 4i adalah TWS terbaik di kelas harga 500 ribuan dengan fitur lengkap, ANC kedap, dan kualitas suara fleksibel untuk berbagai genre musik.",
+      "highlights": [
+        "Dilengkapi fitur Active Noise Cancellation (ANC) dan transparansi yang sangat baik di kelasnya",
+        "Mendukung codec audio resolusi tinggi dan koneksi dual device",
+        "Daya tahan baterai lama serta sudah mendukung wireless charging",
+        "Aplikasi pendukung menyediakan custom EQ 10-band yang sangat fleksibel",
+        "Garansi resmi hingga 2 tahun memberikan rasa aman bagi pengguna"
+      ],
+      "pros": [
+        "Kualitas suara dan separasi instrumen sangat baik untuk harganya",
+        "Fitur melimpah termasuk ANC, gaming mode, dan multi-point connection",
+        "Nilai keseluruhan melebihi ekspektasi di kelas 500 ribuan"
+      ],
+      "cons": [
+        "Bentuk eartips kotak atau oval yang sedikit lebih sulit dicari penggantinya",
+        "Performa noise reduction pada mikrofon saat kondisi outdoor masih bisa ditingkatkan via pembaruan"
+      ],
+      "buyIf": "Anda mencari TWS di kisaran 500 ribuan dengan fitur ANC mumpuni, suara fleksibel, dan daya tahan baterai superior.",
+      "skipIf": "Anda lebih menyukai eartips bulat standar atau membutuhkan kualitas mikrofon outdoor tanpa kompromi.",
+      "specs": {
+        "Bluetooth Version": "5.4",
+        "Battery Life": "Up to 11 hours playback (plus case)",
+        "Charging": "Wireless charging supported",
+        "Codecs": "LDAC, AAC",
+        "Water Resistance": "IP55",
+        "Extra Features": "ANC, Transparency Mode, Dual Device Connection, 10-Band Custom EQ"
       },
       "featured": false,
       "status": "publish"
