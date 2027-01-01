@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T19:29:48.469Z",
-  "lastResult": "published:galaxy-buds-core",
+  "lastRunAt": "2027-01-01T20:29:44.127Z",
+  "lastResult": "published:philips-tah2000",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -68,11 +68,34 @@
     "Bs_MgdpP0Xo",
     "x_HFROKvXX8",
     "qLJTUT9fcUk",
-    "1ycK0tP1YZ0"
+    "1ycK0tP1YZ0",
+    "E0yGj6A7UMg"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T20:29:44.127Z",
+      "trigger": "cron",
+      "runId": "53195249981",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "philips-tah2000",
+          "productName": "Philips TAH2000",
+          "videoId": "E0yGj6A7UMg",
+          "videoDate": "2025-08-26",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T19:29:48.469Z",
       "trigger": "cron",
@@ -1381,37 +1404,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T21:39:47.438Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52845335636",
-      "batchTarget": 2,
-      "status": "published",
-      "publishedCount": 2,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "earfun-wave-pro-x",
-          "productName": "EarFun Wave Pro X",
-          "videoId": "WaUq6YiinlQ",
-          "videoDate": "2026-12-05",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "qcy-melobuds-n20-pro",
-          "productName": "QCY Melobuds N20 Pro",
-          "videoId": "aW9Ad_nHo1w",
-          "videoDate": "2026-12-04",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "2 artikel diposting"
     }
   ],
   "videos": [
@@ -2300,11 +2292,11 @@
     {
       "videoId": "E0yGj6A7UMg",
       "title": "3 Rekomendasi TWS, Headset, Headphone dari Philips",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-08-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 969,
-      "description": ""
+      "description": "Cuma 3 Ini Produk Philips Audio Terbaik\nSebenernya barang philips Audio yang gw paling suka SHP9500 gak gua bahas di sini. Cukup legeendaris, bahkan yang SHP9600 nya pun menurut gw ga bisa gantiin itu SHP9500. Cuma udah Discontinue, jadi gak gw bahas di sini.\n\nShopee\nOWS - Philips TAT4759: https://s.shopee.co.id/3LHCz4oITf\nHalf In Ear TWS - Philips TAT1139: https://s.shopee.co.id/4L9kAyacnl\nOWS Anting - Philips TAQ2000: https://s.shopee.co.id/6fXexJ9LNM\nHeadphone Bluetooth - Philips TAH7508: https://s.shopee.co.id/Vx1c0zmLQ\nHeadphone Bocil - Philips TAK2000: https://s.shopee.co.id/6fXexNbQU1\nEarbuds Kabel - Philips TAE1018: https://s.shopee.co.id/1LW8bcHKhL\nEarbuds Kabel - Philips TAA1105: https://s.shopee.co.id/2Vi5znGpKk\nHeadphone Bluetooth - Philips TAH2000: https://s.shopee.co.id/4fmaZo75E6\n\nTiktok\nOWS - Philips TAT4759: https://vt.tokopedia.com/t/ZSHt4CSAqJ...\nHalf In Ear TWS - Philips TAT1139: https://vt.tokopedia.com/t/ZSHt4CHmVb...\nOWS Anting - Philips TAQ2000: https://vt.tokopedia.com/t/ZSHt4CXLHf...\nHeadphone Bluetooth - Philips TAH7508: https://vt.tokopedia.com/t/ZSHt4CWE3b...\nHeadphone Bocil - Philips TAK2000: https://vt.tokopedia.com/t/ZSHt4CTocY...\nEarbuds Kabel - Philips TAE1018: https://vt.tokopedia.com/t/ZSHt4X8HR2...\nEarbuds Kabel - Philips TAA1105: https://vt.tokopedia.com/t/ZSHt4XSC56...\nHeadphone Bluetooth - Philips TAH2000: https://vt.tokopedia.com/t/ZSHt4XxKrt...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Disclaimer + support channel  \n1:11 - OWS - Philips TAT4759\n2:16 - Half In Ear TWS - Philips TAT1139\n3:26 - OWS Anting - Philips TAQ2000\n4:43 - Headphone Bluetooth - Philips TAH7508\n6:21 - Headphone Bocil - Philips TAK2000\n7:57 - Earbuds Kabel - Philips TAE1018\n8:50 - Earbuds Kabel - Philips TAA1105\n10:15 - Headphone Bluetooth - Philips TAH2000\n11:52 - Tentang Review atau Validasi?\n12:30 - Kekurangan Produk Audio Philips dan Tentang EQ\n14:24 - Mic Test TAH2000\n14:35 - Mic Test TAQ2000\n14:42 - Mic Test TAK2000\n14:52 - Mic Test TAA1105\n15:08 - Mic Test TAE1018\n15:23 - Mic Test TAH7508\n15:35 - Konklusi\n\n\n#audio #audiophile #kz #moondrop #headphones #chifi #fiio #iem #tech #pc #earphones #softears  #audioequipment  #gaming #tws #bluetoothspeaker #bluetoothheadphones #bose #sony #philips"
     },
     {
       "videoId": "C8AYALHm4tM",
