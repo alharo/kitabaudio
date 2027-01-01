@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T16:29:53.578Z",
-  "lastResult": "published:earfun-air-pro-4i",
+  "lastRunAt": "2027-01-01T17:29:47.740Z",
+  "lastResult": "published:xenns-mangird-tea-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -65,11 +65,34 @@
     "HAlwlRfCULM",
     "SKaa-UzC1Nw",
     "xBZfLWmwwsQ",
-    "Bs_MgdpP0Xo"
+    "Bs_MgdpP0Xo",
+    "x_HFROKvXX8"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T17:29:47.740Z",
+      "trigger": "cron",
+      "runId": "53173428968",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "xenns-mangird-tea-pro",
+          "productName": "Xenns Mangird Tea Pro",
+          "videoId": "x_HFROKvXX8",
+          "videoDate": "2025-09-27",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-01T16:29:53.578Z",
       "trigger": "cron",
@@ -1388,28 +1411,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T17:10:27.543Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52798111342",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "soundcore-v20i",
-          "productName": "Soundcore V20i",
-          "videoId": "ZK7jRX3IsZU",
-          "videoDate": "2026-12-17",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2244,11 +2245,11 @@
     {
       "videoId": "x_HFROKvXX8",
       "title": "In Ear Monitor BARASUARA",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-09-27",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1027,
-      "description": ""
+      "description": "In Ear Monitor BARASUARA. Band yang beranggotakan \nIga Massardi (Vokal, Gitar), TJ Kusuma (Gitar), Gerald Situmorang (Bass), Puti Chitara (Vokal, Synth), Asteriska (Vokal), Marco Steffiano (Drum)\ntelah mempercayakan Fernanda Gunsan sebagai konsultan untuk in ear monitor mereka manggung. Gua TIDAK MENYARANKAN mereka ngambil ini. Tapi mereka PILIH SENDIRI yaaak. Gw cuma ngejelasin aja kalo mereka ada pertanyaaan. Kaya tentang driver, kenapa yang A suaranya begini, kenapa yang B suaranya begitu. \n\nHopefully ini jadi jalan juga buat para seller produk IEM Chifi bertemu dengan musisi. Since mungkin musisi di Indonesia terpaparnya mostly hanya brand2 seperti Wave, Shure, Sennheiser yang biasanya pembeliannya di-bundling dengan wireless systemnya. Padahal, IEM Chifi sekarang lagi bagus-bagusnya dan menarik sekali untuk dijadikan piranti monitoring para musisi.\n\nLINK DISKON IEM:\nTruthear Nova - https://s.shopee.co.id/5pz7KemwxE\nXenns Mangird Tea Pro - https://s.shopee.co.id/BKkaHLKHh\nXenns Top Pro - https://s.shopee.co.id/4VTjkHKnO4\n\nTiktokShop:\nTruthear Nova - https://vt.tokopedia.com/t/ZSHW9W6weF...\nXenns Mangird Tea Pro - https://vt.tokopedia.com/t/ZSHW9WaJ5h...\nXenns Top Pro - https://vt.tokopedia.com/t/ZSHW9WVGus...\n\nKitab Audio\nBuat filter excel/laptop: bit.ly/kitabaudio\nBuat Browser HP doang: bit.ly/kitab-audio\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://fernandagunsan.squig.link\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:22 - Disclaimer\n0:47 - Konteks Barasuara pilih/upgrade IEM\n3:37 - Marco Steffiano\n4:45 - Puti Chitara\n5:23 - Iga Massardi\n7:37 - Konsultasi ke 2 Uprade IEM\n8:21 - Gerald Situmorang\n10:55 - TJ Kusuma\n12:05 - Asteriska\n14:25 - Xenns Tea Pro vs Top Pro by Nanda\n16:18 - Singkat Sistem Wireless Barasuara\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem #tws #barasuara"
     },
     {
       "videoId": "7I4onJN7K1M",
