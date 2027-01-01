@@ -22,7 +22,7 @@ import {
   resolveTriggerMeta,
   selectBestShopeeCandidate,
 } from './auto-publish-fernandagunsan.mjs';
-import { buildIcoFromPng, buildRobotsTxt, formatReviewTitle, resolveActiveCategories } from './build.mjs';
+import { buildIcoFromPng, buildRobotsTxt, formatReviewTitle, resolveActiveCategories, resolveSiteMeta } from './build.mjs';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
@@ -274,6 +274,26 @@ function testSeoAndLogHelpers() {
   assert.equal(q.runLogs[0].id, 55, 'runLogs wajib newest-first');
   assert.equal(q.runLogs[49].id, 6);
 
+  const metaExplicit = resolveSiteMeta({ siteName: 'DemoSite', searchPlaceholder: '  Telusuri Demo  ' });
+  assert.equal(metaExplicit.searchPlaceholder, 'Telusuri Demo', 'searchPlaceholder eksplisit wajib dipakai dan di-trim');
+  assert.equal(metaExplicit.searchLabel, 'Telusuri DemoSite', 'searchLabel wajib memakai siteName');
+  const metaCats = resolveSiteMeta({
+    siteName: 'DemoSite',
+    activeCategories: [
+      { name: 'IEM & Earphone' },
+      { name: 'Speaker, Mic & Lainnya' },
+      { name: 'DAC & Amp' },
+      { name: 'Headphone' },
+    ],
+  });
+  assert.equal(
+    metaCats.searchPlaceholder,
+    'Telusuri DemoSite (IEM, Speaker, DAC, dll)',
+    'fallback searchPlaceholder wajib mengambil maks 3 kategori awal'
+  );
+  const metaEmpty = resolveSiteMeta({ siteName: 'DemoSite', categories: [] });
+  assert.equal(metaEmpty.searchPlaceholder, 'Telusuri DemoSite...', 'fallback searchPlaceholder tanpa kategori tidak sesuai');
+
   console.log('[verify] OK: Unit test SEO, AI Answers robots.txt & runLogs (14 skenario)');
 }
 
@@ -471,6 +491,7 @@ async function checkPages() {
   const expectedBrand = brandParts[1]
     ? `<span>${brandParts[0]}<span class="brand-accent">${brandParts[1]}</span></span>`
     : `<span>${brandParts[0]}</span>`;
+  const siteMeta = resolveSiteMeta({ ...config, activeCategories });
 
   const titles = new Set();
   const canonSet = new Set();
@@ -512,6 +533,9 @@ async function checkPages() {
       const footerNote = html.match(/<p class="footer-note">([\s\S]*?)<\/p>/i)?.[1] || '';
       assert.ok(footerNote.includes(config.disclosure), `${rel}: .footer-note wajib memuat disclosure`);
       assert.equal(footerNote.includes(config.independenceNotice), false, `${rel}: .footer-note tidak boleh menggandakan independenceNotice`);
+      assert.ok(html.includes(`placeholder="${siteMeta.searchPlaceholder}"`), `${rel}: placeholder search box tidak sesuai config (${siteMeta.searchPlaceholder})`);
+      assert.ok(html.includes(`<label for="filter-search" class="sr-only">${siteMeta.searchLabel}</label>`), `${rel}: label search box tidak sesuai config (${siteMeta.searchLabel})`);
+      assert.equal(html.includes('Telusuri review gadget (iQOO, Xiaomi, POCO...)'), false, `${rel}: masih memakai placeholder search box lama`);
     }
     if (rel === 'index.html') {
       assert.ok(html.includes('<h1 id="hero-title">'), 'index.html wajib memuat <h1 id="hero-title">');
@@ -656,6 +680,9 @@ async function checkPages() {
   assert.ok(reviewViewHtml.includes('<span class="brand-mark" aria-hidden="true"><svg'), 'review-view.html: .brand-mark wajib memakai ikon SVG');
   assert.ok(reviewViewHtml.includes(expectedBrand), `review-view.html: header brand tidak sesuai config.brandParts (${expectedBrand})`);
   assert.equal(reviewViewHtml.includes('data:image/svg+xml'), false, 'review-view.html: masih memakai data-URI favicon lama');
+  assert.ok(reviewViewHtml.includes(`placeholder="${siteMeta.searchPlaceholder}"`), `review-view.html: placeholder search box tidak sesuai config (${siteMeta.searchPlaceholder})`);
+  assert.ok(reviewViewHtml.includes(`<label for="filter-search" class="sr-only">${siteMeta.searchLabel}</label>`), `review-view.html: label search box tidak sesuai config (${siteMeta.searchLabel})`);
+  assert.equal(reviewViewHtml.includes('Telusuri review gadget (iQOO, Xiaomi, POCO...)'), false, 'review-view.html: masih memakai placeholder search box lama');
   if (config.siteName === 'JagatReview' || config.siteName === 'KitabAudio') {
     assert.equal(reviewViewHtml.includes('Gadget<span class="brand-accent">Ku</span>'), false, 'review-view.html: tidak boleh lagi menampilkan brand GadgetKu');
   }

@@ -270,11 +270,18 @@ export function resolveActiveCategories(config, articles = []) {
     .sort((a, b) => order.get(a.slug) - order.get(b.slug));
 }
 
-function resolveSiteMeta(config) {
+export function resolveSiteMeta(config) {
   const siteName = String(config?.siteName || 'Review').trim();
   const slugName = siteName.toLowerCase().replace(/[^a-z0-9]+/g, '') || 'site';
   const handle = String(config?.handle || `@${slugName}`).trim();
   const sourceChannel = String(config?.sourceChannel || siteName).trim();
+  const fallbackCats = (config?.activeCategories || config?.categories || [])
+    .slice(0, 3)
+    .map((c) => String(c?.name || '').split(/[&,]/)[0].trim())
+    .filter(Boolean);
+  const defaultSearchPlaceholder = fallbackCats.length
+    ? `Telusuri ${siteName} (${fallbackCats.join(', ')}, dll)`
+    : `Telusuri ${siteName}...`;
   return {
     siteName,
     slugName,
@@ -289,6 +296,8 @@ function resolveSiteMeta(config) {
       config?.heroSubtitle ||
         `Ringkasan smartphone dan gadget terbaru dari referensi video publik ${sourceChannel}: plus-minus jujur, estimasi harga, dan link toko resmi.`
     ).trim(),
+    searchPlaceholder: String(config?.searchPlaceholder || defaultSearchPlaceholder).trim(),
+    searchLabel: `Telusuri ${siteName}`,
     githubRepo: String(config?.githubRepo || `alharo/${siteName}`).trim(),
     githubWorkflow: String(config?.githubWorkflow || `hourly-${slugName}.yml`).trim(),
     defaultSubId: String(config?.defaultSubId || `webapp_${slugName}`).trim(),
@@ -408,8 +417,8 @@ function renderLayout({
     <div class="header-inner masthead-inner">
       ${renderBrandLink(config, brandSvg)}
       <form class="yt-search" role="search" action="/" method="get">
-        <label for="filter-search" class="sr-only">Cari review gadget</label>
-        <input type="search" id="filter-search" name="q" class="yt-search-input" placeholder="Telusuri review gadget (iQOO, Xiaomi, POCO...)">
+        <label for="filter-search" class="sr-only">${esc(meta.searchLabel)}</label>
+        <input type="search" id="filter-search" name="q" class="yt-search-input" placeholder="${esc(meta.searchPlaceholder)}">
         <button type="submit" class="yt-search-btn" aria-label="Cari">${ICON_SEARCH}</button>
       </form>
     </div>
