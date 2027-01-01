@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T00:30:08.949Z",
-  "lastResult": "published:huawei-freeclip-2",
+  "lastRunAt": "2027-01-01T01:29:54.734Z",
+  "lastResult": "published:moondrop-old-fashioned",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -49,11 +49,40 @@
     "2d__e2RL0dg",
     "q-sOKor3aNk",
     "5tAL83-EROk",
-    "6TdXr_Os-1Y"
+    "6TdXr_Os-1Y",
+    "03O7y-jlAWQ"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-01T01:29:54.734Z",
+      "trigger": "cron",
+      "runId": "53069370538",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "moondrop-old-fashioned",
+          "productName": "Moondrop Old Fashioned",
+          "videoId": "03O7y-jlAWQ",
+          "videoDate": "2026-01-26",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "L-MlHAuCxn4",
+          "title": "Streaming Spotify Lossless di Wiim Amp Ultra, Streamer + Amp Speaker Passive",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T00:30:08.949Z",
       "trigger": "cron",
@@ -1635,11 +1664,11 @@
     {
       "videoId": "03O7y-jlAWQ",
       "title": "Headphone Kalcer - Moondrop Old Fashioned",
-      "publishedAt": "2026-02-03",
-      "publishedText": "11 bulan yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2026-01-26",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1066,
-      "description": ""
+      "description": "Headphone Kalcer - Moondrop Old Fashioned\nHeadphone on ear Moondrop Old Fashioned langsung dicompare dengan King of On Ear kalcer - Koss KPH40 or Porta Pro\n\n💻Kitab Audio filter excel/laptop: https://bit.ly/kitabaudio\n📱Kitab Audio Browser HP: https://bit.ly/kitab-audio\n💵Support Channel: https://saweria.co/fernandagunsan\n📈Frequency Response Graph: https://fernandagunsan.squig.link\n📸ALAT SHOOTING NANDA: http://lynk.id/fernandagunsan/8R3oq5r...\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:26 - Disclaimer & Support Channel\n0:45 - Tentang Koss Resmi di Indo\n1:45 - Build Quality, Earpads\n3:20 - Cable Swap\n4:36 - Fitting\n5:35 - Sound Quality\n7:13 - Frequency Response Graph\n8:18 - Dongle DAC pairing + EQ   \n11:00 - Kemampuan Driver & EQ Tonalnya\n13:35 - Song Test\n16:07 - Konklusi, Rekomendasi, Ekspektasi, Value\n\n#iem #tws #chifi #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget #tech #audio #earphones #audioequipment  #gaming #airpods #sony #soundcore #tozo #tws #moondrop #audiophile"
     },
     {
       "videoId": "Hsi3xTenGsg",
@@ -2836,6 +2865,12 @@
       "title": "DAC 100ribu - 1Juta Terbaik Q1 2026 Diskon Lebaran",
       "reason": "no_gadget_review_signal",
       "at": "2026-12-31T20:29:46.156Z"
+    },
+    {
+      "videoId": "L-MlHAuCxn4",
+      "title": "Streaming Spotify Lossless di Wiim Amp Ultra, Streamer + Amp Speaker Passive",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-01T01:29:48.013Z"
     }
   ]
 }
