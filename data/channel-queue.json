@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T05:29:48.283Z",
-  "lastResult": "published:baseus-bp1-pro",
+  "lastRunAt": "2027-01-02T06:30:20.569Z",
+  "lastResult": "published:sony-wh-1000xm6-2025-12",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -78,11 +78,34 @@
     "zEIpanqi3Jg",
     "IIxaDCO1ces",
     "9bkoTa4Sn-Q",
-    "eJ6maeAGyrk"
+    "eJ6maeAGyrk",
+    "fXH5t9FNRVU"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T06:30:20.569Z",
+      "trigger": "cron",
+      "runId": "53260316229",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-wh-1000xm6-2025-12",
+          "productName": "Sony WH-1000XM6 (2025-12)",
+          "videoId": "fXH5t9FNRVU",
+          "videoDate": "2025-12-30",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T05:29:48.283Z",
       "trigger": "cron",
@@ -1324,49 +1347,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T04:29:46.238Z",
-      "trigger": "cron",
-      "runId": "52901603086",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 4,
-      "articles": [
-        {
-          "slug": "baseus-bp1-ultra",
-          "productName": "Baseus BP1 Ultra",
-          "videoId": "LnutL6XhX3o",
-          "videoDate": "2026-08-04",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "VbOkMUO3RiM",
-          "title": "Topping DX1 ii - DAC Desktop Low Bajet",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "kRuWLkdVycI",
-          "title": "Cara EQ Buat Hobi Audio - Awam Dijamin Paham",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "Q0DwZx-xR5c",
-          "title": "Ampli Speaker Mewah - Bluesound Node, Node Icon dan Powernode",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "9dpAIPjZMZU",
-          "title": "IEM 300ribuan Mid 2026 - Cai Wenji, Red Lion, Wyvern, Belle dan lain2",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 4 dilewati"
     }
   ],
   "videos": [

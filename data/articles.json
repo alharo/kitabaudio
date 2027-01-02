@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T05:29:50.580Z",
+  "lastSyncedAt": "2027-01-02T06:30:23.783Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 73,
+  "totalArticles": 74,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -3507,6 +3507,70 @@
         "battery_life": "Up to 90 hours (ANC off)",
         "codecs": "LDAC",
         "connectivity": "Wireless and USB-C Wired Mode"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-wh-1000xm6-2025-12",
+      "title": "Sony WH-1000XM6 vs Sennheiser Momentum 4 vs Bose Ultra",
+      "productName": "Sony WH-1000XM6 (2025-12)",
+      "brand": "Sony",
+      "category": "headphone",
+      "priceIdr": 6800000,
+      "priceLabel": "~Rp 6,8 jt",
+      "score": 9,
+      "verdictBadge": "Best All-Rounder",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-12-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fXH5t9FNRVU",
+      "youtubeTitle": "Perbandingan Sony WH-1000XM6 VS Sennheiser Momentum 4 VS Bose QuietComfort Ultra",
+      "image": "sony-wh-1000xm6-2025-12.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WH-1000XM6 (2025-12)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WH-1000XM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm",
+      "affiliateLinks": [
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WH-1000XM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p1",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p1"
+        },
+        {
+          "label": "Sennheiser Momentum 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSennheiser%2520Momentum%25204&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p2",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p2"
+        },
+        {
+          "label": "Bose QuietComfort Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBose%2520QuietComfort%2520Ultra&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p3",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p3"
+        }
+      ],
+      "subId": "webapp_kitabaudio_headphone_sonywh1000xm",
+      "tldr": "Sony WH-1000XM6 hadir sebagai headphone wireless premium terbaik dengan ANC superior dan mikrofon jernih. Dibanderol sekitar Rp6,8 juta, sangat layak untuk komuter.",
+      "highlights": [
+        "Perbandingan langsung the big three headphone wireless premium di pasaran",
+        "Sony WH-1000XM6 unggul telak pada sektor Active Noise Cancelling dan mikrofon",
+        "Sennheiser Momentum 4 menawarkan daya tahan baterai masif hingga 60 jam",
+        "Bose QuietComfort Ultra memiliki kenyamanan earcup dalam namun rawan swivel error",
+        "Sony menyediakan 10-band EQ untuk kustomisasi tonal suara yang sangat presisi"
+      ],
+      "pros": [
+        "Kualitas Active Noise Cancelling terbaik di kelasnya",
+        "Performa mikrofon sangat jernih dan diandalkan di luar ruangan",
+        "Kustomisasi suara sangat luas berkat 10-band EQ aplikasi"
+      ],
+      "cons": [
+        "Harga resmi tergolong tinggi di kisaran tujuh jutaan",
+        "Soundstage terasa sedikit lebih sempit dibanding kompetitor"
+      ],
+      "buyIf": "Anda mencari headphone wireless premium dengan ANC paling kedap, mikrofon jernih, dan kustomisasi equalizer yang detail.",
+      "skipIf": "Anda mengutamakan soundstage yang sangat luas ala Sennheiser atau kenyamanan earcup mendalam ala Bose.",
+      "specs": {
+        "Baterai": "Hingga 30 jam dengan ANC aktif",
+        "Codec": "LDAC, AAC, SBC",
+        "Konektivitas": "Bluetooth dan Jack 3.5mm",
+        "Mikrofon": "Enhanced capsule mic dengan noise reduction"
       },
       "featured": false,
       "status": "publish"
