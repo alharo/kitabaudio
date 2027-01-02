@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T10:30:00.715Z",
-  "lastResult": "published:tozo-aerosound-nc9",
+  "lastRunAt": "2027-01-02T11:30:06.871Z",
+  "lastResult": "published:earfun-wave-life",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -83,11 +83,45 @@
     "oFuPk3Q6yrQ",
     "y3gao1TeQc8",
     "IpZL_yXIoMc",
-    "n9Z0M9HEi_A"
+    "n9Z0M9HEi_A",
+    "ZYrocvPUEf0"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T11:30:06.871Z",
+      "trigger": "cron",
+      "runId": "53291068467",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "earfun-wave-life",
+          "productName": "Earfun Wave Life",
+          "videoId": "ZYrocvPUEf0",
+          "videoDate": "2025-04-29",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "_WNmZS7Z1TM",
+          "title": "KING KZ Telah Kembali! 100ribuan Aja - KZ Saga Balanced",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "0xPdVyu0218",
+          "title": "Apa itu Lossless Audio dan Hi Res? Penjelasan Awam",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-02T10:30:00.715Z",
       "trigger": "cron",
@@ -1313,28 +1347,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T09:31:04.825Z",
-      "trigger": "cron",
-      "runId": "52939882163",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "fiio-eh13",
-          "productName": "Fiio EH13",
-          "videoId": "ObVmPvw64wU",
-          "videoDate": "2026-07-03",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2421,11 +2433,11 @@
     {
       "videoId": "ZYrocvPUEf0",
       "title": "Earfun Wave Life - Headphone 600ribu Basshead!",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-04-29",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 884,
-      "description": ""
+      "description": "Earfun Wave Life - Headphone 600ribu Basshead!\nReview + Compare -  Headphone Bluetooth Earfun Wave Life, Earfun Wave Pro, Edifier W800bt Pro, dan Soundpeats Space Pro\n\nShopee:\nWave Life: https://s.shopee.co.id/7AQcqTfhJx\nWave Pro: https://s.shopee.co.id/xSJK65yx\n\nTiktokShop:\nWave Life: https://vt.tokopedia.com/t/ZSheWaPKw/\nWave Pro: https://vt.tokopedia.com/t/ZSheWN1MY/\n\nTokped:\nWave Life: https://tk.tokopedia.com/ZSkFVtrcK/\nWave Pro: https://tk.tokopedia.com/ZSkFVcVLM/\n\nUntuk custom EQ menyusul yah! Mudah-mudahan tim earfun bisa masukin EQ gw juga langsung ke aplikasi buat seri ini. \n\nTIER LIST SUBJEKTIF \nKITAB AUDIO: https://bit.ly/kitabaudio\n\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:23 - Disclaimer, Kitab, Support!\n0:51 - Build & Fit\n3:08  - Latency, Codec\n3:28 - Noice Cancellation & Transparency\n4:42 - Sound Quality \n6:38 - VS Edifier & Soundpeats\n8:03 - VS Earfun Wave Pro\n9:03 - App Run Thru\n10:15 - Type C Mode\n11:43 - Mic Test\n13:08 - Rekomendasi, Ekspektasi, Kesimpulan\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi  #iem #tinhifi #twsmurah #tws #truthear #earphones #wirelessheadphones #bluetoothspeaker #headphonemurah #headphonebluetooth #bluetoothheadphones #edifier #earfun"
     },
     {
       "videoId": "Sx2eHxsy4cw",
@@ -3253,6 +3265,18 @@
       "title": "DAC 500ribu - 1 Jutaan dari Akliam",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T07:29:37.176Z"
+    },
+    {
+      "videoId": "_WNmZS7Z1TM",
+      "title": "KING KZ Telah Kembali! 100ribuan Aja - KZ Saga Balanced",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T11:30:01.547Z"
+    },
+    {
+      "videoId": "0xPdVyu0218",
+      "title": "Apa itu Lossless Audio dan Hi Res? Penjelasan Awam",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T11:30:01.547Z"
     }
   ]
 }

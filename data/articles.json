@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T10:30:03.575Z",
+  "lastSyncedAt": "2027-01-02T11:30:10.107Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 78,
+  "totalArticles": 79,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5497,6 +5497,76 @@
         "Fitur Unggulan": "Active Noise Cancellation (ANC), Transparency Mode, Low Latency",
         "Konektivitas": "Wireless Bluetooth",
         "Aplikasi": "Tozo App (EQ & Touch Control Customization)"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-wave-life",
+      "title": "Review Earfun Wave Life: Headphone 600 Ribuan Basshead",
+      "productName": "Earfun Wave Life",
+      "brand": "Earfun",
+      "category": "headphone",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 8,
+      "verdictBadge": "Layak Dipertimbangkan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-04-29",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZYrocvPUEf0",
+      "youtubeTitle": "Earfun Wave Life - Headphone 600ribu Basshead!",
+      "image": "earfun-wave-life.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Wave Life",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F24843131282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwaveli",
+      "affiliateLinks": [
+        {
+          "label": "Earfun Wave Life",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F24843131282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwaveli_p1",
+          "subId": "webapp_kitabaudio_headphone_earfunwaveli_p1"
+        },
+        {
+          "label": "Earfun Wave Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F27501674934&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwaveli_p2",
+          "subId": "webapp_kitabaudio_headphone_earfunwaveli_p2"
+        },
+        {
+          "label": "Edifier W800BT Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DEdifier%2520W800BT%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwaveli_p3",
+          "subId": "webapp_kitabaudio_headphone_earfunwaveli_p3"
+        },
+        {
+          "label": "Soundpeats Space Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundpeats%2520Space%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwaveli_p4",
+          "subId": "webapp_kitabaudio_headphone_earfunwaveli_p4"
+        }
+      ],
+      "subId": "webapp_kitabaudio_headphone_earfunwaveli",
+      "tldr": "Earfun Wave Life adalah headphone wireless seharga 600 ribuan dengan karakter basshead, fitur ANC lumayan, dan fitting yang sangat nyaman di kepala.",
+      "highlights": [
+        "Dilengkapi dengan fitur ANC yang memadai dan isolasi pasif yang baik di kelas harganya",
+        "Menawarkan tuning suara basshead dengan sub-bass yang dalam dan bertenaga",
+        "Desain dapat dilipat dengan build quality kokoh serta bantalan telinga yang nyaman",
+        "Mendukung mode kabel Type-C meski masih memiliki sedikit catatan tonal",
+        "Daya tahan baterai mencapai hingga 60 jam untuk penggunaan normal"
+      ],
+      "pros": [
+        "Fitting sangat lebar dan nyaman tanpa tekanan berlebih di kepala",
+        "Bass mendalam dan fun untuk penikmat musik bass-heavy",
+        "Sudah mendukung aplikasi pendukung dengan EQ kustom dan koneksi ganda"
+      ],
+      "cons": [
+        "Suara pada mode kabel Type-C terasa sedikit jomplang dan bass menjadi lebih tebal",
+        "Performa transparansi mode masih tergolong biasa saja"
+      ],
+      "buyIf": "Kamu mencari headphone wireless budget dengan karakter suara bass-heavy yang bertenaga serta kenyamanan ekstra.",
+      "skipIf": "Kamu sangat mengandalkan penggunaan mode kabel Type-C yang akurat atau membutuhkan kejernihan transparan yang natural.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Codec": "AAC",
+        "Battery Life": "Up to 60 hours (ANC off), 37 hours (ANC on)",
+        "Latency": "55 ms low latency mode",
+        "Connectivity": "Bluetooth, USB Type-C Audio"
       },
       "featured": false,
       "status": "publish"
