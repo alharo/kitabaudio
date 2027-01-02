@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T12:29:52.516Z",
+  "lastSyncedAt": "2027-01-02T13:30:09.871Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 80,
+  "totalArticles": 81,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5632,6 +5632,143 @@
         "Bluetooth Codec": "AAC, SBC",
         "Game Mode Latency": "60 ms",
         "Wired Mode": "USB Type-C"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-air-pro-4",
+      "title": "Rekomendasi TWS Terbaik 100 Ribu hingga 1 Juta Rupiah",
+      "productName": "Earfun Air Pro 4",
+      "brand": "Earfun",
+      "category": "tws",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 9.2,
+      "verdictBadge": "Pilihan Utama",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-03-27",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ucCPiEmTsrA",
+      "youtubeTitle": "TWS 100 ribu hingga 1 juta - Edisi LEBARAN, alias Q1 2025",
+      "image": "earfun-air-pro-4.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Air Pro 4",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro",
+      "affiliateLinks": [
+        {
+          "label": "0:56 - Soundcore K20i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F259907194%2F29815917036&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p1",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p1"
+        },
+        {
+          "label": "2:54 - Soundcore R50i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F259907194%2F18615407268&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p2",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p2"
+        },
+        {
+          "label": "3:19 - Soundpeats T3 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F29964393088&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p3",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p3"
+        },
+        {
+          "label": "3:45 - Earfun Air Life",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25186475407&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p4",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p4"
+        },
+        {
+          "label": "15:16 - Soundcore P40i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1015237501%2F25421725165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p5",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p5"
+        },
+        {
+          "label": "5:05 - Soundpeats Clear",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F221882037%2F24713209837&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p6",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p6"
+        },
+        {
+          "label": "5:52 - Tozo Aerosound 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F28719134990&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p7",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p7"
+        },
+        {
+          "label": "6:42 - Tozo A3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F25966614396&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p8",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p8"
+        },
+        {
+          "label": "8:48 - Moondrop Space Travel",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F18282321027&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p9",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p9"
+        },
+        {
+          "label": "Earfun Air Pro 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p10",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p10"
+        },
+        {
+          "label": "10:53 - Soundpeats Engine 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F27006447948&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p11",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p11"
+        },
+        {
+          "label": "11:36 - Sony WF-C510",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F29416714930&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p12",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p12"
+        },
+        {
+          "label": "Soundpeats Air 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F28111026607&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p13",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p13"
+        },
+        {
+          "label": "Redmi Buds 6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1136776146%2F29125294002&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p14",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p14"
+        },
+        {
+          "label": "Xiaomi Buds 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F27327961274&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p15",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p15"
+        },
+        {
+          "label": "10:03 - Earfun Air 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25828052820&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p16",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p16"
+        },
+        {
+          "label": "12:50 - JBL Wave Beam",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F27264984650&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p17",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p17"
+        },
+        {
+          "label": "14:18 - Earfun Free Pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F23061433006&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p18",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p18"
+        }
+      ],
+      "subId": "webapp_kitabaudio_tws_earfunairpro",
+      "tldr": "Rekomendasi TWS lengkap dari harga 100 ribuan hingga 1 jutaan terbaik untuk Lebaran, mulai dari model half-in-ear hingga active noise cancellation.",
+      "highlights": [
+        "Membahas puluhan pilihan TWS dari budget 100 ribuan hingga 1 jutaan",
+        "Tersedia opsi half-in-ear dan model dengan ear-tips karet",
+        "Panduan pengaturan equalizer (EQ) untuk memaksimalkan kualitas suara",
+        "Uji performa mikrofon dan fitur pembatalan bising (ANC)",
+        "Kurasi tier list TWS untuk berbagai kebutuhan dan selera musik"
+      ],
+      "pros": [
+        "Pilihan produk sangat beragam dari berbagai rentang harga",
+        "Dilengkapi panduan custom EQ untuk memperbaiki karakter suara",
+        "Pembahasan jujur mencakup kelebihan dan kekurangan tiap seri"
+      ],
+      "cons": [
+        "Beberapa model budget memiliki daya tahan baterai atau driver yang kurang optimal",
+        "Sebagian TWS murah memiliki mikrofon yang mudah distorsi pada volume tinggi"
+      ],
+      "buyIf": "Kamu sedang mencari TWS yang sesuai dengan budget mulai dari 100 ribuan hingga 1 jutaan untuk menemani liburan atau Lebaran.",
+      "skipIf": "Kamu sudah memiliki TWS flagship atau tidak membutuhkan perangkat audio nirkabel tambahan.",
+      "specs": {
+        "rentang_harga": "Rp100.000 - Rp1.000.000",
+        "kategori": "TWS & Wireless Earbuds"
       },
       "featured": false,
       "status": "publish"

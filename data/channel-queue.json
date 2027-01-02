@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T12:29:49.269Z",
-  "lastResult": "published:edifier-wh700nb-pro",
+  "lastRunAt": "2027-01-02T13:30:07.686Z",
+  "lastResult": "published:earfun-air-pro-4",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -85,11 +85,45 @@
     "IpZL_yXIoMc",
     "n9Z0M9HEi_A",
     "ZYrocvPUEf0",
-    "9y3q2iYVo4w"
+    "9y3q2iYVo4w",
+    "ucCPiEmTsrA"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T13:30:07.686Z",
+      "trigger": "cron",
+      "runId": "53303993109",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "earfun-air-pro-4",
+          "productName": "Earfun Air Pro 4",
+          "videoId": "ucCPiEmTsrA",
+          "videoDate": "2025-03-27",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Q9_MrC8KlvI",
+          "title": "Truthear Zero Blue 2 Yakin Bisa Lebih Bagus dari yang Merah?",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "tqDsPNNbAHU",
+          "title": "Apa Perlu Music Player Murah? - Fiio JM21",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-02T12:29:49.269Z",
       "trigger": "cron",
@@ -1331,34 +1365,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T11:29:47.394Z",
-      "trigger": "cron",
-      "runId": "52956545362",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "gk-streak",
-          "productName": "GK Streak",
-          "videoId": "i0QNVdEXJ68",
-          "videoDate": "2026-05-26",
-          "category": "iem",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "mXrHxbBLLDA",
-          "title": "Speaker Bookshelf Bagus 2026 - Polytron Audivo PHS 5B",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2499,11 +2505,11 @@
     {
       "videoId": "ucCPiEmTsrA",
       "title": "TWS 100 ribu hingga 1 juta - Edisi LEBARAN, alias Q1 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-03-27",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1302,
-      "description": ""
+      "description": "TWS 100 ribu hingga 1 juta - Edisi LEBARAN, alias Q1 2025\nBantu checkout pakai link di video langsung, jangan diwishlist atau via Kitab Audio\n\nTiktokShop (shopee scroll ke bawah) :\nSoundcore K20i - https://vt.tokopedia.com/t/ZSrPCjHeS/\nSoundcore R50i - https://vt.tokopedia.com/t/ZSrPCepEq/\nSoundpeats T3 Pro - https://vt.tokopedia.com/t/ZSrPCUNay/\nEarfun Air Life - https://vt.tokopedia.com/t/ZSrPCRSyK/\nSoundcore R50i NC - https://vt.tokopedia.com/t/ZSrPCjxGe/\nSoundpeats Clear - https://vt.tokopedia.com/t/ZSrPCkpqM/\nTozo Aerosound 3 - https://vt.tokopedia.com/t/ZSrPCgYyM/\nTozo A3 - https://vt.tokopedia.com/t/ZSrPVFgLR/\nMoondrop Space Travel - https://vt.tokopedia.com/t/ZSrPVeEVo/\nEarfun Air 2 - https://vt.tokopedia.com/t/ZSrPVkcMA/\nSoundpeats Engine 4 - https://vt.tokopedia.com/t/ZSrPV5NSV/\nSony WF-C510 - https://vt.tokopedia.com/t/ZSrPVHTfS/\nJBL Wave Beam - https://vt.tokopedia.com/t/ZSrPV98HS/\nEarfun Free Pro 3 - https://vt.tokopedia.com/t/ZSrPVr9W6/\nSoundcore P40i - https://vt.tokopedia.com/t/ZSrPVbRMS/\nHuawei Freebuds 6i - https://vt.tokopedia.com/t/ZSrPV5ksU/\nSoundpeats Air 5 - https://s.shopee.co.id/9zjz5oeZ62 \nSoundcore Liberty 4 NC - https://vt.tokopedia.com/t/ZSrPVcWEr/\nRedmi Buds 6 Pro - https://s.shopee.co.id/AKMpV932RR \nXiaomi Buds 5 - https://s.shopee.co.id/7V2e7yi5cz\nEarfun Air Pro 4 - https://s.shopee.co.id/7KjDviLJ8I | https://s.shopee.co.id/4q3FsHcx35\n\nTier List Kitab Audio: https://bit.ly/kitabaudio\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nDisclaimer:  Rekomendasi bersifat subjektif , bukan paling audio, bukan si paling audiophile or si paling pro, hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria. Jika tidak suka tidak perlu dishare kemana2\n\nJika lebih tahu, lebih paham punya rekomendasio sendiri silakan rekam sendiri youtubenya dan bikin share tier list sendiri. \nini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya. Sehingga tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\n0:00 - Intro\n0:23 - Disclaimer + Support\n0:56 - Soundcore K20i - https://s.shopee.co.id/4L5cKRfQJN\n2:54 - Soundcore R50i - https://s.shopee.co.id/4AmC8BReBM\n3:19 - Soundpeats T3 Pro - https://s.shopee.co.id/2B17kWdo42\n3:45 - Earfun Air Life - https://s.shopee.co.id/8AIKtZcYmY\n4:16 - Soundcore R50i NC - https://s.shopee.co.id/LZTZCNN04\n5:05 - Soundpeats Clear - https://s.shopee.co.id/10pAMTb0or\n5:52 - Tozo Aerosound 3 - https://s.shopee.co.id/1VlQxR2xep\n6:42 - Tozo A3 - https://s.shopee.co.id/9pQYslSQv3\n8:48 - Moondrop Space Travel - https://s.shopee.co.id/8pY1gwehjG\n10:03 - Earfun Air 2 - https://s.shopee.co.id/9KUIHsTb6W\n10:53 - Soundpeats Engine 4 - https://s.shopee.co.id/1B8aYuNrjQ\n11:36 - Sony WF-C510 - https://s.shopee.co.id/1LS0lNJbUp\n12:50 - JBL Wave Beam - https://s.shopee.co.id/50LJ89vdMx\n14:18 - Earfun Free Pro 3 - https://s.shopee.co.id/9f78h7hRRI\n15:16 - Soundcore P40i - https://s.shopee.co.id/8pY1hbxL9d\n16:14 - Huawei Freebuds 6i - https://s.shopee.co.id/VstmJszSc\n16:38 - Soundpeats Air 5 - https://s.shopee.co.id/9zjz5oeZ62\n17:27 - Soundcore Liberty 4 NC - https://s.shopee.co.id/3LD59aP7uy\n18:06 - Redmi Buds 6 Pro - https://s.shopee.co.id/AKMpV932RR\n18:52 - Xiaomi Buds 5 - https://s.shopee.co.id/7V2e7yi5cz\n19:34 - Earfun Air Pro 4 - https://s.shopee.co.id/7KjDviLJ8I | https://s.shopee.co.id/7KjDviLJ8I\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem #tws"
     },
     {
       "videoId": "gnah6nE3yPQ",
@@ -3301,6 +3307,18 @@
       "title": "Ziigaat Odyssey Lawan Juzear 61t & EPZ P50 - Persaingan Ketat IEM 3 Juta",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T12:29:39.403Z"
+    },
+    {
+      "videoId": "Q9_MrC8KlvI",
+      "title": "Truthear Zero Blue 2 Yakin Bisa Lebih Bagus dari yang Merah?",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T13:29:36.902Z"
+    },
+    {
+      "videoId": "tqDsPNNbAHU",
+      "title": "Apa Perlu Music Player Murah? - Fiio JM21",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T13:29:36.903Z"
     }
   ]
 }
