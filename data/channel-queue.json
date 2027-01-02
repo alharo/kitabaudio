@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T09:30:10.714Z",
-  "lastResult": "published:soundcore-liberty-5",
+  "lastRunAt": "2027-01-02T10:30:00.715Z",
+  "lastResult": "published:tozo-aerosound-nc9",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -82,11 +82,34 @@
     "fXH5t9FNRVU",
     "oFuPk3Q6yrQ",
     "y3gao1TeQc8",
-    "IpZL_yXIoMc"
+    "IpZL_yXIoMc",
+    "n9Z0M9HEi_A"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T10:30:00.715Z",
+      "trigger": "cron",
+      "runId": "53284792813",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "tozo-aerosound-nc9",
+          "productName": "Tozo Aerosound NC9",
+          "videoId": "n9Z0M9HEi_A",
+          "videoDate": "2025-05-16",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T09:30:10.714Z",
       "trigger": "cron",
@@ -1312,28 +1335,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T08:30:02.172Z",
-      "trigger": "cron",
-      "runId": "52931611453",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "soundcore-liberty-5-pro-max",
-          "productName": "Soundcore Liberty 5 Pro Max",
-          "videoId": "f_ef2eD1pfk",
-          "videoDate": "2026-06-16",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2393,11 +2394,11 @@
     {
       "videoId": "n9Z0M9HEi_A",
       "title": "TWS 400 Ribu Bentuk Kacang ANC OK - Tozo Aerosound NC9",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-05-16",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 854,
-      "description": ""
+      "description": "TWS 400 Ribu Bentuk Kacang ANC OK - Tozo Aerosound NC9\n\nShopee: https://s.shopee.co.id/7V3xUjBSuA\nTiktok: https://vt.tokopedia.com/t/ZShqV9887/\nTokped: https://tk.tokopedia.com/ZSkFV5pHU/\n\nSetelah sukses masuk rekomendasi Fernanda Gunsan melalui Aersound 3, Kali ini Tozo kirim saya untuk review lagi TWS mereka yang berbentuk kacang, namanya Tozo Aersound NC9. Tonton review lengkapnya di video ini sebagai pertimbangan anda untuk membeli TWS.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nTier List Kitab Audio: https://bit.ly/kitabaudio\nFrequency Response Graph: https://squig.link/lab/fernandagunsan/\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:23 - Disclaimer\n0:47 - Build, Fit, Battery\n1:47 - ANC & Transparency\n3:43 - Sound Quality + FR Graph\n6:08 - Song Test\n7:09 - Volume Mendengarkan\n7:46 - App Run Thru + EQ \n9:14 - VS Tozo Aersound 3, Earfun Air 2, Soundpeats Clear\n11:32 - Mic test\n12:26 - Rekomendasi, Ekspektasi, Konklusi\n\n\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #earfun #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones #soundcore"
     },
     {
       "videoId": "_WNmZS7Z1TM",
