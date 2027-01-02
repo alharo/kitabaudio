@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T02:29:47.737Z",
+  "lastSyncedAt": "2027-01-02T03:20:28.436Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -46,6 +46,7 @@
       "image": "rekomendasi-iem-2026-favoritku.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Rekomendasi IEM 2026 Favoritku",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DIEM&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_rekomendasii",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_iem_rekomendasii",
       "tldr": "Rekomendasi IEM 2026 Favorit Fernanda Gunsan. Pilihan sangat subjektif based on Gunsan Fun JM1 target. Mencari yang tuningnya paling close dan mudah di EQ ke target tersebut di berbagai rentang harga mulai dari 100ribu hingga 6 juta. Konten dibuat untuk follow",
       "highlights": [
@@ -93,6 +94,7 @@
       "image": "rekomendasi-dongle-dac-dengan-eq-2026.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Rekomendasi Dongle DAC Dengan EQ 2026",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DDongle%2520DAC%2520EQ&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_rekomendasid",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_dacamp_rekomendasid",
       "tldr": "Rekomendasi Dongle DAC Dengan EQ 2026 Instagram: / fernandagunsan",
       "highlights": [
@@ -140,6 +142,7 @@
       "image": "polytron-phs-6m2-speaker-akhir-tahun-2026-dan-subwoofer-psw-10a1.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Polytron PHS 6M2 Speaker Akhir Tahun 2026 dan Subwoofer PSW 10A1",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPolytron%2520PHS%25206M2%2520Speaker&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_polytronphs6",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_speakermic_polytronphs6",
       "tldr": "Speaker Bookshelf Polytron PHS Audivo Mozart 6M2 dengan Subwoofer PSW 10A1 Murah Bagus 2026 - kita compare dengan Polytron Audivo PHS 5B vs edifier r1280dbs dan Edifier T5 Instagram: / fernandagunsan",
       "highlights": [
@@ -187,6 +190,7 @@
       "image": "soundcore-v20i.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore V20i",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundcore%2520V20i&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorev20",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_soundcorev20",
       "tldr": "Soundcore V20i adalah TWS Open Ear dengan harga terjangkau di kisaran 700 ribuan, pas untuk olahraga ringan dan penggunaan harian.",
       "highlights": [
@@ -232,6 +236,7 @@
       "image": "vivo-x500-pro-max.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X500 Pro Max",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X500%2520Pro%2520Max&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_vivox500prom",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_vivox500prom",
       "tldr": "vivo X500 Pro Max menawarkan kemampuan telefoto dan lensa Zeiss yang mengalahkan iPhone 18 Pro untuk kebutuhan fancam konser.",
       "highlights": [
@@ -278,7 +283,34 @@
       "youtubeTitle": "Sony MDR-3R vs Koss vs Moondrop vs Snowsky vs Fiio",
       "image": "sony-mdr-3r.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony MDR-3R",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520MDR-3R&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F51571839013&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r",
+      "affiliateLinks": [
+        {
+          "label": "Koss KPH40",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DKoss%2520KPH40&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r_p1",
+          "subId": "webapp_kitabaudio_headphone_sonymdr3r_p1"
+        },
+        {
+          "label": "Moondrop old fashion",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMoondrop%2520old%2520fashion&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r_p2",
+          "subId": "webapp_kitabaudio_headphone_sonymdr3r_p2"
+        },
+        {
+          "label": "Sony MDR",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F51571839013&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r_p3",
+          "subId": "webapp_kitabaudio_headphone_sonymdr3r_p3"
+        },
+        {
+          "label": "Fiio EH11",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F53005613387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r_p4",
+          "subId": "webapp_kitabaudio_headphone_sonymdr3r_p4"
+        },
+        {
+          "label": "Snowsky Wind Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F49462158569&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3r_p5",
+          "subId": "webapp_kitabaudio_headphone_sonymdr3r_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_sonymdr3r",
       "tldr": "Sony MDR-3R adalah headphone on-ear retro yang sangat viral dan cocok untuk anak skena, meski kualitas suaranya minim bass dan di bawah ekspektasi audiophile.",
       "highlights": [
@@ -328,6 +360,7 @@
       "image": "sony-mdr-3r-h29m.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony MDR 3R",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520MDR%25203R&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonymdr3rh29",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_headphone_sonymdr3rh29",
       "tldr": "Sony MDR 3R adalah headphone retro bergaya Walkman 70-an berkoneksi USB-C dengan suara neutral warm. Dibanderol di bawah 1 juta Rupiah, sangat layak dibeli para kolektor dan penggemar gaya vintage.",
       "highlights": [
@@ -376,6 +409,7 @@
       "image": "vivo-x500-pro-max-2026-12.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X500 Pro Max (2026-12)",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X500%2520Pro%2520Max&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_vivox500prom",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_dacamp_vivox500prom",
       "tldr": "vivo X500 Pro Max menawarkan kualitas kamera kelas atas dengan simulasi film unik dan sensor Lovic, sangat cocok untuk penggemar mobile photography dan videografi.",
       "highlights": [
@@ -425,6 +459,108 @@
       "image": "earfun-wave-pro-x.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: EarFun Wave Pro X",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F48769235674&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr",
+      "affiliateLinks": [
+        {
+          "label": "Tozo H100",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F40150811789&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p1",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p1"
+        },
+        {
+          "label": "Sony WH-CH530",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F53567668764&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p2",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p2"
+        },
+        {
+          "label": "FiiO EH11",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F53005613387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p3",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p3"
+        },
+        {
+          "label": "TOZO H20",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F55251763809&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p4",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p4"
+        },
+        {
+          "label": "EarFun Tune Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p5",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p5"
+        },
+        {
+          "label": "ROSESELSA Cambrian HR2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F25797320544&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p6",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p6"
+        },
+        {
+          "label": "FiiO EH13",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F57259299044&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p7",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p7"
+        },
+        {
+          "label": "Tanchjim Rita",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F48404206655&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p8",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p8"
+        },
+        {
+          "label": "Sony WH-CH730N",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F51417668822&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p9",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p9"
+        },
+        {
+          "label": "Lenovo Idea Tab",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1748558956%2F54363909405&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p10",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p10"
+        },
+        {
+          "label": "EarFun Wave Pro X",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F48769235674&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p11",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p11"
+        },
+        {
+          "label": "Soundcore Space 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F43732335708&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p12",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p12"
+        },
+        {
+          "label": "Sony WH-1000XM4C",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F54569444243&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p13",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p13"
+        },
+        {
+          "label": "Bose QuietComfort",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23858121922&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p14",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p14"
+        },
+        {
+          "label": "Sony WH 1000XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F15680378387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p15",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p15"
+        },
+        {
+          "label": "Sony Wh-1000xm6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p16",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p16"
+        },
+        {
+          "label": "Bose QuietComfort Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F24301994039&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p17",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p17"
+        },
+        {
+          "label": "JBL Tour One M3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F49469333173&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p18",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p18"
+        },
+        {
+          "label": "SENNHEISER Momentum 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F56112410947&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p19",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p19"
+        },
+        {
+          "label": "Sennheiser Hdb 630",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F52402193973&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p20",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p20"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_earfunwavepr",
       "tldr": "EarFun Wave Pro X menawarkan kenyamanan earpads lebar, baterai awet hingga 90 jam, dan kualitas suara mewah dengan harga terjangkau.",
       "highlights": [
@@ -473,6 +609,7 @@
       "image": "qcy-melobuds-n20-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: QCY Melobuds N20 Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DQCY%2520Melobuds%2520N20%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_qcymelobudsn",
       "tldr": "QCY Melobuds N20 Pro adalah TWS seharga 250 ribuan yang sangat worth it berkat fitur parametrik EQ, codec LDAC, ANC lumayan, dan daya tahan baterai hingga 40 jam.",
       "highlights": [
@@ -519,6 +656,103 @@
       "image": "qcy-melobuds-n20-pro-2026-12.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: QCY MeloBuds N20 Pro (2026-12)",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1869196263%2F51614970811&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn",
+      "affiliateLinks": [
+        {
+          "label": "OPPO Enco Buds3s",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F47916933051&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p1",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p1"
+        },
+        {
+          "label": "soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F28241774121&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p2",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p2"
+        },
+        {
+          "label": "QCY MeloBuds N20 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1869196263%2F51614970811&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p3",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p3"
+        },
+        {
+          "label": "HUAWEI FreeBuds SE 5 MAX",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F55119958261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p4",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p4"
+        },
+        {
+          "label": "Baseus Bass BP1 Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1436458251%2F44614345120&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p5",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p5"
+        },
+        {
+          "label": "Moondrop Space Travel 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F41007151796&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p6",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p6"
+        },
+        {
+          "label": "ROSESELSA Ceramics MK2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F40622763699&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p7",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p7"
+        },
+        {
+          "label": "ROSESELSA Ceramics Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F40684102369&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p8",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p8"
+        },
+        {
+          "label": "Samsung Galaxy Buds Core",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F28241641345&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p9",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p9"
+        },
+        {
+          "label": "EarFun Air Pro 4i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p10",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p10"
+        },
+        {
+          "label": "ROSESELSA EarFeel i7",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F45019735452&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p11",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p11"
+        },
+        {
+          "label": "TOZO Aerosound Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F24716627498&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p12",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p12"
+        },
+        {
+          "label": "Moondrop PUDDING",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F45962799458&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p13",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p13"
+        },
+        {
+          "label": "Sony Wf-c710n",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F25842905676&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p14",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p14"
+        },
+        {
+          "label": "TOZO Aerosound6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F49151793629&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p15",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p15"
+        },
+        {
+          "label": "SoundPEATS H3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F40956450291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p16",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p16"
+        },
+        {
+          "label": "EarFun Air Pro 4+",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p17",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p17"
+        },
+        {
+          "label": "MCDODO Charger",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F426850499%2F53567677808&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p18",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p18"
+        },
+        {
+          "label": "ONPRIME UNILINK Kabel",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F426850499%2F41979655191&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_qcymelobudsn_p19",
+          "subId": "webapp_kitabaudio_tws_qcymelobudsn_p19"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_qcymelobudsn",
       "tldr": "QCY MeloBuds N20 Pro adalah pilihan TWS terbaik di kelas harga Rp300 ribuan dengan dukungan parametrik EQ dan kualitas driver yang sangat memuaskan.",
       "highlights": [
@@ -567,6 +801,33 @@
       "image": "aune-ar3000.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Aune AR3000",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAune%2520AR3000&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000",
+      "affiliateLinks": [
+        {
+          "label": "Aune AR3000",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DAune%2520AR3000&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000_p1",
+          "subId": "webapp_kitabaudio_headphone_aunear3000_p1"
+        },
+        {
+          "label": "Sennheiser HD 650",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F3690139560&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000_p2",
+          "subId": "webapp_kitabaudio_headphone_aunear3000_p2"
+        },
+        {
+          "label": "Topping DX1 MK2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F51962401608&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000_p3",
+          "subId": "webapp_kitabaudio_headphone_aunear3000_p3"
+        },
+        {
+          "label": "FiiO Jade Audio GIGAS1",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F49914470055&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000_p4",
+          "subId": "webapp_kitabaudio_headphone_aunear3000_p4"
+        },
+        {
+          "label": "HiFiman EDITION XV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43862249682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_aunear3000_p5",
+          "subId": "webapp_kitabaudio_headphone_aunear3000_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_aunear3000",
       "tldr": "Aune AR3000 adalah headphone open-back dinamis dengan harga sekitar Rp3,8 juta yang menawarkan tonal natural dan nilai terbaik di bawah Rp10 juta.",
       "highlights": [
@@ -615,6 +876,7 @@
       "image": "oppo-find-x10.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Oppo Find X10",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOppo%2520Find%2520X10&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_oppofindx10",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_speakermic_oppofindx10",
       "tldr": "Oppo Find X10 menawarkan kamera kelas flagship yang matang dan kontras menarik, cocok untuk pengguna yang ingin beralih dari iPhone dengan estimasi harga 14 juta Rupiah.",
       "highlights": [
@@ -661,6 +923,7 @@
       "image": "vivo-v80.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Vivo V80",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DVivo%2520V80&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_vivov80",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_dacamp_vivov80",
       "tldr": "Vivo V80 menawarkan audio bit-perfect lossless dan kamera mumpuni di bawah 10 juta rupiah. Sangat cocok untuk audiophile dan content creator.",
       "highlights": [
@@ -709,6 +972,38 @@
       "image": "huawei-freebuds-se-5-max.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeBuds SE 5 Max",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F55119958261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "affiliateLinks": [
+        {
+          "label": "Huawei FreeBuds SE 5 Max",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F55119958261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p1",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p1"
+        },
+        {
+          "label": "Oppo Enco Buds 3s",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F47916933051&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p2",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p2"
+        },
+        {
+          "label": "Baseus BP1 Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1436458251%2F44614345120&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p3",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p3"
+        },
+        {
+          "label": "Soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p4",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p4"
+        },
+        {
+          "label": "Moondrop Space Travel 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F41007151796&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p5",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p5"
+        },
+        {
+          "label": "Earfun Air Pro 4i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p6",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_huaweifreebu",
       "tldr": "Huawei FreeBuds SE 5 Max adalah TWS budget terbaik di kisaran 300 ribuan dengan baterai awet, fitur multipoint, dan tonal suara rapi.",
       "highlights": [
@@ -756,6 +1051,48 @@
       "image": "sony-wh-1000xm4c.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WH-1000XM4C",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F54569444243&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm",
+      "affiliateLinks": [
+        {
+          "label": "Sony WH-1000XM4C",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F54569444243&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p1",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p1"
+        },
+        {
+          "label": "XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DXM5&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p2",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p2"
+        },
+        {
+          "label": "XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DXM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p3",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p3"
+        },
+        {
+          "label": "Sony WH-1000XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F15680378387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p4",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p4"
+        },
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p5",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p5"
+        },
+        {
+          "label": "Sony WH-CH730N",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F51417668822&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p6",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p6"
+        },
+        {
+          "label": "Earfun Wave Pro x",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F48769235674&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p7",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p7"
+        },
+        {
+          "label": "Bose QuietComfort 2nd Gen",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23858121922%3Flang%3Did&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p8",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p8"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_sonywh1000xm",
       "tldr": "Sony WH-1000XM4C hadir dengan penyegaran EQ 10-band dan warna baru di kisaran harga Rp 3,5 jutaan, sangat pas untuk pekerja kantoran dan traveler.",
       "highlights": [
@@ -803,6 +1140,38 @@
       "image": "earfun-wave-pro-x-2026-11.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Wave Pro X (2026-11)",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F48769235674&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr",
+      "affiliateLinks": [
+        {
+          "label": "Earfun Wave Pro X",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F48769235674&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p1",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p1"
+        },
+        {
+          "label": "Soundcore Space 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F43732335708&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p2",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p2"
+        },
+        {
+          "label": "Sony WH-CH730N",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F51417668822&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p3",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p3"
+        },
+        {
+          "label": "Bose QuietComfort",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23858121922&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p4",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p4"
+        },
+        {
+          "label": "Sennheiser Hdb 630",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F52402193973&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p5",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p5"
+        },
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfunwavepr_p6",
+          "subId": "webapp_kitabaudio_headphone_earfunwavepr_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_earfunwavepr",
       "tldr": "Earfun Wave Pro X adalah headphone wireless kelas mid-budget seharga Rp 2 jutaan yang menawarkan ANC solid dan 10-band PEQ terbaik di kelasnya.",
       "highlights": [
@@ -852,6 +1221,23 @@
       "image": "huawei-freebuds-neo.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeBuds Neo",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F44485127504&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "affiliateLinks": [
+        {
+          "label": "Huawei Freebuds Neo",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F44485127504&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p1",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p1"
+        },
+        {
+          "label": "Earfun Air Pro 4+",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p2",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p2"
+        },
+        {
+          "label": "Tozo Aerosound 6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F49151793629&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p3",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_huaweifreebu",
       "tldr": "Huawei FreeBuds Neo hadir di kisaran harga satu jutaan rupiah menawarkan ANC solid, mikrofon jernih, dan suara natural yang cocok untuk pengguna harian.",
       "highlights": [
@@ -900,6 +1286,83 @@
       "image": "kiwi-ears-belle.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Kiwi Ears Belle",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F55102373431&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell",
+      "affiliateLinks": [
+        {
+          "label": "Kiwi Ears Chorus",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F312598062%2F41831457404&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p1",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p1"
+        },
+        {
+          "label": "Kiwi Ears Belle",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F55102373431&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p2",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p2"
+        },
+        {
+          "label": "Cadenza II",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F47208497232&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p3",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p3"
+        },
+        {
+          "label": "NiceHCK Tears",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F49356503800&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p4",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p4"
+        },
+        {
+          "label": "Cozoy D2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F46765613889&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p5",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p5"
+        },
+        {
+          "label": "Tanchjim Ola 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3012339%2F50869806855&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p6",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p6"
+        },
+        {
+          "label": "ooopusX Op.22",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F44912001795&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p7",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p7"
+        },
+        {
+          "label": "Euiu Ei - E01",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F40833437384&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p8",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p8"
+        },
+        {
+          "label": "ZiiGaat x Vivir Digital Rumba",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F52665753772&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p9",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p9"
+        },
+        {
+          "label": "INAWAKEN Dawn Ms",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F27363309133&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p10",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p10"
+        },
+        {
+          "label": "INAWAKEN Dawn Mistwood",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F55115486191&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p11",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p11"
+        },
+        {
+          "label": "KEFINE Klean SV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F43078813751&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p12",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p12"
+        },
+        {
+          "label": "Moondrop LAN 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F32842530%2F42923349677&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p13",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p13"
+        },
+        {
+          "label": "Kinera Celest SOL",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F50310666104&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p14",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p14"
+        },
+        {
+          "label": "TinHifi C3 Mk II",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F22118196756&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kiwiearsbell_p15",
+          "subId": "webapp_kitabaudio_iem_kiwiearsbell_p15"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_kiwiearsbell",
       "tldr": "Kiwi Ears Belle adalah IEM 500 ribuan yang menawarkan keseimbangan suara solid dengan koneksi praktis untuk pengguna kasual.",
       "highlights": [
@@ -946,6 +1409,28 @@
       "image": "sennheiser-momentum-true-wireless-5.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sennheiser Momentum True Wireless 5",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F52467608098&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo",
+      "affiliateLinks": [
+        {
+          "label": "Sennheiser Mtw 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F450998050%2F52467608098&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo_p1",
+          "subId": "webapp_kitabaudio_tws_sennheisermo_p1"
+        },
+        {
+          "label": "Airpods Pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F52601514685&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo_p2",
+          "subId": "webapp_kitabaudio_tws_sennheisermo_p2"
+        },
+        {
+          "label": "Sony Wf-1000xm6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo_p3",
+          "subId": "webapp_kitabaudio_tws_sennheisermo_p3"
+        },
+        {
+          "label": "Bose QuietComfort Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23261201772&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo_p4",
+          "subId": "webapp_kitabaudio_tws_sennheisermo_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_sennheisermo",
       "tldr": "TWS flagship unik yang baterainya dapat diganti sendiri. Menawarkan suara detail dan mic bagus, namun harganya cukup tinggi.",
       "highlights": [
@@ -995,6 +1480,33 @@
       "image": "bose-quietcomfort-headphone-2nd-gen.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Bose QuietComfort Headphone 2nd Gen",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23858121922&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom",
+      "affiliateLinks": [
+        {
+          "label": "Bose QuietComfort 2nd Gen",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23858121922&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p1",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p1"
+        },
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p2",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p2"
+        },
+        {
+          "label": "Bose QuietComfort Ultra 2nd Gen",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F24301994039&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p3",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p3"
+        },
+        {
+          "label": "JBL Tour One M3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F28615794%2F41009920048&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p4",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p4"
+        },
+        {
+          "label": "Sony WH-1000XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F15680378387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p5",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_bosequietcom",
       "tldr": "Bose QuietComfort 2nd Gen menawarkan kenyamanan jempolan, ANC kelas dunia, dan mode USB-C audio lossless yang sangat worth it untuk traveler.",
       "highlights": [
@@ -1043,6 +1555,7 @@
       "image": "lenovo-tab-plus-gen-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Lenovo Tab Plus Gen 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DLenovo%2520Tab%2520Plus%2520Gen%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_lenovotabplu",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_speakermic_lenovotabplu",
       "tldr": "Lenovo Tab Plus Gen 2 menawarkan kualitas audio yang sangat kencang dan jernih dibanding tablet biasa. Cocok untuk penikmat multimedia, namun cukup berat untuk dibaca.",
       "highlights": [
@@ -1092,6 +1605,33 @@
       "image": "oppo-enco-buds3s.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Oppo Enco Buds3s",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F47916933051&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds",
+      "affiliateLinks": [
+        {
+          "label": "Oppo Enco Buds3s",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F47916933051&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds_p1",
+          "subId": "webapp_kitabaudio_tws_oppoencobuds_p1"
+        },
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds_p2",
+          "subId": "webapp_kitabaudio_tws_oppoencobuds_p2"
+        },
+        {
+          "label": "Soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds_p3",
+          "subId": "webapp_kitabaudio_tws_oppoencobuds_p3"
+        },
+        {
+          "label": "Baseus BP1 Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1436458251%2F44614345120&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds_p4",
+          "subId": "webapp_kitabaudio_tws_oppoencobuds_p4"
+        },
+        {
+          "label": "Earfun Air Pro 4i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencobuds_p5",
+          "subId": "webapp_kitabaudio_tws_oppoencobuds_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_oppoencobuds",
       "tldr": "Oppo Enco Buds3s adalah TWS 300 ribuan dengan baterai sangat awet dan low latency rendah, cocok untuk pengguna yang mencari TWS harian tanpa ANC.",
       "highlights": [
@@ -1141,6 +1681,7 @@
       "image": "baseus-bp1-ultra.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Baseus BP1 Ultra",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBaseus%2520BP1%2520Ultra&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1ult",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_baseusbp1ult",
       "tldr": "Baseus BP1 Ultra adalah TWS di kisaran harga 300 ribuan dengan ANC yang membaik, namun memiliki keterbatasan pada custom EQ dan sektor treble.",
       "highlights": [
@@ -1189,6 +1730,28 @@
       "image": "earfun-clip-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Clip 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2",
+      "affiliateLinks": [
+        {
+          "label": "Earfun Clip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2_p1",
+          "subId": "webapp_kitabaudio_tws_earfunclip2_p1"
+        },
+        {
+          "label": "Soundpeats Pearl Clip Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F26123103231&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2_p2",
+          "subId": "webapp_kitabaudio_tws_earfunclip2_p2"
+        },
+        {
+          "label": "Oppo Enco Clip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F53159550282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2_p3",
+          "subId": "webapp_kitabaudio_tws_earfunclip2_p3"
+        },
+        {
+          "label": "Huawei FreeClip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F56453178388&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunclip2_p4",
+          "subId": "webapp_kitabaudio_tws_earfunclip2_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_earfunclip2",
       "tldr": "Earfun Clip 2 adalah TWS OWS berbentuk anting di bawah 1 juta rupiah yang menawarkan kenyamanan fitting, mikrofon jernih, dan aplikasi kustomisasi lengkap.",
       "highlights": [
@@ -1237,6 +1800,43 @@
       "image": "fat-frequency-sakura.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fat Frequency Sakura",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFat%2520Frequency%2520Sakura&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency",
+      "affiliateLinks": [
+        {
+          "label": "Fat Frequency Sakura",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFat%2520Frequency%2520Sakura&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p1",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p1"
+        },
+        {
+          "label": "Behringer P2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F158235298%2F5002750073&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p2",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p2"
+        },
+        {
+          "label": "Pula Pa02",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25082411182&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p3",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p3"
+        },
+        {
+          "label": "Shure Se215",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F594870187%2F23515630907&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p4",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p4"
+        },
+        {
+          "label": "Sennheiser IE 200",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F20474603152&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p5",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p5"
+        },
+        {
+          "label": "Gk-kunten",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F41426450436&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p6",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p6"
+        },
+        {
+          "label": "EPZ Q1 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25315431841&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_fatfrequency_p7",
+          "subId": "webapp_kitabaudio_iem_fatfrequency_p7"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_fatfrequency",
       "tldr": "Fat Frequency Sakura adalah IEM custom kelas atas yang digunakan oleh musisi profesional Reality Club, menawarkan detail suara luar biasa dengan harga universal mulai Rp23 juta.",
       "highlights": [
@@ -1283,7 +1883,39 @@
       "youtubeTitle": "Fiio EH13 - Headphone Bluetooth Sound Terbaik Under 1 Juta",
       "image": "fiio-eh13.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fiio EH13",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFiio%2520EH13&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F57259299044&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13",
+      "affiliateLinks": [
+        {
+          "label": "Fiio EH13",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F57259299044&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p1",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p1"
+        },
+        {
+          "label": "Earfun Tune Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p2",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p2"
+        },
+        {
+          "label": "Earfun Wave Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F27501674934&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p3",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p3"
+        },
+        {
+          "label": "Tozo H20",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F55251763809&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p4",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p4"
+        },
+        {
+          "label": "Edifier W830nb",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F26163418100&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p5",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p5"
+        },
+        {
+          "label": "Edifier W800bt pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F26410038900&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiioeh13_p6",
+          "subId": "webapp_kitabaudio_headphone_fiioeh13_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_fiioeh13",
       "tldr": "Fiio EH13 adalah headphone Bluetooth di bawah 1 juta dengan kualitas suara terbaik di kelasnya, volume sangat kencang, dan dukungan 10-band parametrik EQ.",
       "highlights": [
@@ -1334,7 +1966,109 @@
       "youtubeTitle": "Rekomendasi Produk Audio Worth It Pertengahan 2026",
       "image": "soundcore-liberty-5-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore Liberty 5 Pro",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundcore%2520Liberty%25205%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F45201183719&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "affiliateLinks": [
+        {
+          "label": "Sony IER-EX15C",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F26991612694&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p1",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p1"
+        },
+        {
+          "label": "Moondrop NICEBUDS",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F52702396680&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p2",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p2"
+        },
+        {
+          "label": "FiiO Snowsky Tiny Mini",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43718406841&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p3",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p3"
+        },
+        {
+          "label": "FiiO Snowsky SK Melody Leather Case",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43765348957&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p4",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p4"
+        },
+        {
+          "label": "EPZ TP35",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26315238733&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p5",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p5"
+        },
+        {
+          "label": "Cayin RU-9",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F40953687867&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p6",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p6"
+        },
+        {
+          "label": "Khadas Tea Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F45201183719&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p7",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p7"
+        },
+        {
+          "label": "Anker Select 4 Go",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F25235871635&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p8",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p8"
+        },
+        {
+          "label": "Eggel Home 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52784804%2F41564052174&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p9",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p9"
+        },
+        {
+          "label": "Bose SoundLink Flex 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F19828165450&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p10",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p10"
+        },
+        {
+          "label": "Tozo H100",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F40150811789&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p11",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p11"
+        },
+        {
+          "label": "FiiO EH11",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F53005613387&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p12",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p12"
+        },
+        {
+          "label": "FiiO EH13",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F57259299044&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p13",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p13"
+        },
+        {
+          "label": "EarFun Tune Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p14",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p14"
+        },
+        {
+          "label": "Moondrop Old Fashioned",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F22190186714&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p15",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p15"
+        },
+        {
+          "label": "FiiO JT1",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F24003500231&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p16",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p16"
+        },
+        {
+          "label": "Fiio JT3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F22962321845&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p17",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p17"
+        },
+        {
+          "label": "FiiO JT7",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F40726832627&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p18",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p18"
+        },
+        {
+          "label": "HiFiman EDITION XV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43862249682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p19",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p19"
+        },
+        {
+          "label": "Topping Dx5ii",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F41955810165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p20",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p20"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_soundcorelib",
       "tldr": "Soundcore Liberty 5 Pro adalah TWS terbaik di kelas harga Rp 2,6 jutaan dengan kualitas mikrofon juara, ANC sangat baik, dan suara memuaskan.",
       "highlights": [
@@ -1381,6 +2115,28 @@
       "image": "oppo-enco-clip-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Oppo Enco Clip 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F53159550282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip",
+      "affiliateLinks": [
+        {
+          "label": "Oppo Enco Clip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F13140292%2F53159550282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip_p1",
+          "subId": "webapp_kitabaudio_tws_oppoencoclip_p1"
+        },
+        {
+          "label": "Huawei FreeClip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F56453178388&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip_p2",
+          "subId": "webapp_kitabaudio_tws_oppoencoclip_p2"
+        },
+        {
+          "label": "Sony Linkbuds Clip",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48154511261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip_p3",
+          "subId": "webapp_kitabaudio_tws_oppoencoclip_p3"
+        },
+        {
+          "label": "Shokz Openfit Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1407239391%2F53408941294&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_oppoencoclip_p4",
+          "subId": "webapp_kitabaudio_tws_oppoencoclip_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_oppoencoclip",
       "tldr": "Oppo Enco Clip 2 menawarkan kualitas suara dan driver terbaik di kelasnya dengan bass nendang, cocok untuk penggunaan kasual dan bekerja.",
       "highlights": [
@@ -1430,6 +2186,38 @@
       "image": "soundcore-liberty-5-pro-max.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore Liberty 5 Pro Max",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F41931011154&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "affiliateLinks": [
+        {
+          "label": "Soundcore Liberty 5 Pro & Pro Max",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F41931011154&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p1",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p1"
+        },
+        {
+          "label": "Airpods pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F52601514685&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p2",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p2"
+        },
+        {
+          "label": "Samsung Buds 4 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F52756340992&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p3",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p3"
+        },
+        {
+          "label": "Huawei Freebuds Pro 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F57360157631&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p4",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p4"
+        },
+        {
+          "label": "Sony WF-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p5",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p5"
+        },
+        {
+          "label": "Bose QuietComfort Ultra Earbuds 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F23261201772&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p6",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_soundcorelib",
       "tldr": "Soundcore Liberty 5 Pro Max hadir dengan kualitas mikrofon terbaik di kelasnya, ANC sangat efektif, dan fitur canggih untuk produktivitas.",
       "highlights": [
@@ -1478,6 +2266,33 @@
       "image": "gk-streak.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: GK Streak",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F55258473825&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak",
+      "affiliateLinks": [
+        {
+          "label": "Gk Kunten",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F41426450436&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak_p1",
+          "subId": "webapp_kitabaudio_iem_gkstreak_p1"
+        },
+        {
+          "label": "KZ Saga",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F28131121030&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak_p2",
+          "subId": "webapp_kitabaudio_iem_gkstreak_p2"
+        },
+        {
+          "label": "GK Streak",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F55258473825&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak_p3",
+          "subId": "webapp_kitabaudio_iem_gkstreak_p3"
+        },
+        {
+          "label": "Kinera Celest Wyvern",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak_p4",
+          "subId": "webapp_kitabaudio_iem_gkstreak_p4"
+        },
+        {
+          "label": "Tangzu Waner 2 Red Lion",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F46355635249&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_gkstreak_p5",
+          "subId": "webapp_kitabaudio_iem_gkstreak_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_gkstreak",
       "tldr": "GK Streak adalah IEM seharga 400 ribuan yang menggunakan konfigurasi 1 dynamic driver dan 1 micro-planar tweeter, menawarkan suara yang clean dan airy.",
       "highlights": [
@@ -1524,6 +2339,7 @@
       "image": "vivo-x300-ultra.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: vivo X300 Ultra",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3Dvivo%2520X300%2520Ultra&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_vivox300ultr",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_dacamp_vivox300ultr",
       "tldr": "vivo X300 Ultra hadir dengan kemampuan kamera ZEISS luar biasa, kontrol warna ala film, dan fitur audio bit-perfect seharga Rp25 jutaan untuk kreator konten.",
       "highlights": [
@@ -1572,7 +2388,19 @@
       "youtubeTitle": "Hampir Tanpa Kekurangan - Huawei FreeBuds Pro 5",
       "image": "huawei-freebuds-pro-5.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeBuds Pro 5",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DHuawei%2520FreeBuds%2520Pro%25205&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1101386382%2F54508833683&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "affiliateLinks": [
+        {
+          "label": "Samsung Buds 4 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1101386382%2F54508833683&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p1",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p1"
+        },
+        {
+          "label": "Sony XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p2",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p2"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_huaweifreebu",
       "tldr": "Huawei FreeBuds Pro 5 adalah TWS flagship dengan koneksi multipoint lintas platform, mikrofon jernih, dan ANC efektif seharga Rp2,5 jutaan.",
       "highlights": [
@@ -1621,6 +2449,28 @@
       "image": "noir-resonance.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Noir Resonance",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F339032943%2F44505476316&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_noirresonanc",
+      "affiliateLinks": [
+        {
+          "label": "Noir Resonance",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F339032943%2F44505476316&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_noirresonanc_p1",
+          "subId": "webapp_kitabaudio_headphone_noirresonanc_p1"
+        },
+        {
+          "label": "Sony Inzone H3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F21028603579&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_noirresonanc_p2",
+          "subId": "webapp_kitabaudio_headphone_noirresonanc_p2"
+        },
+        {
+          "label": "EarFun Tune Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_noirresonanc_p3",
+          "subId": "webapp_kitabaudio_headphone_noirresonanc_p3"
+        },
+        {
+          "label": "TOZO H20",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F55251763809&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_noirresonanc_p4",
+          "subId": "webapp_kitabaudio_headphone_noirresonanc_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_noirresonanc",
       "tldr": "Noir Resonance menawarkan desain minimalis yang rapi dan konektivitas lengkap, namun terkendala tonal suara unik serta absennya aplikasi EQ.",
       "highlights": [
@@ -1668,6 +2518,38 @@
       "image": "tin-hifi-t6.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tin HiFi T6",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F29994183613&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6",
+      "affiliateLinks": [
+        {
+          "label": "Tangzu Xuan NV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTangzu%2520Xuan%2520NV&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p1",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p1"
+        },
+        {
+          "label": "Tachnjim Nora",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTachnjim%2520Nora&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p2",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p2"
+        },
+        {
+          "label": "Moondrop Rays",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMoondrop%2520Rays&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p3",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p3"
+        },
+        {
+          "label": "Tin Hifi T6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F29994183613&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p4",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p4"
+        },
+        {
+          "label": "Simgot EW300",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26559130613&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p5",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p5"
+        },
+        {
+          "label": "Agasound Sublimation",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F28689558380&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tinhifit6_p6",
+          "subId": "webapp_kitabaudio_iem_tinhifit6_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_tinhifit6",
       "tldr": "Tin HiFi T6 hadir di kelas harga 1 jutaan dengan teknikalitas dan soundstage yang sangat luas. Worth it bagi pencari kejernihan dan koherensi tinggi.",
       "highlights": [
@@ -1715,7 +2597,39 @@
       "youtubeTitle": "Fiio JT3 vs Fiio JT7 -  Headphone Openback Murah 1Jutaan",
       "image": "fiio-jt3-dan-jt7.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Fiio JT3 dan JT7",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DFiio%2520JT3%2520dan%2520JT7&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43026841970&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt",
+      "affiliateLinks": [
+        {
+          "label": "Philips SHP9500",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DPhilips%2520SHP9500&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p1",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p1"
+        },
+        {
+          "label": "Fiio JT3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43026841970&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p2",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p2"
+        },
+        {
+          "label": "Fiio JT7",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F40726832627&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p3",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p3"
+        },
+        {
+          "label": "Audio Technica R50x",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F29630580100&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p4",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p4"
+        },
+        {
+          "label": "Sennheiser HD650",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F3779062358&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p5",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p5"
+        },
+        {
+          "label": "Hifiman Edition XV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43862249682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_fiiojt3danjt_p6",
+          "subId": "webapp_kitabaudio_headphone_fiiojt3danjt_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_fiiojt3danjt",
       "tldr": "Fiio JT3 dan JT7 adalah headphone open-back terjangkau yang menawarkan suara luas dan nyaman, cocok untuk casual listening dengan sedikit catatan pada kebutuhan daya.",
       "highlights": [
@@ -1763,6 +2677,33 @@
       "image": "edifier-evobuds-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Edifier Evobuds Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F49754964056&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu",
+      "affiliateLinks": [
+        {
+          "label": "Edifier Evobuds Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F49754964056&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu_p1",
+          "subId": "webapp_kitabaudio_tws_edifierevobu_p1"
+        },
+        {
+          "label": "Edifier Neobuds Pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F44323216983&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu_p2",
+          "subId": "webapp_kitabaudio_tws_edifierevobu_p2"
+        },
+        {
+          "label": "Edifier Neodots",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F28313413133&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu_p3",
+          "subId": "webapp_kitabaudio_tws_edifierevobu_p3"
+        },
+        {
+          "label": "Tozo Aerosound 6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F49151793629&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu_p4",
+          "subId": "webapp_kitabaudio_tws_edifierevobu_p4"
+        },
+        {
+          "label": "Earfun Air Pro 4 plus",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierevobu_p5",
+          "subId": "webapp_kitabaudio_tws_edifierevobu_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_edifierevobu",
       "tldr": "Edifier Evobuds Pro hadir di kelas satu jutaan dengan desain keren dan ANC rapi, namun tonality treble kurang natural serta EQ aplikasi yang sangat terbatas.",
       "highlights": [
@@ -1810,6 +2751,7 @@
       "image": "xiaomi-mijia-smart-audio-glasses.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Xiaomi Mijia Smart Audio Glasses",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F50255886588&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomimijias",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_xiaomimijias",
       "tldr": "Xiaomi Mijia Smart Audio Glasses adalah kacamata pintar berfitur TWS audio seharga sekitar 3 juta rupiah yang cocok untuk pengguna yang mencari perangkat harian multifungsi.",
       "highlights": [
@@ -1859,6 +2801,28 @@
       "image": "samsung-galaxy-buds-4-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Samsung Galaxy Buds 4 Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F46606360964&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax",
+      "affiliateLinks": [
+        {
+          "label": "Samsung Galaxy Buds 4 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F46606360964&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax_p1",
+          "subId": "webapp_kitabaudio_tws_samsunggalax_p1"
+        },
+        {
+          "label": "Samsung Buds3 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1614538961%2F24996825555&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax_p2",
+          "subId": "webapp_kitabaudio_tws_samsunggalax_p2"
+        },
+        {
+          "label": "Airpods Pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F52601514685&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax_p3",
+          "subId": "webapp_kitabaudio_tws_samsunggalax_p3"
+        },
+        {
+          "label": "Sony WF-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_samsunggalax_p4",
+          "subId": "webapp_kitabaudio_tws_samsunggalax_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_samsunggalax",
       "tldr": "Samsung Galaxy Buds 4 Pro menawarkan kualitas suara natural, ANC sangat kedap, dan fitur Auracast yang fungsional di kisaran harga 3,2 juta Rupiah.",
       "highlights": [
@@ -1907,7 +2871,34 @@
       "youtubeTitle": "Sony WF-1000XM6 - TWS Bentuk Kacang Terbaik 2026",
       "image": "sony-wf-1000xm6.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WF-1000XM6",
-      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WF-1000XM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm",
+      "affiliateLinks": [
+        {
+          "label": "Sony WF-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48155817314&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm_p1",
+          "subId": "webapp_kitabaudio_tws_sonywf1000xm_p1"
+        },
+        {
+          "label": "Sony WF-1000XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F21182500118&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm_p2",
+          "subId": "webapp_kitabaudio_tws_sonywf1000xm_p2"
+        },
+        {
+          "label": "Airpods Pro 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F304557501%2F52601514685&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm_p3",
+          "subId": "webapp_kitabaudio_tws_sonywf1000xm_p3"
+        },
+        {
+          "label": "Sennheiser Momentum True Wireless 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F28615794%2F29014327987&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm_p4",
+          "subId": "webapp_kitabaudio_tws_sonywf1000xm_p4"
+        },
+        {
+          "label": "Samsung Galaxy Buds 3 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24888987%2F27005060836&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonywf1000xm_p5",
+          "subId": "webapp_kitabaudio_tws_sonywf1000xm_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_sonywf1000xm",
       "tldr": "Sony WF-1000XM6 adalah TWS kacang flagship terbaik dengan ANC top-tier dan kualitas suara jernih. Worth it untuk eksekutif yang mengutamakan kenyamanan.",
       "highlights": [
@@ -1958,6 +2949,28 @@
       "image": "topping-dx5-mark-ii.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Topping DX5 Mark II",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F41955810165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma",
+      "affiliateLinks": [
+        {
+          "label": "Hifiman Edition XV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F43862249682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma_p1",
+          "subId": "webapp_kitabaudio_dacamp_toppingdx5ma_p1"
+        },
+        {
+          "label": "Topping DX5 mark ii",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F41955810165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma_p2",
+          "subId": "webapp_kitabaudio_dacamp_toppingdx5ma_p2"
+        },
+        {
+          "label": "Sennheiser HD 650",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F3779062358&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma_p3",
+          "subId": "webapp_kitabaudio_dacamp_toppingdx5ma_p3"
+        },
+        {
+          "label": "Eversolo Dmp-a6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F32842530%2F29892953836&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_toppingdx5ma_p4",
+          "subId": "webapp_kitabaudio_dacamp_toppingdx5ma_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_dacamp_toppingdx5ma",
       "tldr": "Kombinasi Topping DX5 Mark II dan Hifiman Edition XV menawarkan performa audio kelas atas di bawah 10 juta Rupiah. Cocok untuk audiophile yang mencari setup open-back dan DAC desktop terbaik.",
       "highlights": [
@@ -2006,6 +3019,23 @@
       "image": "redmi-buds-8-lite.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Redmi Buds 8 Lite",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F28109304224&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_redmibuds8li",
+      "affiliateLinks": [
+        {
+          "label": "Redmi Buds 8 Lite",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F28109304224&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_redmibuds8li_p1",
+          "subId": "webapp_kitabaudio_tws_redmibuds8li_p1"
+        },
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_redmibuds8li_p2",
+          "subId": "webapp_kitabaudio_tws_redmibuds8li_p2"
+        },
+        {
+          "label": "Soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_redmibuds8li_p3",
+          "subId": "webapp_kitabaudio_tws_redmibuds8li_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_redmibuds8li",
       "tldr": "Redmi Buds 8 Lite adalah TWS 300 ribuan yang menawarkan ANC lumayan, koneksi dual device, dan suara V-shape tebal untuk penggunaan kasual sehari-hari.",
       "highlights": [
@@ -2053,6 +3083,23 @@
       "image": "apple-music-spotify-dan-youtube-music.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Apple Music, Spotify, dan YouTube Music",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DApple%2520Music%252C%2520Spotify%252C&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_applemusicsp",
+      "affiliateLinks": [
+        {
+          "label": "Spotify",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSpotify&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_applemusicsp_p1",
+          "subId": "webapp_kitabaudio_dacamp_applemusicsp_p1"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DApple%2520Music&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_applemusicsp_p2",
+          "subId": "webapp_kitabaudio_dacamp_applemusicsp_p2"
+        },
+        {
+          "label": "Youtube Music di Indonesia",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DYoutube%2520Music%2520di%2520Indonesia&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_applemusicsp_p3",
+          "subId": "webapp_kitabaudio_dacamp_applemusicsp_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_dacamp_applemusicsp",
       "tldr": "Perbandingan komprehensif kualitas suara, fitur, dan ekosistem antara Spotify, Apple Music, dan YouTube Music untuk pengguna umum.",
       "highlights": [
@@ -2102,6 +3149,33 @@
       "image": "huawei-freeclip-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei FreeClip 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F56453178388&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl",
+      "affiliateLinks": [
+        {
+          "label": "Huawei FreeClip 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F56453178388&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl_p1",
+          "subId": "webapp_kitabaudio_tws_huaweifreecl_p1"
+        },
+        {
+          "label": "Sony Linkbuds Clip",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48154511261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl_p2",
+          "subId": "webapp_kitabaudio_tws_huaweifreecl_p2"
+        },
+        {
+          "label": "Soundcore Aerofit 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F29427679944&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl_p3",
+          "subId": "webapp_kitabaudio_tws_huaweifreecl_p3"
+        },
+        {
+          "label": "Soundpeats Pearl Clip Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F221882037%2F27924137561&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl_p4",
+          "subId": "webapp_kitabaudio_tws_huaweifreecl_p4"
+        },
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreecl_p5",
+          "subId": "webapp_kitabaudio_tws_huaweifreecl_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_huaweifreecl",
       "tldr": "Huawei FreeClip 2 adalah TWS OWS berbentuk anting dengan kualitas suara paling jernih dan volume terkencang di kelasnya, cocok untuk pengguna aktif.",
       "highlights": [
@@ -2150,6 +3224,7 @@
       "image": "moondrop-old-fashioned.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Moondrop Old Fashioned",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DMoondrop%2520Old%2520Fashioned&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_moondropoldf",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_headphone_moondropoldf",
       "tldr": "Moondrop Old Fashioned adalah headphone on-ear bergaya vintage yang nyaman dengan harga terjangkau sekitar Rp400 ribuan, sangat cocok untuk penggemar audio kalcer.",
       "highlights": [
@@ -2198,6 +3273,38 @@
       "image": "sony-linkbuds-clip.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony Linkbuds Clip",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48154511261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds",
+      "affiliateLinks": [
+        {
+          "label": "Sony Linkbuds Clip",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F48154511261&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p1",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p1"
+        },
+        {
+          "label": "Sony Linkbuds Open",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F29064721300&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p2",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p2"
+        },
+        {
+          "label": "Sony Linkbuds Fit",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27364735345&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p3",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p3"
+        },
+        {
+          "label": "Soundcore Aerofit 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F29427679944&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p4",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p4"
+        },
+        {
+          "label": "Earfun Clip",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p5",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p5"
+        },
+        {
+          "label": "Soundpeats Pearl Clip Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F221882037%2F27924137561&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sonylinkbuds_p6",
+          "subId": "webapp_kitabaudio_tws_sonylinkbuds_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_sonylinkbuds",
       "tldr": "Sony Linkbuds Clip adalah TWS open-ear berdesain anting premium seharga Rp3 jutaan. Cocok untuk lifestyle dan olahraga outdoor, namun kurang ideal untuk pencinta bass tebal.",
       "highlights": [
@@ -2247,6 +3354,33 @@
       "image": "soundpeats-c30.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundpeats C30",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F57103925740&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3",
+      "affiliateLinks": [
+        {
+          "label": "Soundpeats C30",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F57103925740&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3_p1",
+          "subId": "webapp_kitabaudio_tws_soundpeatsc3_p1"
+        },
+        {
+          "label": "Soundpeats Q3 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F46803941263&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3_p2",
+          "subId": "webapp_kitabaudio_tws_soundpeatsc3_p2"
+        },
+        {
+          "label": "Soundpeats Clear",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F22259867167&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3_p3",
+          "subId": "webapp_kitabaudio_tws_soundpeatsc3_p3"
+        },
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3_p4",
+          "subId": "webapp_kitabaudio_tws_soundpeatsc3_p4"
+        },
+        {
+          "label": "Soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsc3_p5",
+          "subId": "webapp_kitabaudio_tws_soundpeatsc3_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_soundpeatsc3",
       "tldr": "Soundpeats C30 dan Q3 Pro hadir di kelas 300 ribuan dengan ANC dan mikrofon bagus, namun tuning suara terlalu aneh dan kurang natural.",
       "highlights": [
@@ -2297,6 +3431,7 @@
       "image": "tozo-aerosound-6-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tozo Aerosound 6 Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_tozoaerosoun",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_tozoaerosoun",
       "tldr": "Tozo Aerosound 6 Pro adalah TWS di bawah satu juta Rupiah yang menawarkan ANC handal, aplikasi canggih, dan fitur semi-parametric EQ.",
       "highlights": [
@@ -2345,6 +3480,7 @@
       "image": "tozo-h20.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tozo H20",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F55251763809&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh20",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_headphone_tozoh20",
       "tldr": "Tozo H20 menawarkan upgrade baterai hingga 90 jam dan separasi suara lebih baik di kisaran harga 900 ribuan, cocok untuk pencari bass tebal.",
       "highlights": [
@@ -2393,6 +3529,7 @@
       "image": "sony-wh-1000xm6.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WH-1000XM6",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_headphone_sonywh1000xm",
       "tldr": "Sony WH-1000XM6 hadir dengan peningkatan EQ 10-band dan ANC kelas atas, sangat cocok untuk profesional dan pebisnis.",
       "highlights": [
@@ -2440,6 +3577,7 @@
       "image": "onix-beta-xi2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Onix Beta XI2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOnix%2520Beta%2520XI2&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_onixbetaxi2",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_dacamp_onixbetaxi2",
       "tldr": "Onix Beta XI2 adalah dongle DAC tube seharga sekitar 5 jutaan yang menawarkan timbre analog tebal dan musikal, sangat cocok untuk pengguna IEM.",
       "highlights": [
@@ -2487,6 +3625,23 @@
       "image": "sennheiser-hdb-630.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sennheiser HDB 630",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F19631445%2F5106451329&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sennheiserhd",
+      "affiliateLinks": [
+        {
+          "label": "Sennheiser HDB 630",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F19631445%2F5106451329&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sennheiserhd_p1",
+          "subId": "webapp_kitabaudio_headphone_sennheiserhd_p1"
+        },
+        {
+          "label": "Sennheiser Momentum 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F19332299802&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sennheiserhd_p2",
+          "subId": "webapp_kitabaudio_headphone_sennheiserhd_p2"
+        },
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sennheiserhd_p3",
+          "subId": "webapp_kitabaudio_headphone_sennheiserhd_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_sennheiserhd",
       "tldr": "Sennheiser HDB 630 menawarkan kualitas suara terbaik dan separasi instrumen kelas atas untuk audiophile dengan harga sekitar 9 juta Rupiah.",
       "highlights": [
@@ -2534,6 +3689,7 @@
       "image": "sennheiser-momentum-true-wireless-4.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sennheiser Momentum True Wireless 4",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F21932271682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_sennheisermo",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_sennheisermo",
       "tldr": "Sennheiser Momentum True Wireless 4 menawarkan kualitas suara terbaik di kelasnya dengan separasi instrumen memukau, cocok untuk audiophile.",
       "highlights": [
@@ -2581,6 +3737,33 @@
       "image": "soundcore-r60i-nc.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore R60i NC",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60",
+      "affiliateLinks": [
+        {
+          "label": "Soundcore R60i NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F161989888%2F42469920879&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60_p1",
+          "subId": "webapp_kitabaudio_tws_soundcorer60_p1"
+        },
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60_p2",
+          "subId": "webapp_kitabaudio_tws_soundcorer60_p2"
+        },
+        {
+          "label": "Baseus BP1 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F223032375%2F43550697202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60_p3",
+          "subId": "webapp_kitabaudio_tws_soundcorer60_p3"
+        },
+        {
+          "label": "Tozo Aerosound 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F28719134990&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60_p4",
+          "subId": "webapp_kitabaudio_tws_soundcorer60_p4"
+        },
+        {
+          "label": "Earfun Air Pro 4i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorer60_p5",
+          "subId": "webapp_kitabaudio_tws_soundcorer60_p5"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_soundcorer60",
       "tldr": "Soundcore R60i NC adalah TWS 300 ribuan yang worth it berkat fitur dual-device connection dan ANC lumayan. Cocok untuk pengguna awam.",
       "highlights": [
@@ -2628,6 +3811,43 @@
       "image": "earfun-air-pro-4-plus.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Air Pro 4 Plus",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro",
+      "affiliateLinks": [
+        {
+          "label": "Earfun Air pro 4+",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F49200372239&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p1",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p1"
+        },
+        {
+          "label": "Samsung Galaxy Buds Core",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F846350612%2F40261722722&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p2",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p2"
+        },
+        {
+          "label": "Earfun Air pro 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p3",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p3"
+        },
+        {
+          "label": "Sony WF-C710N",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F25842905676&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p4",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p4"
+        },
+        {
+          "label": "Soundpeats H3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F40956450291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p5",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p5"
+        },
+        {
+          "label": "Bose QuietComfort Earbuds",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F29013893251&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p6",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p6"
+        },
+        {
+          "label": "Edifier NeoBuds 3 pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F982396332%2F45901758083&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro_p7",
+          "subId": "webapp_kitabaudio_tws_earfunairpro_p7"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_earfunairpro",
       "tldr": "Earfun Air Pro 4 Plus menawarkan kualitas suara superior dan ANC handal di kisaran 1 jutaan, sangat cocok bagi pencari TWS value for money terbaik.",
       "highlights": [
@@ -2675,6 +3895,28 @@
       "image": "huawei-freebuds-se-4-anc.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Huawei Freebuds SE 4 ANC",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu",
+      "affiliateLinks": [
+        {
+          "label": "Huawei Freebuds SE 4 ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39372120%2F42925334730&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p1",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p1"
+        },
+        {
+          "label": "Tozo Aerosound3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F28719134990&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p2",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p2"
+        },
+        {
+          "label": "Moondrop Space Travel 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1015237501%2F18087368927&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p3",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p3"
+        },
+        {
+          "label": "Earfun Air Pro 4i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_huaweifreebu_p4",
+          "subId": "webapp_kitabaudio_tws_huaweifreebu_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_huaweifreebu",
       "tldr": "Huawei Freebuds SE 4 ANC menawarkan kualitas driver jempolan dan suara jernih di kelas 300 ribuan. Sangat worth it bagi pencari TWS budget.",
       "highlights": [
@@ -2723,6 +3965,38 @@
       "image": "earfun-tune-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Tune Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr",
+      "affiliateLinks": [
+        {
+          "label": "Earfun Tune Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F29341100291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p1",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p1"
+        },
+        {
+          "label": "Earfun Wave Life",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F24843131282&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p2",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p2"
+        },
+        {
+          "label": "Earfun Wave Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F27501674934&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p3",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p3"
+        },
+        {
+          "label": "Edifier W800bt Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F26410038900&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p4",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p4"
+        },
+        {
+          "label": "Tozo H10",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F29533510244&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p5",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p5"
+        },
+        {
+          "label": "Soundpeats Space Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F29967632546&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_earfuntunepr_p6",
+          "subId": "webapp_kitabaudio_headphone_earfuntunepr_p6"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_earfuntunepr",
       "tldr": "Earfun Tune Pro adalah headphone wireless 600 ribuan terbaik dengan ANC kedap dan vokal natural, sangat cocok untuk pencinta vokal dan akustik.",
       "highlights": [
@@ -2771,6 +4045,28 @@
       "image": "xiaomi-openwear-stereo-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Xiaomi OpenWear Stereo Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1632696269%2F43124018362&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe",
+      "affiliateLinks": [
+        {
+          "label": "Xiaomi OWS",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F51925611%2F24334836414&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe_p1",
+          "subId": "webapp_kitabaudio_tws_xiaomiopenwe_p1"
+        },
+        {
+          "label": "Redmi Buds 6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1632696269%2F41373011231&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe_p2",
+          "subId": "webapp_kitabaudio_tws_xiaomiopenwe_p2"
+        },
+        {
+          "label": "Xiaomi Buds 5 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1632696269%2F43124018362&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe_p3",
+          "subId": "webapp_kitabaudio_tws_xiaomiopenwe_p3"
+        },
+        {
+          "label": "Soundcore Aerofit 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F29077675875&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_xiaomiopenwe_p4",
+          "subId": "webapp_kitabaudio_tws_xiaomiopenwe_p4"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_xiaomiopenwe",
       "tldr": "Xiaomi OpenWear Stereo Pro menawarkan konsep OWS dengan konfigurasi driver mirip IEM, suara jernih, dan mikrofon sangat baik untuk pengguna kantoran.",
       "highlights": [
@@ -2820,6 +4116,23 @@
       "image": "bose-quietcomfort-ultra-headphone-2nd-gen.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Bose QuietComfort Ultra Headphone 2nd Gen",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F24301994039&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom",
+      "affiliateLinks": [
+        {
+          "label": "Bose QuietComfort Ultra 2nd Gen",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F173892094%2F24301994039&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p1",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p1"
+        },
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p2",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p2"
+        },
+        {
+          "label": "Sennheiser Momentum 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1015237501%2F41811762763&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_bosequietcom_p3",
+          "subId": "webapp_kitabaudio_headphone_bosequietcom_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_bosequietcom",
       "tldr": "Bose QuietComfort Ultra 2nd Gen hadir dengan peningkatan mikrofon, mode kabel Type-C, dan ANC lebih rapi. Cocok untuk pengguna kacamata dan komuter.",
       "highlights": [
@@ -2869,6 +4182,7 @@
       "image": "earfun-air-pro-4i.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Air Pro 4i",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F42267306522&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunairpro",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_earfunairpro",
       "tldr": "Earfun Air Pro 4i adalah TWS terbaik di kelas harga 500 ribuan dengan fitur lengkap, ANC kedap, dan kualitas suara fleksibel untuk berbagai genre musik.",
       "highlights": [
@@ -2918,6 +4232,23 @@
       "image": "xenns-mangird-tea-pro.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Xenns Mangird Tea Pro",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25086315548&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_xennsmangird",
+      "affiliateLinks": [
+        {
+          "label": "Truthear Nova",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F185060318%2F22260172057&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_xennsmangird_p1",
+          "subId": "webapp_kitabaudio_iem_xennsmangird_p1"
+        },
+        {
+          "label": "Xenns Mangird Tea Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25086315548&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_xennsmangird_p2",
+          "subId": "webapp_kitabaudio_iem_xennsmangird_p2"
+        },
+        {
+          "label": "Xenns Top Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F28137234351&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_xennsmangird_p3",
+          "subId": "webapp_kitabaudio_iem_xennsmangird_p3"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_xennsmangird",
       "tldr": "Xenns Mangird Tea Pro menawarkan bass bertenaga dan teknikalitas mumpuni, sangat cocok untuk musisi panggung profesional dengan estimasi harga Rp5,5 juta.",
       "highlights": [
@@ -2964,6 +4295,43 @@
       "image": "tangzu-xuan-nv.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tangzu Xuan NV",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F20487520746&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv",
+      "affiliateLinks": [
+        {
+          "label": "Simgot EW300",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F26408184371&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p1",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p1"
+        },
+        {
+          "label": "Tangzu Xuan NV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F20487520746&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p2",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p2"
+        },
+        {
+          "label": "Moondrop Rays",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F25693786230&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p3",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p3"
+        },
+        {
+          "label": "Truthear Pure",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F44406270849&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p4",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p4"
+        },
+        {
+          "label": "Juzear Defiant",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F29984564908&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p5",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p5"
+        },
+        {
+          "label": "Harmonic Empire Xiao Qiao",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F43216834165&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p6",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p6"
+        },
+        {
+          "label": "Tanchjim Nora",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F42912586094&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_tangzuxuannv_p7",
+          "subId": "webapp_kitabaudio_iem_tangzuxuannv_p7"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_tangzuxuannv",
       "tldr": "Tangzu Xuan NV menawarkan midbass bersih dan vokal maju di kisaran harga satu jutaan, sangat cocok untuk pencinta audio detail.",
       "highlights": [
@@ -3010,6 +4378,7 @@
       "image": "galaxy-buds-core.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Galaxy Buds Core",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52635036%2F42010327346&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_galaxybudsco",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_galaxybudsco",
       "tldr": "Samsung Galaxy Buds Core menawarkan TWS berdesain kacang dengan ANC efektif dan pasif isolasi jempolan di kisaran harga 700 ribuan.",
       "highlights": [
@@ -3059,6 +4428,48 @@
       "image": "philips-tah2000.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Philips TAH2000",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F40659311106&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20",
+      "affiliateLinks": [
+        {
+          "label": "OWS - Philips TAT4759",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F28926540682&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p1",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p1"
+        },
+        {
+          "label": "Half In Ear TWS - Philips TAT1139",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F41459316511&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p2",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p2"
+        },
+        {
+          "label": "OWS Anting - Philips TAQ2000",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F42659377452&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p3",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p3"
+        },
+        {
+          "label": "Headphone Bluetooth - Philips TAH7508",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F26963412943&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p4",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p4"
+        },
+        {
+          "label": "Headphone Bocil - Philips TAK2000",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F28384583423&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p5",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p5"
+        },
+        {
+          "label": "Earbuds Kabel - Philips TAE1018",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F24460640307&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p6",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p6"
+        },
+        {
+          "label": "Earbuds Kabel - Philips TAA1105",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F3677431094&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p7",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p7"
+        },
+        {
+          "label": "Headphone Bluetooth - Philips TAH2000",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F25707188%2F40659311106&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_philipstah20_p8",
+          "subId": "webapp_kitabaudio_headphone_philipstah20_p8"
+        }
+      ],
       "subId": "webapp_kitabaudio_headphone_philipstah20",
       "tldr": "Philips TAH2000 hadir sebagai headphone on-ear berkualitas dengan harga terjangkau sekitar Rp400 ribuan, ideal untuk pencari audio praktis.",
       "highlights": [
@@ -3106,6 +4517,7 @@
       "image": "moondrop-space-travel-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Moondrop Space Travel 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F915751395%2F40207720191&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_moondropspac",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_tws_moondropspac",
       "tldr": "Moondrop Space Travel 2 adalah TWS seharga di bawah 500 ribu rupiah yang menawarkan kualitas tuning audiophile terbaik dan fitur melimpah untuk pencinta vokal.",
       "highlights": [
@@ -3154,6 +4566,108 @@
       "image": "kinera-celest-wyvern.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Kinera Celest Wyvern",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest",
+      "affiliateLinks": [
+        {
+          "label": "Vention Soundcard",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F76634958%2F8685404939&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p1",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p1"
+        },
+        {
+          "label": "Vention kabel",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F76634958%2F7369775034&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p2",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p2"
+        },
+        {
+          "label": "Sony Inzone H3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F56558212%2F21028603579&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p3",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p3"
+        },
+        {
+          "label": "Audeze Maxwell",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1515301%2F18191669685&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p4",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p4"
+        },
+        {
+          "label": "Audient EVO4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F52744568%2F7761282946&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p5",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p5"
+        },
+        {
+          "label": "Kinera Celest Wyvern",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p6",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p6"
+        },
+        {
+          "label": "EPZ G20",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F29272252619&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p7",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p7"
+        },
+        {
+          "label": "Moondrop Gravity Rays",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F25693786230&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p8",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p8"
+        },
+        {
+          "label": "Kinera Celest Ruyi",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F28272204640&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p9",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p9"
+        },
+        {
+          "label": "FiiO Jade JA11",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F27204649004&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p10",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p10"
+        },
+        {
+          "label": "Kiwi Ears Allegro Mini",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25386306965&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p11",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p11"
+        },
+        {
+          "label": "BQEYZ Lin",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F27135355471&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p12",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p12"
+        },
+        {
+          "label": "Moondrop ECHO-A",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F27124088892&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p13",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p13"
+        },
+        {
+          "label": "Xinhs 8 Core",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F27464874307&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p14",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p14"
+        },
+        {
+          "label": "Kinera Celest Sky Wing",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F22360330190&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p15",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p15"
+        },
+        {
+          "label": "Tinhifi AI Mic Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F43111964352&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p16",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p16"
+        },
+        {
+          "label": "Kinera Celest Ruyi Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F185060318%2F28024722094&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p17",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p17"
+        },
+        {
+          "label": "Kinera Gramr Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F27961016768&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p18",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p18"
+        },
+        {
+          "label": "TRN RedChain",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F41950430945&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p19",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p19"
+        },
+        {
+          "label": "Sennheiser HD650",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F898467586%2F29573571055&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p20",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p20"
+        }
+      ],
       "subId": "webapp_kitabaudio_iem_kineracelest",
       "tldr": "Panduan lengkap memilih setup audio gaming mulai dari IEM, headphone, hingga dongle DAC terbaik dengan kisaran harga terjangkau.",
       "highlights": [
@@ -3200,6 +4714,7 @@
       "image": "softears-studio-2.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Softears Studio 2",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoftears%2520Studio%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_softearsstud",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_iem_softearsstud",
       "tldr": "Softears Studio 2 adalah IEM khusus musisi panggung dengan midrange tebal dan suara hangat. Cocok untuk monitoring bervolume tinggi, namun kurang pas bagi audiofil.",
       "highlights": [
@@ -3247,6 +4762,7 @@
       "image": "tozo-h100.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tozo H100",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F40150811789&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh100",
+      "affiliateLinks": [],
       "subId": "webapp_kitabaudio_headphone_tozoh100",
       "tldr": "Tozo H100 adalah headphone wireless 300 ribuan terbaik dengan baterai 70 jam, dukungan custom EQ via aplikasi, dan kualitas suara yang memukau.",
       "highlights": [
@@ -3293,6 +4809,18 @@
       "image": "soundpeats-h3.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundpeats H3",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F40956450291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsh3",
+      "affiliateLinks": [
+        {
+          "label": "Soundpeats H3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F40956450291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsh3_p1",
+          "subId": "webapp_kitabaudio_tws_soundpeatsh3_p1"
+        },
+        {
+          "label": "Earfun Air Pro 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F25235126859&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsh3_p2",
+          "subId": "webapp_kitabaudio_tws_soundpeatsh3_p2"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_soundpeatsh3",
       "tldr": "Soundpeats H3 adalah TWS multi-driver unik seharga 1,6 juta rupiah yang cocok untuk pencari detail suara luas, meski butuh penyesuaian EQ.",
       "highlights": [
@@ -3342,6 +4870,43 @@
       "image": "earfun-open-jump.webp",
       "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Open Jump",
       "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju",
+      "affiliateLinks": [
+        {
+          "label": "OWS Anting atau Over Ear",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOWS%2520Anting%2520atau%2520Over%2520Ear&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p1",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p1"
+        },
+        {
+          "label": "Open Jump",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DOpen%2520Jump&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p2",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p2"
+        },
+        {
+          "label": "Earfun Clip",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p3",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p3"
+        },
+        {
+          "label": "Earfun OpenJump",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F28726673790&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p4",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p4"
+        },
+        {
+          "label": "Soundcore V20i",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F26363959151&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p5",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p5"
+        },
+        {
+          "label": "Moondrop Pill",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F44301688664&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p6",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p6"
+        },
+        {
+          "label": "Soundcore Aerofit 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21762495%2F29077675875&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju_p7",
+          "subId": "webapp_kitabaudio_tws_earfunopenju_p7"
+        }
+      ],
       "subId": "webapp_kitabaudio_tws_earfunopenju",
       "tldr": "Earfun Open Jump dan Earfun Clip tawarkan opsi open wearable stereo terbaik di bawah sejuta, ideal untuk olahraga luar ruangan.",
       "highlights": [
