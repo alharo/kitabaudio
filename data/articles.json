@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T03:20:28.436Z",
+  "lastSyncedAt": "2027-01-02T03:29:54.962Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 70,
+  "totalArticles": 71,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -4932,6 +4932,85 @@
         "IP Rating": "IPX7 / IP55",
         "Latency": "Di bawah 50 ms",
         "Battery Life": "Hingga 11 jam playback"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "kinera-celest-wyvern-black",
+      "title": "Review Kinera Wyvern Black & White: IEM Terbaik 300 Ribuan",
+      "productName": "Kinera Celest Wyvern Black",
+      "brand": "Kinera Celest",
+      "category": "iem",
+      "priceIdr": 300000,
+      "priceLabel": "~Rp 300 rb",
+      "score": 9.2,
+      "verdictBadge": "Highly Recommended",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-06-30",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IIxaDCO1ces",
+      "youtubeTitle": "IEM Terbaik 300ribu - Kinera Wyvern Black, White VS Remaster VS Abyss dan IEM 300 Ribu lainnya",
+      "image": "kinera-celest-wyvern-black.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Kinera Celest Wyvern Black",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest",
+      "affiliateLinks": [
+        {
+          "label": "Kinera Celest Wyvern Black",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p1",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p1"
+        },
+        {
+          "label": "Kinera Celest Wyvern White",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F24481966584&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p2",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p2"
+        },
+        {
+          "label": "Kinera Celest Wyvern Abyss",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DKinera%2520Celest%2520Wyvern%2520Abyss&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p3",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p3"
+        },
+        {
+          "label": "Tangzu Waner 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTangzu%2520Waner%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p4",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p4"
+        },
+        {
+          "label": "Tin Hifi C1",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F44252376738&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p5",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p5"
+        },
+        {
+          "label": "KZ Saga",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F28131121030&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kineracelest_p6",
+          "subId": "webapp_kitabaudio_iem_kineracelest_p6"
+        }
+      ],
+      "subId": "webapp_kitabaudio_iem_kineracelest",
+      "tldr": "Kinera Celest Wyvern varian warna hitam dan putih adalah IEM budget terbaik di kisaran 300 ribuan dengan suara fun, imaging luas, dan fitting nyaman.",
+      "highlights": [
+        "Varian hitam dan putih memiliki suara yang identik dan paling natural dibanding versi lainnya.",
+        "Memiliki soundstage dan imaging stereo width yang sangat baik untuk kelas harga 300 ribuan.",
+        "Fitting sangat ergonomis dengan cangkang resin yang nyaman digunakan dalam waktu lama.",
+        "Performa bass well-extended dan vokal yang diposisikan cukup forward dengan separasi rapi.",
+        "Mampu bersaing secara ketat dengan IEM di kelas harga yang lebih tinggi."
+      ],
+      "pros": [
+        "Suara fun, musikal, dan memiliki kejelasan treble yang baik.",
+        "Imaging suara luas dan akurat untuk kelas entry-level.",
+        "Build quality dan kenyamanan fitting sangat baik."
+      ],
+      "cons": [
+        "Varian Abyss dan Remaster terasa agak tertutup di bagian treble.",
+        "Perbedaan antar batch kabel atau eartips tipis namun tidak signifikan pada suara."
+      ],
+      "buyIf": "Anda mencari IEM 300 ribuan terbaik dengan suara fun, staging luas, dan kenyamanan fitting optimal.",
+      "skipIf": "Anda menyukai karakter suara yang sangat flat atau tipe suara treble yang gelap.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Connector": "0.78mm 2-Pin / MMCX (tergantung varian)",
+        "Plug": "3.5mm Jack",
+        "Shell Material": "Resin"
       },
       "featured": false,
       "status": "publish"

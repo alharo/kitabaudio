@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T02:29:45.932Z",
-  "lastResult": "published:earfun-open-jump",
+  "lastRunAt": "2027-01-02T03:29:52.117Z",
+  "lastResult": "published:kinera-celest-wyvern-black",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -75,11 +75,34 @@
     "3l3lZwSx1KA",
     "DAhqfDwXeIE",
     "OOkP63xvuuY",
-    "zEIpanqi3Jg"
+    "zEIpanqi3Jg",
+    "IIxaDCO1ces"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T03:29:52.117Z",
+      "trigger": "cron",
+      "runId": "53242209227",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "kinera-celest-wyvern-black",
+          "productName": "Kinera Celest Wyvern Black",
+          "videoId": "IIxaDCO1ces",
+          "videoDate": "2025-06-30",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T02:29:45.932Z",
       "trigger": "cron",
@@ -1348,85 +1371,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T02:26:20.045Z",
-      "trigger": "workflow_dispatch",
-      "runId": "52885460054",
-      "batchTarget": 5,
-      "status": "published",
-      "publishedCount": 5,
-      "skippedCount": 4,
-      "articles": [
-        {
-          "slug": "earfun-wave-pro-x-2026-11",
-          "productName": "Earfun Wave Pro X (2026-11)",
-          "videoId": "cN6n8Q4z15M",
-          "videoDate": "2026-11-03",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "huawei-freebuds-neo",
-          "productName": "Huawei FreeBuds Neo",
-          "videoId": "xxoJehgEy68",
-          "videoDate": "2026-10-28",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "kiwi-ears-belle",
-          "productName": "Kiwi Ears Belle",
-          "videoId": "waCBJ3IX_LI",
-          "videoDate": "2026-10-20",
-          "category": "iem",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "sennheiser-momentum-true-wireless-5",
-          "productName": "Sennheiser Momentum True Wireless 5",
-          "videoId": "Mpu_ZpsWqHA",
-          "videoDate": "2026-10-12",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        },
-        {
-          "slug": "bose-quietcomfort-headphone-2nd-gen",
-          "productName": "Bose QuietComfort Headphone 2nd Gen",
-          "videoId": "CPBx8uB9AUI",
-          "videoDate": "2026-09-30",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "MidxPuE6c10",
-          "title": "Headset Kabel Tapi ANC - Bose Noise Cancelling Wired Earbuds",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "muAZMcnbP50",
-          "title": "Bose Ultra Open Earbuds 2nd Gen - Open Ear Anting Nge-Bass!",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "iGEZVhVr0ik",
-          "title": "IEM Terbaik 1juta - CrinEar Nightfall",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "d0roWNDiGp0",
-          "title": "Pilih IEM Type C atau 3.5 ?",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "5 artikel diposting, 4 dilewati"
     }
   ],
   "videos": [
@@ -2414,11 +2358,11 @@
     {
       "videoId": "IIxaDCO1ces",
       "title": "IEM Terbaik 300ribu - Kinera Wyvern Black, White VS Remaster VS Abyss dan IEM 300 Ribu lainnya",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-06-30",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1037,
-      "description": ""
+      "description": "IEM Terbaik 300ribu - Kinera Wyvern Putih dan Hitam Lawan 300 Ribu lainnya\nBantu Support Akun:\nhttps://saweria.co/fernandagunsan\nSquiglink Frequency Graph:\nhttps://squig.link/lab/fernandagunsan/\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nReview tetap bersifat subjektif. Apa yang jadi favorit dan bias prefernsi gua belum tentu cocok di orang lain. Ini hanya pilihan subjektif gua sendiri untuk followers/viewers sendiri buat yang mau ikutin gua dan kitab audio gua aja. Bukan buat kalangan/grup/forum tertentu. Tidak untuk di share kemana2 kecuali untuk merekomendasikan temen secara pribadi bukan untuk grup/kalangan/forum tertentu. Silakan tonton reviewer lain sebagai pembanding. Ini bukan si paling benar. Yang orang lain suka belum tentu gua suka maupun sebaliknya. Jika ada indikasi yang ngeshare video/screenshot video/kitab ke forum/grup/kalangan tertentu sebagai rage bait atau sekiranya akan menimbulkan keributan, sebaiknya admin reject saja agar postingan tidak lolos. Ini review damai. diposting di akun sendiri, untuk subscriber sendiri. Tidak pernah untuk grup/kalangan/forum tertentu. Terima kasih. \n\nShopee Diskon:\nKinera Wyvern Putih - https://s.shopee.co.id/gEkluu06m\nKinera Wyvern Hitam - https://s.shopee.co.id/4L838gTgWX\nTin Hifi C1 - https://s.shopee.co.id/9f9ZUVDAeW\nKZ Saga - https://s.shopee.co.id/40VCk6q91Z\n\nTokped:\nKinera Wyvern putih / Hitam - https://tk.tokopedia.com/ZSB222uF7/\nTangzu Waner 2 - \nKZ Saga - https://tk.tokopedia.com/ZShoaKgE6/\nTin Hifi C1 - https://tk.tokopedia.com/ZSB2jJs76/\n\n0:00 - Intro\n0:23 - Disclaimer + Support Channel\n0:44 - Perbedaan Semua Kinera Wyvern\n1:20 - Bedanya Wyvern Black & White\n2:03 - Perbedaan Abyss, Black, Remaster\n3:40 - Perbedaan PRO dengan Non Pro\n4:47 - Fitting\n5:42 - Sound Tonality & FR Graph\n6:21 - Song Test\n9:52 - Yang improve vs KZ Saga\n10:41 - vs Tin Hifi C1\n12:02 - vs Kinera Abyss & Remaster\n13:53 - vs Tangzu Waner 2\n15:26 - Bias Preferensi\n15:54 - Konklusi, Rekomendasi, Ekspektasi\n\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #audiointerface #soundcard #iem #fiio #tech #pc #kinera #earphones #tangzu"
     },
     {
       "videoId": "9bkoTa4Sn-Q",
