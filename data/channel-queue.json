@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T07:29:42.610Z",
-  "lastResult": "published:tozo-h10",
+  "lastRunAt": "2027-01-02T08:29:45.745Z",
+  "lastResult": "published:sony-wh-1000xm6-2025-06",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -80,11 +80,34 @@
     "9bkoTa4Sn-Q",
     "eJ6maeAGyrk",
     "fXH5t9FNRVU",
-    "oFuPk3Q6yrQ"
+    "oFuPk3Q6yrQ",
+    "y3gao1TeQc8"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T08:29:45.745Z",
+      "trigger": "cron",
+      "runId": "53272398304",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "sony-wh-1000xm6-2025-06",
+          "productName": "Sony WH-1000XM6 (2025-06)",
+          "videoId": "y3gao1TeQc8",
+          "videoDate": "2025-06-02",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T07:29:42.610Z",
       "trigger": "cron",
@@ -1310,44 +1333,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T06:30:00.282Z",
-      "trigger": "cron",
-      "runId": "52916127805",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 3,
-      "articles": [
-        {
-          "slug": "oppo-enco-clip-2",
-          "productName": "Oppo Enco Clip 2",
-          "videoId": "Q3mCGHfk_2s",
-          "videoDate": "2026-06-29",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "XxRKy1njGyo",
-          "title": "Setup Karaoke Live Streaming dengan Hollyland Melo P1",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "Gno95McX4Nc",
-          "title": "Cara Baca Frequency Response IEM dan Target Curve Favorit!",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "tggDTTm6vwE",
-          "title": "Cara Pasang Subwoofer Aktif Di Rumah - KEF KC62 & Kube 8 Mie",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 3 dilewati"
     }
   ],
   "videos": [
@@ -2389,11 +2374,11 @@
     {
       "videoId": "y3gao1TeQc8",
       "title": "Sony WH-1000XM6 Headphone Wireless Terbaik di 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-06-02",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1713,
-      "description": ""
+      "description": "Sony WH-1000XM6 Headphone Wireless Terbaik 2025\nAda review tipis-tipis lawan Bose Quietcomfort Ultra dan Sennheiser Momentum 4. Tapi nanti gua bikinin dedicated comparison antar ketiganya. \n\nTokped: https://tk.tokopedia.com/ZSk24GhJw/\nShopee: https://s.shopee.co.id/6poejpKRuP\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nProduk ini dikirimkan oleh tim Sony Indonesia, jika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:25 - Disclaimer\n0:50 - Case\n1:44 - Bisa Dilipat!\n2:31 - Earpads\n3:48 - Built Quality\n4:11 - Battery & Codec\n4:22 - Fitting VS XM5\n5:24 - Control\n6:30 - ANC & Transparency\n8:26 - Volume Linearity\n8:56 - Sound Quality\n10:16 - Sound VS Sennheiser Momentum 4\n11:06 - Sound VS Bose QuietComfort Ultra\n11:36 - Equalizer\n12:27 - Song Test\n15:46 - Technicality, Vocal, Timbre\n16:37 - App Run Thru - Part 1\n17:18 - Tentang Listening Mode\n19:28 - App Run Thru - Part 2\n22:18 - Mode Kabel\n24:57 - Mic Test\n26:04 - Recap VS XM5\n27:02 - Konklusi, Ekspektasi, Rekomendasi\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones  #soundcore #sony #wirelessheadphones #headphonebluetooth #sony"
     },
     {
       "videoId": "IpZL_yXIoMc",

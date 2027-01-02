@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T07:29:46.092Z",
+  "lastSyncedAt": "2027-01-02T08:29:47.862Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 75,
+  "totalArticles": 76,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5285,6 +5285,78 @@
         "Battery Life": "Up to 60 hours (ANC off), Up to 40 hours (ANC on)",
         "Connectivity": "Bluetooth, 3.5mm Jack, USB Type-C Audio",
         "App Support": "Tozo App with 10-band EQ"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "sony-wh-1000xm6-2025-06",
+      "title": "Review Sony WH-1000XM6: Headphone ANC Paling Canggih",
+      "productName": "Sony WH-1000XM6 (2025-06)",
+      "brand": "Sony",
+      "category": "headphone",
+      "priceIdr": 6000000,
+      "priceLabel": "~Rp 6 jt",
+      "score": 9.1,
+      "verdictBadge": "Sangat Direkomendasikan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-06-02",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y3gao1TeQc8",
+      "youtubeTitle": "Sony WH-1000XM6 Headphone Wireless Terbaik di 2025",
+      "image": "sony-wh-1000xm6-2025-06.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Sony WH-1000XM6 (2025-06)",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F371353896%2F27686802486&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm",
+      "affiliateLinks": [
+        {
+          "label": "Sony WH-1000XM6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WH-1000XM6&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p1",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p1"
+        },
+        {
+          "label": "Sony WH-1000XM5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WH-1000XM5&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p2",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p2"
+        },
+        {
+          "label": "Sennheiser Momentum 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSennheiser%2520Momentum%25204&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p3",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p3"
+        },
+        {
+          "label": "Bose QuietComfort Ultra",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBose%2520QuietComfort%2520Ultra&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_sonywh1000xm_p4",
+          "subId": "webapp_kitabaudio_headphone_sonywh1000xm_p4"
+        }
+      ],
+      "subId": "webapp_kitabaudio_headphone_sonywh1000xm",
+      "tldr": "Sony WH-1000XM6 hadir dengan desain lipat yang praktis, ANC lebih kedap, clarity suara lebih bersih, dan EQ 10-band yang sangat fleksibel.",
+      "highlights": [
+        "Desain dapat dilipat kembali dengan casing magnetis yang praktis",
+        "Peningkatan pada clarity suara dan rentang frekuensi tengah yang lebih bersih",
+        "Dilengkapi 12 mikrofon dengan performa Active Noise Cancellation (ANC) kelas dunia",
+        "Dukungan aplikasi Sony Headphones Connect dengan custom equalizer 10-band",
+        "Kenyamanan fitting yang lebih baik dan aman untuk pengguna berkacamata"
+      ],
+      "pros": [
+        "Peredaman ANC sangat efektif meredam frekuensi rendah hingga tinggi",
+        "Kualitas vokal natural dengan timbre yang halus dan vokal tebal",
+        "Daya tahan baterai handal serta fitur pengisian daya cepat"
+      ],
+      "cons": [
+        "Material bodi mudah menempelkan noda sidik jari dan minyak",
+        "Mode kabel analog tidak mengaktifkan DAC internal dan fitur DSP",
+        "Harga jual tergolong tinggi bagi sebagian konsumen"
+      ],
+      "buyIf": "Anda mencari headphone wireless flagship dengan ANC terbaik, kejernihan vokal prima, dan kenyamanan pemakaian jangka panjang.",
+      "skipIf": "Anda mencari headphone yang sepenuhnya optimal digunakan via kabel analog atau membutuhkan perangkat dengan harga lebih terjangkau.",
+      "specs": {
+        "Driver": "New Driver Unit Co-engineered with Mastering Engineers",
+        "Microphone": "12 Microphones System",
+        "Battery Life": "Up to 40 hours playback (30 hours with ANC on)",
+        "Charging": "Fast charging 3 minutes for 3 hours playback",
+        "Codecs": "LDAC, AAC, SBC",
+        "Features": "Active Noise Cancellation, 10-band Equalizer, Speak-to-Chat, Multipoint Connection"
       },
       "featured": false,
       "status": "publish"
