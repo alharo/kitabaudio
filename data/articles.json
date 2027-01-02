@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T04:29:47.793Z",
+  "lastSyncedAt": "2027-01-02T05:29:50.580Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 72,
+  "totalArticles": 73,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5076,6 +5076,81 @@
         "Battery Life": "Up to 7 hours (ANC off), 22 hours with case",
         "Connectivity": "Bluetooth",
         "Features": "Active Noise Cancellation, Gaming Mode"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "baseus-bp1-pro",
+      "title": "Review Baseus BP1 Pro: TWS Murah Fitur Lengkap tapi Ada Minus",
+      "productName": "Baseus BP1 Pro",
+      "brand": "Baseus",
+      "category": "tws",
+      "priceIdr": 350000,
+      "priceLabel": "~Rp 350 rb",
+      "score": 7.8,
+      "verdictBadge": "Layak Dipertimbangkan",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-06-21",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eJ6maeAGyrk",
+      "youtubeTitle": "Baseus BP1 Pro Review & Perbandingan Dengan TWS 200ribuan Lainnya",
+      "image": "baseus-bp1-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Baseus BP1 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBaseus%2520BP1%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro",
+      "affiliateLinks": [
+        {
+          "label": "Baseus BP1 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBaseus%2520BP1%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro_p1",
+          "subId": "webapp_kitabaudio_tws_baseusbp1pro_p1"
+        },
+        {
+          "label": "Tozo Aerosound 3",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F29320563394&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro_p2",
+          "subId": "webapp_kitabaudio_tws_baseusbp1pro_p2"
+        },
+        {
+          "label": "Tozo Aerosound NC9",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F29683498446&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro_p3",
+          "subId": "webapp_kitabaudio_tws_baseusbp1pro_p3"
+        },
+        {
+          "label": "Soundpeats Clear",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F22259867167&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro_p4",
+          "subId": "webapp_kitabaudio_tws_baseusbp1pro_p4"
+        },
+        {
+          "label": "QCY HT15 Buds ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1152806143%2F26283500553&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_baseusbp1pro_p5",
+          "subId": "webapp_kitabaudio_tws_baseusbp1pro_p5"
+        }
+      ],
+      "subId": "webapp_kitabaudio_tws_baseusbp1pro",
+      "tldr": "Baseus BP1 Pro menawarkan fitur melimpah seperti LDAC dan ANC dengan harga terjangkau, namun memiliki kekurangan pada custom EQ dan kenyamanan ANC.",
+      "highlights": [
+        "Mendukung codec audio LDAC untuk kualitas suara lebih baik",
+        "Dilengkapi fitur Active Noise Cancellation (ANC) dan multipoint connection",
+        "Daya tahan baterai diklaim mencapai total 55 jam penggunaan",
+        "Tuning suara default sudah cukup aman dan disukai kebanyakan orang",
+        "Kualitas mikrofon cukup baik untuk penggunaan di luar ruangan"
+      ],
+      "pros": [
+        "Fitur sangat lengkap di kelas harga terjangkau",
+        "Daya tahan baterai sangat awet",
+        "Tuning suara bawaan enak dan aman tanpa diulik"
+      ],
+      "cons": [
+        "Fitur ANC membuat sebagian pengguna merasa cepat pusing",
+        "Custom EQ merusak tonal suara bawaan secara drastis",
+        "Cara pairing multipoint cukup rumit dan membingungkan"
+      ],
+      "buyIf": "Anda mencari TWS terjangkau dengan fitur lengkap seperti LDAC, daya tahan baterai panjang, dan puas menggunakan suara bawaan tanpa custom EQ.",
+      "skipIf": "Anda sangat sensitif terhadap tekanan ANC yang bikin pusing atau gemar melakukan custom EQ mendalam pada TWS Anda.",
+      "specs": {
+        "bluetooth_version": "Bluetooth 6.0",
+        "battery_life": "Hingga 55 jam dengan casing",
+        "codec": "LDAC",
+        "features": "ANC, Multipoint Connection, Custom EQ App"
       },
       "featured": false,
       "status": "publish"
