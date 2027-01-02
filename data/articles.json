@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T13:30:09.871Z",
+  "lastSyncedAt": "2027-01-02T14:30:16.748Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 81,
+  "totalArticles": 82,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5769,6 +5769,84 @@
       "specs": {
         "rentang_harga": "Rp100.000 - Rp1.000.000",
         "kategori": "TWS & Wireless Earbuds"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "shanling-ua1-plus",
+      "title": "Rekomendasi DAC Terbaik Harga 100 Ribu hingga 1 Juta Rupiah",
+      "productName": "Shanling UA1 Plus",
+      "brand": "Shanling",
+      "category": "dac-amp",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 8.8,
+      "verdictBadge": "Best Value DAC",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-03-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gnah6nE3yPQ",
+      "youtubeTitle": "Rekomendasi DAC 100ribu - 1juta Edisi Lebaran 2025",
+      "image": "shanling-ua1-plus.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Shanling UA1 Plus",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F15098503761&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p",
+      "affiliateLinks": [
+        {
+          "label": "Kinera Celest Ruyi DAC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F28272204640&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p1",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p1"
+        },
+        {
+          "label": "Moondrop Echo",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3012339%2F24342311507&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p2",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p2"
+        },
+        {
+          "label": "Kinera CD2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26624696614&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p3",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p3"
+        },
+        {
+          "label": "Shanling UA1 Plus",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F15098503761&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p4",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p4"
+        },
+        {
+          "label": "EPZ TP35",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26315238733&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p5",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p5"
+        },
+        {
+          "label": "Kiwi Allegro Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26574810556&affiliate_id=11366240034&sub_id=webapp_kitabaudio_dacamp_shanlingua1p_p6",
+          "subId": "webapp_kitabaudio_dacamp_shanlingua1p_p6"
+        }
+      ],
+      "subId": "webapp_kitabaudio_dacamp_shanlingua1p",
+      "tldr": "Rekomendasi DAC portable terbaik mulai dari harga 100 ribuan hingga 1 jutaan untuk meningkatkan kualitas suara smartphone atau laptop Anda.",
+      "highlights": [
+        "Pembahasan berbagai pilihan DAC portable dari kelas entry-level hingga menengah.",
+        "Kinera Celest Ruyi DAC menawarkan performa punchy dengan harga sekitar 100 ribuan.",
+        "Shanling UA1 Plus hadir di kisaran 600 ribuan dengan fitur filter suara dan separasi jempolan.",
+        "EPZ TP35 dibekali chip DAC Cirrus Logic dengan build quality kabel yang menarik.",
+        "Pilihan fleksibel mulai dari jack 3.5mm hingga opsi balanced 4.4mm."
+      ],
+      "pros": [
+        "Pilihan produk sangat bervariasi sesuai budget dari 100 ribu sampai 1 juta rupiah.",
+        "Sebagian besar DAC sudah mendukung peningkatan teknikalitas, separasi, dan imaging yang signifikan.",
+        "Beberapa model dilengkapi fitur tambahan seperti dukungan mikrofon atau pilihan port balanced."
+      ],
+      "cons": [
+        "Beberapa seri entry-level memiliki keterbatasan pada tenaga dorong atau fitur pendukung.",
+        "Pengoperasian tombol atau kontrol pada beberapa model memerlukan sedikit adaptasi."
+      ],
+      "buyIf": "Anda ingin meningkatkan kualitas suara dari HP atau laptop menggunakan IEM kesayangan tanpa menguras kantong.",
+      "skipIf": "Anda sudah puas dengan output audio bawaan perangkat atau mencari DAC desktop kelas atas.",
+      "specs": {
+        "Rentang Harga": "Rp100.000 - Rp1.000.000",
+        "Kategori Produk": "DAC & Amp Portable",
+        "Rekomendasi Utama": "Kinera Celest Ruyi, Moondrop Echo, Kinera CD2, Shanling UA1 Plus, EPZ TP35, Kiwi Allegro Pro"
       },
       "featured": false,
       "status": "publish"

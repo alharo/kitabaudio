@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T13:30:07.686Z",
-  "lastResult": "published:earfun-air-pro-4",
+  "lastRunAt": "2027-01-02T14:30:13.972Z",
+  "lastResult": "published:shanling-ua1-plus",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -86,11 +86,34 @@
     "n9Z0M9HEi_A",
     "ZYrocvPUEf0",
     "9y3q2iYVo4w",
-    "ucCPiEmTsrA"
+    "ucCPiEmTsrA",
+    "gnah6nE3yPQ"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T14:30:13.972Z",
+      "trigger": "cron",
+      "runId": "53310728069",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "shanling-ua1-plus",
+          "productName": "Shanling UA1 Plus",
+          "videoId": "gnah6nE3yPQ",
+          "videoDate": "2025-03-25",
+          "category": "dac-amp",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T13:30:07.686Z",
       "trigger": "cron",
@@ -1337,34 +1360,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T12:29:49.250Z",
-      "trigger": "cron",
-      "runId": "52964786090",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "vivo-x300-ultra",
-          "productName": "vivo X300 Ultra",
-          "videoId": "fR1usV5i_LE",
-          "videoDate": "2026-05-12",
-          "category": "dac-amp",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "2FBv6h5j9S8",
-          "title": "CrinEar Reference - IEM Netral Terbaik 2026",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2514,11 +2509,11 @@
     {
       "videoId": "gnah6nE3yPQ",
       "title": "Rekomendasi DAC 100ribu - 1juta Edisi Lebaran 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-03-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 337,
-      "description": ""
+      "description": "Rekomendasi DAC 100ribu - 1juta Edisi Lebaran 2025\nBantu cekout pakai link di video yah atau di kitab audio\n\nShopee\nKinera Celest Ruyi DAC: https://s.shopee.co.id/9Up5RMYa37\nMoondrop Echo: https://s.shopee.co.id/4L6zID5Yir | https://s.shopee.co.id/AKOCSMCNwV\nKinera CD2 : https://s.shopee.co.id/3frIVUa8On\nShanling UA1 Plus: https://s.shopee.co.id/5KzWUde4jS | https://s.shopee.co.id/7ARAg2f5UJ\nEPZ TP35: https://s.shopee.co.id/1LTNjNhsEC\nKiwi Allegro Pro: https://s.shopee.co.id/3LES7McD2C\n\nTiktokShop\nKinera Celest Ruyi DAC: https://vt.tokopedia.com/t/ZSrRamE3g/\nMoondrop Echo: https://vt.tokopedia.com/t/ZSrRaMvCW/\nKinera CD2 : https://vt.tokopedia.com/t/ZSrRafMAm/\nShanling UA1 Plus: https://vt.tokopedia.com/t/ZSrRaMHaP/\nEPZ TP35: https://vt.tokopedia.com/t/ZSrRa5E96/\nKiwi Allegro Pro: https://vt.tokopedia.com/t/ZSrRaL7jF/\n\nTokped\nKinera Celest Ruyi DAC: https://tk.tokopedia.com/ZSkFbmPMD/\nKinera CD2 : https://tk.tokopedia.com/ZSkFg2uFf/\nEPZ TP35:  https://tk.tokopedia.com/ZSkFb6rLf/\nKiwi Allegro Pro: https://tk.tokopedia.com/ZSkFboxd2/\n\nTierlist Kitab Audio: https://bit.ly/kitabaudio\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nDisclaimer:  Rekomendasi bersifat subjektif , bukan paling audio, bukan si paling audiophile or si paling pro, hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria. Jika tidak suka tidak perlu dishare kemana2\n\nJika lebih tahu, lebih paham punya rekomendasi sendiri silakan rekam sendiri youtubenya dan bikin share tier list sendiri. \nini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya. Sehingga tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\n0:00 - Kebijakan Memilih DAC\n1:31 - Kinera Celest Ruyi DAC\n2:03 - Moondrop Echo\n2:36 - Kinera CD2 \n3:28 - Shanling UA1 Plus\n4:21 - EPZ TP35\n5:03 - Kiwi Allegro Pro\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem #tws #DAC #shanling #fiio"
     },
     {
       "videoId": "sM3uASAAyLc",
