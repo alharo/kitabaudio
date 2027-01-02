@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T11:30:10.107Z",
+  "lastSyncedAt": "2027-01-02T12:29:52.516Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 79,
+  "totalArticles": 80,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5567,6 +5567,71 @@
         "Battery Life": "Up to 60 hours (ANC off), 37 hours (ANC on)",
         "Latency": "55 ms low latency mode",
         "Connectivity": "Bluetooth, USB Type-C Audio"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "edifier-wh700nb-pro",
+      "title": "Review Edifier WH700NB Pro vs W800BT Pro & W830NB",
+      "productName": "Edifier WH700NB Pro",
+      "brand": "Edifier",
+      "category": "headphone",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 7.2,
+      "verdictBadge": "Skip WH700NB Pro",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-04-22",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9y3q2iYVo4w",
+      "youtubeTitle": "Perbandingan Headphone -  Edifier WH700NB Pro vs W800BT Pro vs W830NB",
+      "image": "edifier-wh700nb-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Edifier WH700NB Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F29729019111&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_edifierwh700",
+      "affiliateLinks": [
+        {
+          "label": "Edifier WH700NB Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F29729019111&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_edifierwh700_p1",
+          "subId": "webapp_kitabaudio_headphone_edifierwh700_p1"
+        },
+        {
+          "label": "Edifier W800BT Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F26410038900&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_edifierwh700_p2",
+          "subId": "webapp_kitabaudio_headphone_edifierwh700_p2"
+        },
+        {
+          "label": "Edifier W830NB",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F26163418100&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_edifierwh700_p3",
+          "subId": "webapp_kitabaudio_headphone_edifierwh700_p3"
+        }
+      ],
+      "subId": "webapp_kitabaudio_headphone_edifierwh700",
+      "tldr": "Edifier WH700NB Pro kurang direkomendasikan karena suaranya terlalu bright dan tanpa custom EQ, lebih baik pilih W800BT Pro atau W830NB.",
+      "highlights": [
+        "Dibandingkan langsung dengan model Edifier W800BT Pro dan W830NB dalam hal build dan suara",
+        "Daya tahan baterai Edifier WH700NB Pro mencapai 56 jam pemakaian",
+        "Fitur Active Noise Cancellation pada WH700NB Pro mengubah tuning suara menjadi lebih V-shape",
+        "Dukungan mode kabel USB Type-C yang menyamakan kualitas suara seperti Bluetooth",
+        "Edifier W830NB hadir sebagai opsi tertinggi dengan LDAC dan parametric EQ"
+      ],
+      "pros": [
+        "Build quality kokoh dengan metal insert dan desain bisa dilipat",
+        "Daya tahan baterai sangat awet di kelasnya",
+        "Tersedia mode kabel USB Type-C yang minim kompresi digital"
+      ],
+      "cons": [
+        "Suara bawaan terlalu bright dan sibilant",
+        "Tidak ada fitur custom EQ di aplikasinya",
+        "Perubahan tuning drastis saat mode ANC dinyalakan"
+      ],
+      "buyIf": "Anda mencari headphone entry-level dengan build kokoh dan tidak masalah dengan karakter suara bright.",
+      "skipIf": "Anda menginginkan suara yang seimbang, butuh custom EQ, atau bisa memilih W800BT Pro yang lebih aman.",
+      "specs": {
+        "Battery Life": "56 hours",
+        "Bluetooth Codec": "AAC, SBC",
+        "Game Mode Latency": "60 ms",
+        "Wired Mode": "USB Type-C"
       },
       "featured": false,
       "status": "publish"

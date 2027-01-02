@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T11:30:06.871Z",
-  "lastResult": "published:earfun-wave-life",
+  "lastRunAt": "2027-01-02T12:29:49.269Z",
+  "lastResult": "published:edifier-wh700nb-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -84,11 +84,45 @@
     "y3gao1TeQc8",
     "IpZL_yXIoMc",
     "n9Z0M9HEi_A",
-    "ZYrocvPUEf0"
+    "ZYrocvPUEf0",
+    "9y3q2iYVo4w"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T12:29:49.269Z",
+      "trigger": "cron",
+      "runId": "53297504336",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 2,
+      "articles": [
+        {
+          "slug": "edifier-wh700nb-pro",
+          "productName": "Edifier WH700NB Pro",
+          "videoId": "9y3q2iYVo4w",
+          "videoDate": "2025-04-22",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "Sx2eHxsy4cw",
+          "title": "Soundcore Aerofit 2 - OWS Suara Terbaik 2025 + Soundcore V20i",
+          "reason": "no_gadget_review_signal"
+        },
+        {
+          "videoId": "Xzo48-aukyU",
+          "title": "Ziigaat Odyssey Lawan Juzear 61t & EPZ P50 - Persaingan Ketat IEM 3 Juta",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 2 dilewati"
+    },
     {
       "at": "2027-01-02T11:30:06.871Z",
       "trigger": "cron",
@@ -1325,28 +1359,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T10:30:13.396Z",
-      "trigger": "cron",
-      "runId": "52948252218",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "fat-frequency-sakura",
-          "productName": "Fat Frequency Sakura",
-          "videoId": "rtjIvMdc5mw",
-          "videoDate": "2026-07-03",
-          "category": "iem",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2460,11 +2472,11 @@
     {
       "videoId": "9y3q2iYVo4w",
       "title": "Perbandingan Headphone -  Edifier WH700NB Pro vs W800BT Pro vs W830NB",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-04-22",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1183,
-      "description": ""
+      "description": "Review + Compare -  WH700NB Pro vs W800BT Pro vs W830NB\nEdifier WH700NB Pro\nEdifier W800BT Pro\nEdifier W830NB \n\nShopee:\nWH700NB Pro: https://s.shopee.co.id/VtWSExqk5\nW800BT Pro: https://s.shopee.co.id/5pv2o8AvkA\nW830NB: https://s.shopee.co.id/8Uvnz357Nj\n\nTiktok:\nW800BT Pro: https://vt.tokopedia.com/t/ZSrnkfX7r/\nW830NB: https://vt.tokopedia.com/t/ZSrnkxUYK/\n\nProduk dikirimkan PT Harman Indonesia. Tangan pertama Resmi Edifier di Indonesia. Gua gak dikasih brief, gw inisiatif review sendiri juga bukan ditawarin, tidak ada revisi ataupun preview video ini ke PT Harman Indonesia sebelum posting. Gua diijinkan review sebebas yang gua mau. review tetep subjekfit untuk followers sendiri bukan buat dilempar ke kalangan, kaum, forum, ataupun grup tertentu.\n\nTIER LIST SUBJEKTIF \nKITAB AUDIO: https://bit.ly/kitabaudio\n\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\n0:00 - Intro\n0:24 - Disclaimer, Saweria, Kitab\n1:01 - Built, Fit, Earpads\n4:04 - Battery, Latency, Codec\n4:54 - Active Noise Cancellation\n6:52 - Sound Quality\n11:04 - App, EQ\n14:25 - USB Type C Mode\n15:14 - Microphone Test\n16:19 - Persaingan Kompetisi Lainnnya\n18:16 - Rekomendasi & Ekspektasi\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi  #iem #tinhifi #twsmurah #tws #truthear #earphones #wirelessheadphones #bluetoothspeaker #headphonemurah #headphonebluetooth #bluetoothheadphones #edifier"
     },
     {
       "videoId": "Q9_MrC8KlvI",
@@ -3277,6 +3289,18 @@
       "title": "Apa itu Lossless Audio dan Hi Res? Penjelasan Awam",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T11:30:01.547Z"
+    },
+    {
+      "videoId": "Sx2eHxsy4cw",
+      "title": "Soundcore Aerofit 2 - OWS Suara Terbaik 2025 + Soundcore V20i",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T12:29:39.402Z"
+    },
+    {
+      "videoId": "Xzo48-aukyU",
+      "title": "Ziigaat Odyssey Lawan Juzear 61t & EPZ P50 - Persaingan Ketat IEM 3 Juta",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T12:29:39.403Z"
     }
   ]
 }
