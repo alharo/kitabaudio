@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T01:29:48.007Z",
-  "lastResult": "published:soundpeats-h3",
+  "lastRunAt": "2027-01-02T02:29:45.932Z",
+  "lastResult": "published:earfun-open-jump",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -74,11 +74,34 @@
     "7TgnCf-9yvE",
     "3l3lZwSx1KA",
     "DAhqfDwXeIE",
-    "OOkP63xvuuY"
+    "OOkP63xvuuY",
+    "zEIpanqi3Jg"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T02:29:45.932Z",
+      "trigger": "cron",
+      "runId": "53235994787",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "earfun-open-jump",
+          "productName": "Earfun Open Jump",
+          "videoId": "zEIpanqi3Jg",
+          "videoDate": "2025-07-05",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T01:29:48.007Z",
       "trigger": "cron",
@@ -1404,28 +1427,6 @@
         }
       ],
       "message": "5 artikel diposting, 4 dilewati"
-    },
-    {
-      "at": "2026-12-31T01:32:52.718Z",
-      "trigger": "cron",
-      "runId": "52878947397",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "sony-wh-1000xm4c",
-          "productName": "Sony WH-1000XM4C",
-          "videoId": "DH13jMYbUnA",
-          "videoDate": "2026-11-10",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2404,11 +2405,11 @@
     {
       "videoId": "zEIpanqi3Jg",
       "title": "OWS Anting atau Over Ear? Earfun Clip VS Open Jump",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-07-05",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 837,
-      "description": ""
+      "description": "OWS Anting atau Over Ear? Earfun Clip VS Open Jump\nVS Soundcore V20i, Moondrop Pill, Soundcore Aerofit 2\n\nShopee\nEarfun Clip: https://s.shopee.co.id/40VNVBwMhC\nEarfun OpenJump: https://s.shopee.co.id/7KlpTNARWO\nSoundcore V20i: https://s.shopee.co.id/6fW8gBjvXM\nMoondrop Pill: https://s.shopee.co.id/6VCiULrxTj\nSoundcore Aerofit 2: https://s.shopee.co.id/gEvXEoSLF\n\nTiktokShop\nEarfun Clip: https://vt.tokopedia.com/t/ZSBP7Ut9E/\nEarfun OpenJump: https://vt.tokopedia.com/t/ZSBP7AxRY/\nSoundcore V20i: https://vt.tokopedia.com/t/ZSBP72sUB/\nMoondrop Pill: https://vt.tokopedia.com/t/ZSBP78sAb/\nSoundcore Aerofit 2: https://vt.tokopedia.com/t/ZSBP7PyST/\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nJika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:20 - Disclaimer + Support Channel\n0:42 - Kenapa ga suka OWS + target audience\n1:58 - Fitting Earfun Openjump\n3:01 - Fitting Earfun Clip\n3:49 - Sound Quality Earfun Clip\n4:22 - Logika Menggunakan EQ\n5:42 - App Run Thru\n6:17 - Control Earfun Clip\n6:42 - App Run Thru 2\n6:55- Sound Quality Earfun Openjump\n7:39 - Kekurangan & kelebihan suara OWS\n8:49 - EQ Openjump\n9:00 - VS Moondrop Pill\n10:34 - Soundcore Aerofit 2\n11:44 - Soundcore V20i\n12:35 - Mic test\n13:10 - Konklusi\n\n\n\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #earfun #soundpeats #twsmurah #twsbluetooth #wirelessheadphones #Redmi #xiaomi #soundcore #earfun #ows"
     },
     {
       "videoId": "IIxaDCO1ces",

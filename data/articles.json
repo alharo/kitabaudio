@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T01:29:50.648Z",
+  "lastSyncedAt": "2027-01-02T02:29:47.737Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 69,
+  "totalArticles": 70,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -3320,6 +3320,53 @@
         "Battery Life": "7 jam (earbud) / 37 jam (total dengan case)",
         "Connectivity": "Bluetooth dengan Multipoint Connection",
         "ANC": "Adaptive Active Noise Cancellation"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "earfun-open-jump",
+      "title": "Review Earfun Clip & Open Jump: Pilihan OWS Terbaik",
+      "productName": "Earfun Open Jump",
+      "brand": "Earfun",
+      "category": "tws",
+      "priceIdr": 800000,
+      "priceLabel": "~Rp 800 rb",
+      "score": 8.1,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-07-05",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zEIpanqi3Jg",
+      "youtubeTitle": "OWS Anting atau Over Ear? Earfun Clip VS Open Jump",
+      "image": "earfun-open-jump.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Earfun Open Jump",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377464282%2F43653082647&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_earfunopenju",
+      "subId": "webapp_kitabaudio_tws_earfunopenju",
+      "tldr": "Earfun Open Jump dan Earfun Clip tawarkan opsi open wearable stereo terbaik di bawah sejuta, ideal untuk olahraga luar ruangan.",
+      "highlights": [
+        "Hadir dalam dua model yaitu desain anting Earfun Clip dan over-ear Earfun Open Jump",
+        "Menggunakan tombol fisik yang responsif dan minim salah pencet",
+        "Mendukung kustomisasi EQ 10 band melalui aplikasi pendukung",
+        "Latensi rendah di bawah 50 milidetik yang handal untuk berbagai kebutuhan",
+        "Menawarkan nilai jual menarik di kisaran harga delapan ratus ribuan"
+      ],
+      "pros": [
+        "Fitting sangat aman dan nyaman dipakai untuk aktivitas olahraga lari atau sepedaan",
+        "Model over-ear Earfun Open Jump menyajikan kualitas suara yang lebih baik",
+        "Kontrol tombol fisik lebih disukai dibanding kontrol sentuh yang rawan tersentuh"
+      ],
+      "cons": [
+        "Karakter suara open wearable stereo memiliki bass yang terbatas dibanding TWS ber-earlips",
+        "Model anting terasa agak bright pada suara default-nya"
+      ],
+      "buyIf": "Kamu mencari earphone open-ear yang nyaman dan aman untuk berolahraga lari atau bersepeda tanpa mengorbankan suara sekitar.",
+      "skipIf": "Kamu mengutamakan isolasi suara maksimal dan dentuman bass mendalam layaknya IEM in-ear konvensional.",
+      "specs": {
+        "Bluetooth": "Versi 5.3 dan 6.0",
+        "IP Rating": "IPX7 / IP55",
+        "Latency": "Di bawah 50 ms",
+        "Battery Life": "Hingga 11 jam playback"
       },
       "featured": false,
       "status": "publish"
