@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-01T23:29:42.979Z",
-  "lastResult": "published:softears-studio-2",
+  "lastRunAt": "2027-01-02T00:29:42.816Z",
+  "lastResult": "published:tozo-h100",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -72,11 +72,40 @@
     "E0yGj6A7UMg",
     "-amKyuyeVz0",
     "7TgnCf-9yvE",
-    "3l3lZwSx1KA"
+    "3l3lZwSx1KA",
+    "DAhqfDwXeIE"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T00:29:42.816Z",
+      "trigger": "cron",
+      "runId": "53223086611",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "tozo-h100",
+          "productName": "Tozo H100",
+          "videoId": "DAhqfDwXeIE",
+          "videoDate": "2025-07-12",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "HJIappe6xQg",
+          "title": "Bluetooth Speaker Sony Ult Field 3 dan Sony Ult Field 5",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-01T23:29:42.979Z",
       "trigger": "cron",
@@ -1396,34 +1425,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-30T23:29:55.248Z",
-      "trigger": "cron",
-      "runId": "52862259052",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "vivo-v80",
-          "productName": "Vivo V80",
-          "videoId": "kjqOUpPw6_4",
-          "videoDate": "2026-11-21",
-          "category": "dac-amp",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "gtyq2WhBPVA",
-          "title": "Kenapa AIO gak ada Kipas Tengah di CPU? kaya Noctua NL-LC1",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2384,11 +2385,11 @@
     {
       "videoId": "DAhqfDwXeIE",
       "title": "Headphone Bluetooth Terbaik 300ribu - Tozo H100",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-07-12",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 879,
-      "description": ""
+      "description": "Headphone Bluetooth Terbaik 300ribu - Tozo H100\nApakah mirip dengan Tozo H10? Dan apakah mampu melawan\nEdifier W800BT Pro, Soundpeat Space Pro, dan Earfun Wave life\n\nShopee Tozo H10: https://s.shopee.co.id/801chNSU5Y\nTiktokShop: https://vt.tokopedia.com/t/ZSBXNcYke/\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nProduk ini dikirimkan oleh tim Tozo Indonesia, jika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:21 - Disclaimer + Support Channel\n0:43 - Build, Baterai, Codec, Game Mode\n1:53 - Mode Kabel Jack 3.5\n2:08 - Ganti Earpads\n3:02 - Fitting\n3:46 - Control\n4:21 - Sound Quality\n6:01 - VS Tozo H10\n7:03 - VS Edifier W800BT Pro\n7:50 - Earfun Wave Life\n8:14 - Song Test\n10:45 - Equalizer & App Run Thru\n12:02 - Mic Test\n12:27 - Konklusi, Ekspektasi, Rekomendasi\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones  #soundcore #sony #wirelessheadphones #headphonebluetooth #sony #edifier #headset"
     },
     {
       "videoId": "OOkP63xvuuY",
@@ -3330,6 +3331,12 @@
       "title": "CrinEar Daybreak - 2 Juta Terbaik lawan EPZ P50 dan Ziigaat Lush",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-01T23:29:38.692Z"
+    },
+    {
+      "videoId": "HJIappe6xQg",
+      "title": "Bluetooth Speaker Sony Ult Field 3 dan Sony Ult Field 5",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T00:29:37.887Z"
     }
   ]
 }
