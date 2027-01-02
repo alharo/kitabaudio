@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T14:30:13.972Z",
-  "lastResult": "published:shanling-ua1-plus",
+  "lastRunAt": "2027-01-02T15:30:21.747Z",
+  "lastResult": "published:kinera-wyvern-putih",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -87,11 +87,34 @@
     "ZYrocvPUEf0",
     "9y3q2iYVo4w",
     "ucCPiEmTsrA",
-    "gnah6nE3yPQ"
+    "gnah6nE3yPQ",
+    "sM3uASAAyLc"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T15:30:21.747Z",
+      "trigger": "cron",
+      "runId": "53317709255",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "kinera-wyvern-putih",
+          "productName": "Kinera Wyvern Putih",
+          "videoId": "sM3uASAAyLc",
+          "videoDate": "2025-03-23",
+          "category": "iem",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T14:30:13.972Z",
       "trigger": "cron",
@@ -1332,34 +1355,6 @@
         }
       ],
       "message": "1 artikel diposting, 2 dilewati"
-    },
-    {
-      "at": "2026-12-31T13:29:48.314Z",
-      "trigger": "cron",
-      "runId": "52973277771",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "noir-resonance",
-          "productName": "Noir Resonance",
-          "videoId": "dSPjP6jZIk4",
-          "videoDate": "2026-05-01",
-          "category": "headphone",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "yoSDBVzwBuE",
-          "title": "Shokz Openfit Pro - OWS Terbaik 2026",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2518,11 +2513,11 @@
     {
       "videoId": "sM3uASAAyLc",
       "title": "Rekomendasi IEM 100ribu hingga 1 Juta -  Q1 2025",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-03-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1020,
-      "description": ""
+      "description": "Rekomendasi In Ear Monitor 100ribu hingga 1 Juta -  Q1 2025\nBantu checkout pakai link di video langsung, jangan diwishlist atau via Kitab Audio\n\nTier List Kitab Audio: https://bit.ly/kitabaudio\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan    \nTiktok:     / fernandagunsan   \n\nDisclaimer:  Rekomendasi bersifat subjektif , bukan paling audio, bukan si paling audiophile or si paling pro, hanya sekedar sharing saja untuk akun sendiri, followers sendiri, bukan untuk dilempar ke grup2 tertentu, bukan menjadi si paling benar juga. enggak. sekedar sharing saja. kalo suka informasinya  boleh support subscibe, like komen, or saweria. Jika tidak suka tidak perlu dishare kemana2\n\nJika lebih tahu, lebih paham punya rekomendasio sendiri silakan rekam sendiri youtubenya dan bikin share tier list sendiri. \nini bukan jadi patokan utama. Silakan mencari informasi dari sumber lain juga. \n\nIni saya buat karena banyak followers suka tanya jadi saya rangkum di sini saja. bukan menjadi guru, nabi panutan, bukan. pure buat followers sendiri subscriber sendiri bukan komunitas/grup kalangan tertentu. Apabila ada kalimat yang salah mohon maaf. \n\nVideo ini hanya saya taruh di sosial media pribadi saya, tidak pernah saya niatkan untuk sebarkan di grup atau komunitas manapun. Jika nantinya ada masyarakat yang share video ini dan takut mengganggu atau mengotori timeline atau jadi bikin ricuh gara2 video ini sebaiknya saya sarankan rekan2 admin bisa filter saja agar video ini tidak diloloskan postingannya. Sehingga tidak muncul di grup tertentu yang memicu keributan yang saya tidak pernah niatkan untuk ada sama sekali.\n\nShopee:\nKZ EDC Pro: https://s.shopee.co.id/8pXylpVeZP\nTin Hifi C0: https://s.shopee.co.id/20hedIuW2G\nCCA Polaris: https://s.shopee.co.id/5puNCNx3bt\nKZ Castor Pro: https://s.shopee.co.id/7zyrmOAxBs\nSalnotes Zero 2: https://s.shopee.co.id/2LKV208pI4\nTangzu Wan er Studio: https://s.shopee.co.id/LZQeOoMiH\nKinera Wyvern Putih: https://s.shopee.co.id/9zjwACukpp\nTin Hifi C2 2025: https://s.shopee.co.id/1g4oEuqoi7\nEPZ Q1 Pro: https://s.shopee.co.id/10p7Ri13xN\nTin Hifi C3 Mark ii: https://s.shopee.co.id/3LD2E3R3kv\nInawaken Dawn MS: https://s.shopee.co.id/60DnP59HCt\n7hz Sonus: https://s.shopee.co.id/6KqdnjkJeJ \nTangzu Xuan Ji: https://s.shopee.co.id/9AApB0POCo\nKefine Klean: https://s.shopee.co.id/7KjAzltKTM\nTruthear Zero Red: https://s.shopee.co.id/8pXyoEFbFY\nSimgot EW300: https://s.shopee.co.id/3qAiQ8AYhU | https://s.shopee.co.id/BHOCzUaW5\nTangzu Xuan NV: https://s.shopee.co.id/9KUFPDlD3V\n\nTiktokShop:\nKZ EDC Pro: https://vt.tokopedia.com/t/ZSrd8bQuJ/\nTin Hifi C0: https://vt.tokopedia.com/t/ZSrRPnHxy/\nCCA Polaris: https://vt.tokopedia.com/t/ZSrRPW4yp/\nKZ Castor Pro: -\nSalnotes Zero 2: https://vt.tokopedia.com/t/ZSrRaeuLt/\nTangzu Wan er Studio: https://vt.tokopedia.com/t/ZSrR58BVf/\nKinera Wyvern Putih: https://vt.tokopedia.com/t/ZSrRPKfk5/\nTin Hifi C2 2025: https://vt.tokopedia.com/t/ZSrR5Jkxr/\nEPZ Q1 Pro: https://vt.tokopedia.com/t/ZSrR5Yhmj/\nTin Hifi C3 Mark ii: https://vt.tokopedia.com/t/ZSrRP7AHA/\nInawaken Dawn MS: https://vt.tokopedia.com/t/ZSrR5L2cn/\n7hz Sonus: https://vt.tokopedia.com/t/ZSrR5dFS5/\nTangzu Xuan Ji: https://vt.tokopedia.com/t/ZSrR5r7t6/\nKefine Klean: https://vt.tokopedia.com/t/ZSrR55Y6A/\nTruthear Zero Red: -\nSimgot EW300: https://vt.tokopedia.com/t/ZSrR5BGhC/\nTangzu Xuan NV: https://vt.tokopedia.com/t/ZSrR56hct/\n\n0:00 - Intro\n0:22 - Disclaimer + Support Sawer\n0:46 - KZ EDC Pro\n1:19 - Tin Hifi C0\n1:45 - CCA Polaris\n2:28 - KZ Castor Pro\n3:34 - 300ribu Waner, Zero 2, Wyvern\n4:19 - Salnotes Zero 2\n4:27 - Tangzu Wan er Studio\n4:49 - Kinera Wyvern Putih\n5:48 - 300k other IEMs*1\n6:14 - Tin Hifi C2 2025\n6:48 - EPZ Q1 Pro\n7:50 - Tin Hifi C3 Mark ii\n8:44 - Inawaken Dawn MS\n9:49 - 7hz Sonus\n11:08 - Tangzu Xuan Ji\n11:49 - Kefine Klean\n12:12 - Truthear Zero Red\n13:21 - Simgot EW300\n14:10 - Tangzu Xuan NV\n15:24 - 1juta Other IEMs*2\n16:38 - Conclusion\n300k Other IEMs*1: Moondrop Chu 2, Truthear Gate, Tanchjim Bunny\n1juta Other IEMs*2: Sivga Que, Letshuoer DZ4, Canpur Deep Blue\n\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #fiio #shanling #Simgot #iem #tinhifi #twsmurah #tws #tanchjim #kinera #truthear #earphone  #inearmonitors  #7hz #tangzu #kz #iem #tws"
     },
     {
       "videoId": "XDZUV_t7hzU",

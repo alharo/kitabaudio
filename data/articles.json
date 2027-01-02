@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T14:30:16.748Z",
+  "lastSyncedAt": "2027-01-02T15:30:23.899Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 82,
+  "totalArticles": 83,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5847,6 +5847,140 @@
         "Rentang Harga": "Rp100.000 - Rp1.000.000",
         "Kategori Produk": "DAC & Amp Portable",
         "Rekomendasi Utama": "Kinera Celest Ruyi, Moondrop Echo, Kinera CD2, Shanling UA1 Plus, EPZ TP35, Kiwi Allegro Pro"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "kinera-wyvern-putih",
+      "title": "Rekomendasi IEM Terbaik 100 Ribu hingga 1 Juta Rupiah",
+      "productName": "Kinera Wyvern Putih",
+      "brand": "Kinera",
+      "category": "iem",
+      "priceIdr": 300000,
+      "priceLabel": "~Rp 300 rb",
+      "score": 9,
+      "verdictBadge": "Best Value IEM",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-03-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=sM3uASAAyLc",
+      "youtubeTitle": "Rekomendasi IEM 100ribu hingga 1 Juta -  Q1 2025",
+      "image": "kinera-wyvern-putih.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Kinera Wyvern Putih",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern",
+      "affiliateLinks": [
+        {
+          "label": "KZ EDC Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F29956060480&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p1",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p1"
+        },
+        {
+          "label": "Tin Hifi C0",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F23284171541&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p2",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p2"
+        },
+        {
+          "label": "CCA Polaris",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25505019492&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p3",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p3"
+        },
+        {
+          "label": "KZ Castor Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26016453340&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p4",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p4"
+        },
+        {
+          "label": "Salnotes Zero 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F16221273%2F25856766617&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p5",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p5"
+        },
+        {
+          "label": "Tangzu Wan er Studio",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F26504487227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p6",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p6"
+        },
+        {
+          "label": "Kinera Wyvern Putih",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25850332227&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p7",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p7"
+        },
+        {
+          "label": "Tin Hifi C2 2025",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26463309329&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p8",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p8"
+        },
+        {
+          "label": "EPZ Q1 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F25315431841&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p9",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p9"
+        },
+        {
+          "label": "Tin Hifi C3 Mark ii",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F22118196756&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p10",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p10"
+        },
+        {
+          "label": "Inawaken Dawn MS",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F24093182%2F27766448886&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p11",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p11"
+        },
+        {
+          "label": "7hz Sonus",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F12399298841&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p12",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p12"
+        },
+        {
+          "label": "Tangzu Xuan Ji",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F28165066066&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p13",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p13"
+        },
+        {
+          "label": "Kefine Klean",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F28165458257&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p14",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p14"
+        },
+        {
+          "label": "Truthear Zero Red",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F19080665733&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p15",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p15"
+        },
+        {
+          "label": "Simgot EW300",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F359528249%2F26559130613&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p16",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p16"
+        },
+        {
+          "label": "Tangzu Xuan NV",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F159299554%2F20487520746&affiliate_id=11366240034&sub_id=webapp_kitabaudio_iem_kinerawyvern_p17",
+          "subId": "webapp_kitabaudio_iem_kinerawyvern_p17"
+        }
+      ],
+      "subId": "webapp_kitabaudio_iem_kinerawyvern",
+      "tldr": "Kinera Wyvern Putih menawarkan kualitas suara balance warm dengan fitting yang sangat nyaman di harga sekitar 300 ribuan.",
+      "highlights": [
+        "Masuk dalam jajaran rekomendasi IEM terbaik kategori harga 300 ribuan",
+        "Memiliki desain cangkang resin dengan lekukan ergonomis yang sangat nyaman di telinga",
+        "Karakter suara balance warm dengan vokal yang jernih dan terdepan",
+        "Treble halus tanpa ada kesan menusuk atau sibilans berlebihan",
+        "Imaging dan soundstage yang luas serta mampu bersaing di kelasnya"
+      ],
+      "pros": [
+        "Fitting dan grip sangat nyaman dan pas di telinga",
+        "Tonality balance warm yang sangat musikal dan menyenangkan",
+        "Build quality solid dengan estetika resin yang menarik"
+      ],
+      "cons": [
+        "Kabel bawaan tergolong standar",
+        "Sub-bass tidak terlalu masif bagi pecinta basshead ekstrem"
+      ],
+      "buyIf": "Anda mencari IEM dengan fitting sangat nyaman, vokal tebal, dan tonal musikal yang tidak melelahkan di telinga.",
+      "skipIf": "Anda menyukai suara bass yang sangat dominan (basshead) atau treble yang sangat tajam dan agresif.",
+      "specs": {
+        "Driver": "Dynamic Driver",
+        "Shell Material": "Resin",
+        "Tuning": "Balance Warm",
+        "Kategori Harga": "300 Ribuan"
       },
       "featured": false,
       "status": "publish"
