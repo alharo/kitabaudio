@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T06:30:23.783Z",
+  "lastSyncedAt": "2027-01-02T07:29:46.092Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 74,
+  "totalArticles": 75,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5215,6 +5215,76 @@
         "battery_life": "Hingga 55 jam dengan casing",
         "codec": "LDAC",
         "features": "ANC, Multipoint Connection, Custom EQ App"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "tozo-h10",
+      "title": "Review Tozo H10: Headphone Wireless 600 Ribuan Terbaik?",
+      "productName": "Tozo H10",
+      "brand": "Tozo",
+      "category": "headphone",
+      "priceIdr": 600000,
+      "priceLabel": "~Rp 600 rb",
+      "score": 8.2,
+      "verdictBadge": "Worth It",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-06-08",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oFuPk3Q6yrQ",
+      "youtubeTitle": "Tozo H10 - Headphone 600 Ribu Lawan Soundpeats, Edifier, dan Earfun",
+      "image": "tozo-h10.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Tozo H10",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F29533510244&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh10",
+      "affiliateLinks": [
+        {
+          "label": "Tozo H10",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1195512579%2F29533510244&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh10_p1",
+          "subId": "webapp_kitabaudio_headphone_tozoh10_p1"
+        },
+        {
+          "label": "Earfun Wave Life",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DEarfun%2520Wave%2520Life&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh10_p2",
+          "subId": "webapp_kitabaudio_headphone_tozoh10_p2"
+        },
+        {
+          "label": "Edifier W800BT Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DEdifier%2520W800BT%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh10_p3",
+          "subId": "webapp_kitabaudio_headphone_tozoh10_p3"
+        },
+        {
+          "label": "Soundpeats Space Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundpeats%2520Space%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_headphone_tozoh10_p4",
+          "subId": "webapp_kitabaudio_headphone_tozoh10_p4"
+        }
+      ],
+      "subId": "webapp_kitabaudio_headphone_tozoh10",
+      "tldr": "Tozo H10 adalah headphone wireless 600 ribuan dengan fitur lengkap, volume power kencang, dan kualitas suara natural yang layak dipertimbangkan.",
+      "highlights": [
+        "Daya tahan baterai diklaim hingga 60 jam tanpa ANC dan 40 jam dengan ANC",
+        "Mendukung koneksi multipoint serta mode kabel via jack 3.5mm dan USB Type-C",
+        "Desain earpads unik yang dapat dilepas-pasang dengan mudah hanya dengan cara diputar",
+        "Volume power yang sangat kencang dan bertenaga untuk mengantisipasi lagu ber-mastering pelan",
+        "Aplikasi pendukung menyediakan 10 titik EQ kustom yang sangat fleksibel untuk merapikan tonal"
+      ],
+      "pros": [
+        "Timber suara natural dan akurat di kelasnya",
+        "Volume power tinggi dan responsif terhadap EQ",
+        "Fitur konektivitas lengkap termasuk mode kabel digital Type-C"
+      ],
+      "cons": [
+        "Treble bawaan agak bright dan lancip di area 8kHz hingga 10kHz",
+        "Clamping force dan ukuran earpads kurang pas untuk beberapa bentuk telinga",
+        "Mode ANC dan transparansi tergolong standar saja"
+      ],
+      "buyIf": "Anda mencari headphone wireless terjangkau dengan volume power besar, konektivitas lengkap, dan fleksibilitas EQ yang sangat baik.",
+      "skipIf": "Anda sangat sensitif terhadap treble tinggi yang lancip atau membutuhkan ANC kelas atas yang sangat senyap.",
+      "specs": {
+        "Bluetooth Codec": "AAC, SBC",
+        "Battery Life": "Up to 60 hours (ANC off), Up to 40 hours (ANC on)",
+        "Connectivity": "Bluetooth, 3.5mm Jack, USB Type-C Audio",
+        "App Support": "Tozo App with 10-band EQ"
       },
       "featured": false,
       "status": "publish"

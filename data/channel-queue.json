@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T06:30:20.569Z",
-  "lastResult": "published:sony-wh-1000xm6-2025-12",
+  "lastRunAt": "2027-01-02T07:29:42.610Z",
+  "lastResult": "published:tozo-h10",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -79,11 +79,40 @@
     "IIxaDCO1ces",
     "9bkoTa4Sn-Q",
     "eJ6maeAGyrk",
-    "fXH5t9FNRVU"
+    "fXH5t9FNRVU",
+    "oFuPk3Q6yrQ"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T07:29:42.610Z",
+      "trigger": "cron",
+      "runId": "53266351312",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 1,
+      "articles": [
+        {
+          "slug": "tozo-h10",
+          "productName": "Tozo H10",
+          "videoId": "oFuPk3Q6yrQ",
+          "videoDate": "2025-06-08",
+          "category": "headphone",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [
+        {
+          "videoId": "z3gfYjpRHW0",
+          "title": "DAC 500ribu - 1 Jutaan dari Akliam",
+          "reason": "no_gadget_review_signal"
+        }
+      ],
+      "message": "1 artikel diposting, 1 dilewati"
+    },
     {
       "at": "2027-01-02T06:30:20.569Z",
       "trigger": "cron",
@@ -1319,34 +1348,6 @@
         }
       ],
       "message": "1 artikel diposting, 3 dilewati"
-    },
-    {
-      "at": "2026-12-31T05:29:53.408Z",
-      "trigger": "cron",
-      "runId": "52908854179",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 1,
-      "articles": [
-        {
-          "slug": "earfun-clip-2",
-          "productName": "Earfun Clip 2",
-          "videoId": "3M1IAjiRsUo",
-          "videoDate": "2026-07-13",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "Rh6i9w1V3Go",
-          "title": "Rakit PC 2026 Buat Pemula Awam",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 1 dilewati"
     }
   ],
   "videos": [
@@ -2379,11 +2380,11 @@
     {
       "videoId": "oFuPk3Q6yrQ",
       "title": "Tozo H10 - Headphone 600 Ribu Lawan Soundpeats, Edifier, dan Earfun",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-06-08",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1214,
-      "description": ""
+      "description": "Tozo H10 - Headphone 600 Ribu perusak pasar, mampu melawan\nEdifier W800BT Pro, Soundpeat Space Pro, dan Earfun Wave life\n\nShopee Tozo H10: https://s.shopee.co.id/7fNvZwNOgo\nTiktokShop: https://vt.tokopedia.com/t/ZSkyC8gwp/\nTokped: https://tk.tokopedia.com/ZSkyC6gjW/\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nProduk ini dikirimkan oleh tim Tozo Indonesia, jika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:27 - Disclaimer\n0:54 - Build Quality, Specs\n1:35 - Mode Kabel 3.5 & Type C\n2:16 - Earpads bisa diganti\n3:19 - Fitting\n4:04 - Control\n4:50 - Perbandingan Fitting\n6:25 - Noise Cancellation & Transparency\n8:31 - Volume Linerarity & Volume Power\n10:19 - Sound Quality\n11:08 - VS Earfun Wave Life\n11:51 - VS Edifier W800BT Pro\n12:15 - VS Soundpeats Space Pro\n13:46 - Custom EQ\n15:31 - VS Edifier W800bt pro part 2\n16:31 - VS Soundpeats Space Pro part 2\n16:55 - Teknikalitas\n17:36 - App Run Thru\n18:37 - Mic Test\n19:06 - Rekomendasi, Ekspektasi, Konklusi\n\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones  #soundcore #sony #wirelessheadphones #headphonebluetooth #sony #tozo #edifier"
     },
     {
       "videoId": "y3gao1TeQc8",
@@ -3259,6 +3260,12 @@
       "title": "Bluetooth Speaker Sony Ult Field 3 dan Sony Ult Field 5",
       "reason": "no_gadget_review_signal",
       "at": "2027-01-02T00:29:37.887Z"
+    },
+    {
+      "videoId": "z3gfYjpRHW0",
+      "title": "DAC 500ribu - 1 Jutaan dari Akliam",
+      "reason": "no_gadget_review_signal",
+      "at": "2027-01-02T07:29:37.176Z"
     }
   ]
 }
