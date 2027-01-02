@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T15:30:23.899Z",
+  "lastSyncedAt": "2027-01-02T16:30:29.528Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 83,
+  "totalArticles": 84,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5981,6 +5981,74 @@
         "Shell Material": "Resin",
         "Tuning": "Balance Warm",
         "Kategori Harga": "300 Ribuan"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "jbl-charge-5",
+      "title": "Perbandingan Speaker Portabel JBL, Bose, dan Sony Terbaik",
+      "productName": "JBL Charge 5",
+      "brand": "JBL",
+      "category": "speaker-mic",
+      "priceIdr": 2000000,
+      "priceLabel": "~Rp 2 jt",
+      "score": 8.8,
+      "verdictBadge": "Best All-Rounder",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-03-21",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XDZUV_t7hzU",
+      "youtubeTitle": "JBL Charge 5 vs Bose Soundlink Flex 2 vs Sony Ult Field 1 vs JBL Flip 6 (No Bacot Comparison)",
+      "image": "jbl-charge-5.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: JBL Charge 5",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DJBL%2520Charge%25205&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_jblcharge5",
+      "affiliateLinks": [
+        {
+          "label": "JBL Charge 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DJBL%2520Charge%25205&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_jblcharge5_p1",
+          "subId": "webapp_kitabaudio_speakermic_jblcharge5_p1"
+        },
+        {
+          "label": "Bose Soundlink Flex 2",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DBose%2520Soundlink%2520Flex%25202&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_jblcharge5_p2",
+          "subId": "webapp_kitabaudio_speakermic_jblcharge5_p2"
+        },
+        {
+          "label": "Sony Ult Field 1",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520Ult%2520Field%25201&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_jblcharge5_p3",
+          "subId": "webapp_kitabaudio_speakermic_jblcharge5_p3"
+        },
+        {
+          "label": "JBL Flip 6",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DJBL%2520Flip%25206&affiliate_id=11366240034&sub_id=webapp_kitabaudio_speakermic_jblcharge5_p4",
+          "subId": "webapp_kitabaudio_speakermic_jblcharge5_p4"
+        }
+      ],
+      "subId": "webapp_kitabaudio_speakermic_jblcharge5",
+      "tldr": "Perbandingan langsung speaker portabel populer kelas 1 hingga 2 jutaan untuk mencari kualitas suara terbaik sesuai kebutuhan audio Anda.",
+      "highlights": [
+        "Membandingkan empat speaker portabel populer dari JBL, Bose, dan Sony",
+        "Pengujian menggunakan genre musik EDM, Jazz, dan Rock",
+        "Perekaman audio menggunakan Stereo XY mic dan PCM recorder",
+        "Rentang harga perangkat berada di kisaran 1 juta hingga 2 juta Rupiah",
+        "Uji coba dilakukan dengan jarak dan posisi penempatan yang konsisten"
+      ],
+      "pros": [
+        "Pengujian audio transparan tanpa banyak basa-basi",
+        "Pilihan model dari merek ternama kelas dunia",
+        "Referensi suara objektif untuk berbagai genre musik"
+      ],
+      "cons": [
+        "Karakter suara tiap produk bisa berbeda tergantung selera",
+        "Tidak ada ulasan mendalam mengenai fitur pintar tambahan"
+      ],
+      "buyIf": "Anda sedang mencari speaker portabel kisaran 1 sampai 2 jutaan dan ingin mendengarkan perbandingan suara langsung sebelum membeli.",
+      "skipIf": "Anda hanya mencari satu merek spesifik tanpa peduli performa merek kompetitor di kelas harga yang sama.",
+      "specs": {
+        "Rentang Harga": "Rp 1.000.000 - Rp 2.500.000",
+        "Metode Uji": "Stereo XY mic PCM recorder",
+        "Genre Musik Uji": "EDM, Jazz, Rock"
       },
       "featured": false,
       "status": "publish"

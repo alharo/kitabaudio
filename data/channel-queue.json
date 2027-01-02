@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T15:30:21.747Z",
-  "lastResult": "published:kinera-wyvern-putih",
+  "lastRunAt": "2027-01-02T16:30:26.890Z",
+  "lastResult": "published:jbl-charge-5",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -88,11 +88,34 @@
     "9y3q2iYVo4w",
     "ucCPiEmTsrA",
     "gnah6nE3yPQ",
-    "sM3uASAAyLc"
+    "sM3uASAAyLc",
+    "XDZUV_t7hzU"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T16:30:26.890Z",
+      "trigger": "cron",
+      "runId": "53324867381",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "jbl-charge-5",
+          "productName": "JBL Charge 5",
+          "videoId": "XDZUV_t7hzU",
+          "videoDate": "2025-03-21",
+          "category": "speaker-mic",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "shopee_search"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T15:30:21.747Z",
       "trigger": "cron",
@@ -1322,39 +1345,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T14:30:18.289Z",
-      "trigger": "cron",
-      "runId": "52981950556",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 2,
-      "articles": [
-        {
-          "slug": "huawei-freebuds-pro-5",
-          "productName": "Huawei FreeBuds Pro 5",
-          "videoId": "0XFZmrsLKs4",
-          "videoDate": "2026-05-04",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [
-        {
-          "videoId": "-8vAhOJp-20",
-          "title": "IEM 600ribu Netral - OoopusX op 22",
-          "reason": "no_gadget_review_signal"
-        },
-        {
-          "videoId": "c5Jzq5UCy_U",
-          "title": "Fifine AM8 Pro - Berkompromi Mic USB Murah",
-          "reason": "no_gadget_review_signal"
-        }
-      ],
-      "message": "1 artikel diposting, 2 dilewati"
     }
   ],
   "videos": [
@@ -2522,11 +2512,11 @@
     {
       "videoId": "XDZUV_t7hzU",
       "title": "JBL Charge 5 vs Bose Soundlink Flex 2 vs Sony Ult Field 1 vs JBL Flip 6 (No Bacot Comparison)",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-03-21",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 686,
-      "description": ""
+      "description": "JBL Charge 5 vs Bose Soundlink Flex 2 vs Sony Ult Field 1 vs JBL Flip 6  (Perbandingan Tanpa Bacot) Speaker 1 juta ke 2 jutaan\nDirekam menggunakan Stereo XY mic. PCM Recorder. bagus lah pokoknya gua jamin.\nPosisinya sekitar 2 meter dari depan speaker sejajar dengan drivernya. seolah2 speaker di taro meja, dan micnya di taro di sofa setinggi telinga gua ketika gua duduk. \n\nTiktokShop: \nJBL Charge 5: https://vt.tokopedia.com/t/ZSrd8P87s/\nBose Soundlink Flex 2: https://vt.tokopedia.com/t/ZSrd8AQQg/\nSony Ult Field 1: https://vt.tokopedia.com/t/ZSrd8Sjyo/\nJBL Flip 6: https://vt.tokopedia.com/t/ZSrd8rUDr/\n\nTIER LIST SUBJEKTIF \nKITAB AUDIO: https://bit.ly/kitabaudio\n\nSupport Saweria: https://saweria.co/fernandagunsan\nInstagram:    / fernandagunsan        \nTiktok:     / fernandagunsan       \n\n0:00 - Charge 5 - EDM\n0:49 - Charge 5 - Jazz\n1:24 - Charge 5 - Rock 1\n2:04 - Charge 5 - Rock 2\n2:47 - Soundlink Flex 2 - EDM\n3:36 - Soundlink Flex 2 - Jazz\n4:11 - Soundlink Flex 2 - Rock 1\n4:55 - Soundlink Flex 2 - Rock 2\n5:37 - Flip 6 - EDM\n6:27 - Flip 6 - Jazz\n7:03 - Flip 6 - Rock 1\n7:47 - Flip 6 - Rock 2\n8:32 - Ult Field 1 - EDM\n9:22 - Ult Field 1 - Jazz\n9:57 - Ult Field 1 - Rock 1\n10:42 - Ult Field 1 - Rock 2\n\n\nSong test list:\n1. I'll Be There (ft. Ratfoot) – Midranger\n2. Mathilda June - Vintage Dream\n3. Music from #InAudio: https://inaudio.org/ \nHeavy Rock Sport Power by Infraction\n4. Music from #InAudio: https://inaudio.org/ \nSport Racing Rock by Infraction\n\n\n\n#audio #audiophile #kz #moondrop #headphones #dac #eq #equalizer #tutorial #mixing #chifi #anker #soundcore #iem  #speaker #bluetoothspeaker #speakermurah #speakerkaraoke #JBL #jblspeakers #sony #bose"
     },
     {
       "videoId": "jihUMCJ7c0M",
