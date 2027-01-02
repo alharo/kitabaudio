@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T08:29:47.862Z",
+  "lastSyncedAt": "2027-01-02T09:30:13.348Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 76,
+  "totalArticles": 77,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5357,6 +5357,81 @@
         "Charging": "Fast charging 3 minutes for 3 hours playback",
         "Codecs": "LDAC, AAC, SBC",
         "Features": "Active Noise Cancellation, 10-band Equalizer, Speak-to-Chat, Multipoint Connection"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundcore-liberty-5",
+      "title": "Review Soundcore Liberty 5 TWS Sejuta Layak Beli?",
+      "productName": "Soundcore Liberty 5",
+      "brand": "Soundcore",
+      "category": "tws",
+      "priceIdr": 1000000,
+      "priceLabel": "~Rp 1 jt",
+      "score": 7.8,
+      "verdictBadge": "Di Bawah Ekspektasi",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-05-23",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IpZL_yXIoMc",
+      "youtubeTitle": "Review Soundcore Liberty 5  vs Liberty 4 NC dan TWS 1 Juta Lainnya",
+      "image": "soundcore-liberty-5.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundcore Liberty 5",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F146515510%2F29165792919&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib",
+      "affiliateLinks": [
+        {
+          "label": "Link Diskon Liberty 5",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F146515510%2F29165792919&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p1",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p1"
+        },
+        {
+          "label": "Soundcore Liberty 4 NC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSoundcore%2520Liberty%25204%2520NC&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p2",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p2"
+        },
+        {
+          "label": "Sony WF-C710N",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DSony%2520WF-C710N&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p3",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p3"
+        },
+        {
+          "label": "Redmi Buds 6 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DRedmi%2520Buds%25206%2520Pro&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p4",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p4"
+        },
+        {
+          "label": "Earfun Air Pro 4",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DEarfun%2520Air%2520Pro%25204&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundcorelib_p5",
+          "subId": "webapp_kitabaudio_tws_soundcorelib_p5"
+        }
+      ],
+      "subId": "webapp_kitabaudio_tws_soundcorelib",
+      "tldr": "Soundcore Liberty 5 hadir dengan ANC membaik dan soundstage megah, namun tonality V-shape ekstrem membuatnya kalah natural dibanding Liberty 4 NC.",
+      "highlights": [
+        "Dilengkapi fitur Active Noise Cancellation dan transparansi yang sedikit meningkat dari pendahulunya",
+        "Desain eartips bulat yang lebih mudah diganti dengan berbagai eartips aftermarket",
+        "Soundstage dan imaging terasa sangat luas serta megah untuk kelas harga satu jutaan rupiah",
+        "Dukungan aplikasi Soundcore dengan custom EQ, LDAC, serta fitur kustomisasi kontrol yang lengkap",
+        "Daya tahan baterai mencapai sekitar 48 jam total penggunaan dengan casing pengisian daya"
+      ],
+      "pros": [
+        "Performa ANC dan transparency mode yang sangat kompetitif di kelas harga satu jutaan",
+        "Soundstage luas dan staging megah yang asyik untuk mendengarkan berbagai genre musik fun",
+        "Kualitas mikrofon jernih dan andal baik digunakan di kondisi indoor maupun outdoor"
+      ],
+      "cons": [
+        "Cut frekuensi di 200 Hz terlalu dalam dan sub-bass di-boost berlebihan membuat vokal kehilangan body",
+        "Kontrol sentuh berjenis pinch memerlukan dua jari yang kurang praktis bagi sebagian pengguna",
+        "Peningkatan dari seri Liberty 4 NC terasa minim sehingga membuat pendahulunya tampak lebih menarik"
+      ],
+      "buyIf": "Kamu mencari TWS dengan bass tebal, treble meriah, soundstage megah, dan ANC solid di kisaran harga satu juta.",
+      "skipIf": "Kamu mengutamakan vokal natural, timbre akurat, atau sudah merasa puas menggunakan Soundcore Liberty 4 NC.",
+      "specs": {
+        "Battery Life": "48 jam total",
+        "IP Rating": "IP55",
+        "Codec": "LDAC",
+        "Control": "Pinch control"
       },
       "featured": false,
       "status": "publish"

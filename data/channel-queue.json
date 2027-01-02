@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T08:29:45.745Z",
-  "lastResult": "published:sony-wh-1000xm6-2025-06",
+  "lastRunAt": "2027-01-02T09:30:10.714Z",
+  "lastResult": "published:soundcore-liberty-5",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -81,11 +81,34 @@
     "eJ6maeAGyrk",
     "fXH5t9FNRVU",
     "oFuPk3Q6yrQ",
-    "y3gao1TeQc8"
+    "y3gao1TeQc8",
+    "IpZL_yXIoMc"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T09:30:10.714Z",
+      "trigger": "cron",
+      "runId": "53278567244",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundcore-liberty-5",
+          "productName": "Soundcore Liberty 5",
+          "videoId": "IpZL_yXIoMc",
+          "videoDate": "2025-05-23",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T08:29:45.745Z",
       "trigger": "cron",
@@ -1311,28 +1334,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T07:30:29.103Z",
-      "trigger": "cron",
-      "runId": "52923766454",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "soundcore-liberty-5-pro",
-          "productName": "Soundcore Liberty 5 Pro",
-          "videoId": "83OVYoxo_RU",
-          "videoDate": "2026-07-03",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2383,11 +2384,11 @@
     {
       "videoId": "IpZL_yXIoMc",
       "title": "Review Soundcore Liberty 5  vs Liberty 4 NC dan TWS 1 Juta Lainnya",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-05-23",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1757,
-      "description": ""
+      "description": "Review Soundcore Liberty 5  vs Liberty 4 NC dan TWS 1 Juta Lainnya\nseperti Earfun Air Pro 4, Redmi Buds 6 Pro, dan Sony WF-C710n\n\nLink Diskon Liberty 5: https://s.shopee.co.id/2B2eFYzzj3\nLink tokped Liberty 5: https://tk.tokopedia.com/ZSkFVaBRW/\nLink Tiktok Liberty 5: https://vt.tokopedia.com/t/ZSkFV6fbc/\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nProduk ini dikirimkan oleh tim Soundcore indonesia, jika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:22 - Disclaimer\n0:44 - Built, Eartips, Fit, Battery, \n2:31 - ANC & Transparency\n5:43 - Volume Linearity\n6:03 - Sound Quality & Frequency Response\n9:33 - Technicality\n9:57 - Tentang EQ Soundcore\n12:27 - App Run Thru + Dolby Atmos\n16:00 - VS Soundcore Liberty 4 NC\n16:48 - VS Sony WF-C710n\n18:18 - VS Redmi Buds 6 Pro\n19:57 - VS Earfun Air Pro 4\n21:54 - Timbre, Soundstage, Imaging Comparison\n23:27 - Mic Test\n24:55 - Alasan Beli dan Gak Beli\n26:39 - Seri Liberty Basic, NC, dan Pro\n28:00 - Rekomendasi, Ekspektasi, Konklusi\n\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #earfun #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones #Redmi #xiaomi #soundcore #sony"
     },
     {
       "videoId": "n9Z0M9HEi_A",
