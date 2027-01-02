@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T03:29:52.117Z",
-  "lastResult": "published:kinera-celest-wyvern-black",
+  "lastRunAt": "2027-01-02T04:29:45.659Z",
+  "lastResult": "published:edifier-x3-pro",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -76,11 +76,34 @@
     "DAhqfDwXeIE",
     "OOkP63xvuuY",
     "zEIpanqi3Jg",
-    "IIxaDCO1ces"
+    "IIxaDCO1ces",
+    "9bkoTa4Sn-Q"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T04:29:45.659Z",
+      "trigger": "cron",
+      "runId": "53248330594",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "edifier-x3-pro",
+          "productName": "Edifier X3 Pro",
+          "videoId": "9bkoTa4Sn-Q",
+          "videoDate": "2025-06-25",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T03:29:52.117Z",
       "trigger": "cron",
@@ -1349,28 +1372,6 @@
         }
       ],
       "message": "1 artikel diposting, 1 dilewati"
-    },
-    {
-      "at": "2026-12-31T02:30:16.759Z",
-      "trigger": "cron",
-      "runId": "52886640247",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "lenovo-tab-plus-gen-2",
-          "productName": "Lenovo Tab Plus Gen 2",
-          "videoId": "YhxWqYpcuLY",
-          "videoDate": "2026-09-15",
-          "category": "speaker-mic",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "shopee_search"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2367,11 +2368,11 @@
     {
       "videoId": "9bkoTa4Sn-Q",
       "title": "Edifier X3 Pro - TWS ANC 400 Ribu",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-06-25",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 693,
-      "description": ""
+      "description": "Edifier X3 Pro - TWS ANC 400 Ribu\n& Perbandingan Dengan TWS 200ribuan Lainnya\nTozo Aerosound 3, Soundpeats Clear, QCY Buds ANC, Tozo NC9\n\nShopee Edifier X3 Pro: https://s.shopee.co.id/40V4AiyBNY\nTiktok Edifier X3 Pro: https://vt.tokopedia.com/t/ZSB1YfY22/\nTokped Edifier X3 Pro: https://tk.tokopedia.com/ZSB1YjPJ3/\n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nJika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n\n#iem #tws #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #earfun #soundpeats #twsmurah #twsbluetooth #tozo #wirelessheadphones #Redmi #xiaomi #soundcore #sony #baseus"
     },
     {
       "videoId": "eJ6maeAGyrk",

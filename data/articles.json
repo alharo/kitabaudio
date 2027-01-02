@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T03:29:54.962Z",
+  "lastSyncedAt": "2027-01-02T04:29:47.793Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 71,
+  "totalArticles": 72,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -5011,6 +5011,71 @@
         "Connector": "0.78mm 2-Pin / MMCX (tergantung varian)",
         "Plug": "3.5mm Jack",
         "Shell Material": "Resin"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "edifier-x3-pro",
+      "title": "Review Edifier X3 Pro: TWS ANC 400 Ribuan Kurang Optimal",
+      "productName": "Edifier X3 Pro",
+      "brand": "Edifier",
+      "category": "tws",
+      "priceIdr": 400000,
+      "priceLabel": "~Rp 400 rb",
+      "score": 7.3,
+      "verdictBadge": "Cukup Saja",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-06-25",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9bkoTa4Sn-Q",
+      "youtubeTitle": "Edifier X3 Pro - TWS ANC 400 Ribu",
+      "image": "edifier-x3-pro.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Edifier X3 Pro",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F40750934869&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierx3pro",
+      "affiliateLinks": [
+        {
+          "label": "Edifier X3 Pro",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98366225%2F40750934869&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierx3pro_p1",
+          "subId": "webapp_kitabaudio_tws_edifierx3pro_p1"
+        },
+        {
+          "label": "Tozo Sound NC9",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DTozo%2520Sound%2520NC9&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierx3pro_p2",
+          "subId": "webapp_kitabaudio_tws_edifierx3pro_p2"
+        },
+        {
+          "label": "QCY Buds ANC",
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fsearch%3Fkeyword%3DQCY%2520Buds%2520ANC&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_edifierx3pro_p3",
+          "subId": "webapp_kitabaudio_tws_edifierx3pro_p3"
+        }
+      ],
+      "subId": "webapp_kitabaudio_tws_edifierx3pro",
+      "tldr": "Edifier X3 Pro adalah TWS ANC seharga 400 ribuan dengan desain compact dan driver jernih, namun disayangkan masih tertahan di kodek SBC.",
+      "highlights": [
+        "Desain bentuk kacang yang ergonomis dan nyaman di telinga",
+        "Fitur Active Noise Cancellation (ANC) yang cukup kedap dan nyaman",
+        "Kualitas driver bawaan cukup jernih dengan tuning mode vokal yang lumayan balance",
+        "Daya tahan baterai mencapai 7 jam playback dan total 22 jam dengan casing",
+        "Masih menggunakan kodek SBC dan kustomisasi equalizer aplikasi terbatas"
+      ],
+      "pros": [
+        "Desain earbud mungil yang pas dan nyaman digunakan dalam waktu lama",
+        "Performa ANC efektif meredam bising tanpa membuat pusing",
+        "Driver bawaan memiliki potensi kejernihan yang baik"
+      ],
+      "cons": [
+        "Masih terbatas menggunakan kodek SBC saja tanpa AAC",
+        "Aplikasi pendamping minim pengaturan dan EQ kustom terbatas",
+        "Terdapat sedikit white noise pada mode ANC"
+      ],
+      "buyIf": "Anda mencari TWS bentuk kacang yang nyaman dengan ANC lumayan dan tidak mempermasalahkan kodek SBC.",
+      "skipIf": "Anda membutuhkan TWS dengan dukungan kodek minimal AAC serta pengaturan equalizer aplikasi yang advanced.",
+      "specs": {
+        "Codecs": "SBC",
+        "Battery Life": "Up to 7 hours (ANC off), 22 hours with case",
+        "Connectivity": "Bluetooth",
+        "Features": "Active Noise Cancellation, Gaming Mode"
       },
       "featured": false,
       "status": "publish"
