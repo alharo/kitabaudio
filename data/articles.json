@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2027-01-02T00:29:45.876Z",
+  "lastSyncedAt": "2027-01-02T01:29:50.648Z",
   "source": "csv",
   "autoBatchSize": 1,
   "siteTitle": "Review Audio Terbaru",
@@ -26,7 +26,7 @@
     "speakableSchemaEnabled": true,
     "keyTakeawaysInLlms": true
   },
-  "totalArticles": 68,
+  "totalArticles": 69,
   "articles": [
     {
       "slug": "rekomendasi-iem-2026-favoritku",
@@ -3271,6 +3271,55 @@
         "baterai": "70 jam",
         "konektivitas": "Bluetooth, AAC, Jack 3.5mm",
         "fitur": "Custom EQ 10 Band, Game Mode 78ms, Replaceable Earpads"
+      },
+      "featured": false,
+      "status": "publish"
+    },
+    {
+      "slug": "soundpeats-h3",
+      "title": "Review Soundpeats H3: TWS Multi-Driver Unik Sekelas IEM",
+      "productName": "Soundpeats H3",
+      "brand": "Soundpeats",
+      "category": "tws",
+      "priceIdr": 1600000,
+      "priceLabel": "~Rp 1,6 jt",
+      "score": 8,
+      "verdictBadge": "Good Value TWS",
+      "sellerTier": "Shopee Mall",
+      "readTime": "2 mnt baca",
+      "videoDate": "2025-07-07",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OOkP63xvuuY",
+      "youtubeTitle": "TWS dengan Driver Kaya IEM - Soundpeats H3",
+      "image": "soundpeats-h3.webp",
+      "imageAlt": "Thumbnail video YouTube Fernanda Gunsan: Soundpeats H3",
+      "affiliateUrl": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F269596859%2F40956450291&affiliate_id=11366240034&sub_id=webapp_kitabaudio_tws_soundpeatsh3",
+      "subId": "webapp_kitabaudio_tws_soundpeatsh3",
+      "tldr": "Soundpeats H3 adalah TWS multi-driver unik seharga 1,6 juta rupiah yang cocok untuk pencari detail suara luas, meski butuh penyesuaian EQ.",
+      "highlights": [
+        "Menggunakan konfigurasi tiga driver unik dengan dua balanced armature dan satu dynamic driver 12 mm.",
+        "Mendukung codec audio resolusi tinggi termasuk LDAC dan aptX Lossless.",
+        "Daya tahan baterai mencapai 7 jam pemutaran dan total hingga 37 jam dengan charging case.",
+        "Dilengkapi fitur ANC adaptif serta koneksi multipoint yang praktis.",
+        "Menyediakan aplikasi pendukung dengan opsi custom equalizer lengkap."
+      ],
+      "pros": [
+        "Separasi suara dan soundstage sangat luas berkat konfigurasi multi-driver.",
+        "Sub-bass sangat dalam, bertenaga, dan memiliki rumble yang memuaskan.",
+        "Fitur konektivitas modern seperti LDAC, aptX Lossless, dan dual device connection."
+      ],
+      "cons": [
+        "Timber suara terasa agak sedikit plastik dan kurang natural pada instrumen drum.",
+        "Koherensi antar driver di area lower mid kurang menyatu sempurna tanpa EQ.",
+        "Harga relatif tinggi dibandingkan kompetitor sekelasnya."
+      ],
+      "buyIf": "Kamu mencari TWS dengan separasi instrumen rapi dan bass mendalam ala in-ear monitor.",
+      "skipIf": "Kamu sensitif terhadap koherensi multi-driver dan menginginkan timbre instrumen akustik yang natural.",
+      "specs": {
+        "Driver": "2 Balanced Armature + 1 Dynamic Driver (12 mm)",
+        "Codec": "LDAC, aptX Lossless, AAC, SBC",
+        "Battery Life": "7 jam (earbud) / 37 jam (total dengan case)",
+        "Connectivity": "Bluetooth dengan Multipoint Connection",
+        "ANC": "Adaptive Active Noise Cancellation"
       },
       "featured": false,
       "status": "publish"

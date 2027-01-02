@@ -3,8 +3,8 @@
   "channelHandle": "@fernandagunsanchannel",
   "backfillComplete": true,
   "lastCatalogSyncAt": "2026-12-30T16:40:10.866Z",
-  "lastRunAt": "2027-01-02T00:29:42.816Z",
-  "lastResult": "published:tozo-h100",
+  "lastRunAt": "2027-01-02T01:29:48.007Z",
+  "lastResult": "published:soundpeats-h3",
   "processedIds": [
     "_lRsFD7vjHQ",
     "ctkqLy2rNEE",
@@ -73,11 +73,34 @@
     "-amKyuyeVz0",
     "7TgnCf-9yvE",
     "3l3lZwSx1KA",
-    "DAhqfDwXeIE"
+    "DAhqfDwXeIE",
+    "OOkP63xvuuY"
   ],
   "skippedIds": [],
   "catalog": [],
   "runLogs": [
+    {
+      "at": "2027-01-02T01:29:48.007Z",
+      "trigger": "cron",
+      "runId": "53229655557",
+      "batchTarget": 1,
+      "status": "published",
+      "publishedCount": 1,
+      "skippedCount": 0,
+      "articles": [
+        {
+          "slug": "soundpeats-h3",
+          "productName": "Soundpeats H3",
+          "videoId": "OOkP63xvuuY",
+          "videoDate": "2025-07-07",
+          "category": "tws",
+          "aiModel": "gemini-3.5-flash-lite",
+          "affiliateSource": "video_shopee"
+        }
+      ],
+      "skipped": [],
+      "message": "1 artikel diposting"
+    },
     {
       "at": "2027-01-02T00:29:42.816Z",
       "trigger": "cron",
@@ -1403,28 +1426,6 @@
       ],
       "skipped": [],
       "message": "1 artikel diposting"
-    },
-    {
-      "at": "2026-12-31T00:29:55.231Z",
-      "trigger": "cron",
-      "runId": "52870758577",
-      "batchTarget": 1,
-      "status": "published",
-      "publishedCount": 1,
-      "skippedCount": 0,
-      "articles": [
-        {
-          "slug": "huawei-freebuds-se-5-max",
-          "productName": "Huawei FreeBuds SE 5 Max",
-          "videoId": "t2_kQKPILXs",
-          "videoDate": "2026-11-18",
-          "category": "tws",
-          "aiModel": "gemini-3.5-flash-lite",
-          "affiliateSource": "video_shopee"
-        }
-      ],
-      "skipped": [],
-      "message": "1 artikel diposting"
     }
   ],
   "videos": [
@@ -2394,11 +2395,11 @@
     {
       "videoId": "OOkP63xvuuY",
       "title": "TWS dengan Driver Kaya IEM - Soundpeats H3",
-      "publishedAt": "2025-12-30",
-      "publishedText": "1 tahun yang lalu",
-      "publishedExact": false,
+      "publishedAt": "2025-07-07",
+      "publishedText": "",
+      "publishedExact": true,
       "durationSec": 1029,
-      "description": ""
+      "description": "TWS dengan Driver Kaya IEM - Soundpeats H3 vs Earfun Air Pro 4\nUdah semakin banyak nih driver TWS emangnya akan muat ya? Kita lihat perkembangannya seperti apa ke depannnya. \n\nMohon ditonton dulu review video nya sebelum kasih komentar yaa. \nJika kalian ingin request review mohon dibelikan saja produknya atau bantu ramai-ramai Saweria link di bawah. Atau kalian juga bisa bantu ramai ramai DM brandnya aja suruh endorse kirim ke Fernanda Gunsan untuk direview. Terima kasih.\n\nShopee\nSoundpeats H3: https://s.shopee.co.id/50NugLst5P\nEarfun Air Pro 4: https://s.shopee.co.id/30cqIhiiHd\n\nTiktokShop\nSoundpeats H3: https://vt.tokopedia.com/t/ZSBPWyaxf/\nEarfun Air Pro 4: https://vt.tokopedia.com/t/ZSBPWh6Hw/\n\nJika ingin bantu support agar akun ini berkembang:\nSaweria: https://saweria.co/fernandagunsan\nFrequency Response Graph Nanda https://https://squig.link/lab/fernandagunsan/\nTier List Kitab Audio: https://bit.ly/kitabaudio\nInstagram:    / fernandagunsan  \nTiktok:   / fernandagunsan  \n\n0:00 - Intro\n0:22 - Disclaimer + Support Channel\n0:49 - Specs, Battery, Codec\n1:39 - Fitting\n2:37 - Noise Cancellation & Transparency\n4:31 - Driver Configuration\n4:55 - Kenapa TWS ga bisa banyak driver?\n5:24 - Apa itu Koherensi antar driver?\n7:45 - Kekurangan Timbre\n8:30 - Sound Tonality\n9:34 - Sound after EQ\n10:40 - Keunggulan Suaranya\n12:08 - App Run Thru + EQ\n13:30 - VS Earfun Air Pro 4\n15:06 - VS Sony C710n\n15:37 - Mic Test\n16:18 - Konklusi, Rekomendasi, Ekspektasi\n\n\n#iem #twsbuds  #chifi #bluetoothearphones #bluetooth #bluetoothspeaker #noisecancelingheadphones #headset  #headphones #tech #audiophile #gadget  #audio #earfun #soundpeats #twsmurah #twsbluetooth #wirelessheadphones #soundcore #earfun #soundpeats"
     },
     {
       "videoId": "zEIpanqi3Jg",
